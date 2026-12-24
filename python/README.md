@@ -1,5 +1,7 @@
 # TDA Engine | Python research pilot 0.1
 
+[VoidBench 0.3 research foundations](research/README.md) cover identifiability, audit design and a finite-sample power limit for a fixed scan threshold.
+
 [VoidBench v0.2](voidbench_v02/README.md) tests persistence against depth on identical candidates across 50,000 paired-world and control maps. See the protocol, negative primary result and calibration stress tests.
 
 [VoidBench v0.1](voidbench/README.md) expands this pilot to 10,000 test maps and compares H₀ and H₁ with spatial baselines.

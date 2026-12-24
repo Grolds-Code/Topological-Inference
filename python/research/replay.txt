@@ -1,0 +1,26 @@
+rank 1920 limits 40.4009685 123.5006301 original 40.90073037
+original threshold 40.90073037
+disk 3463 of 5000
+edge 3706 of 5000
+crescent 999 of 5000
+winding 1832 of 5000
+irregular 3344 of 5000
+sparse 26 of 5000
+correlated 4841 of 5000
+moving 3457 of 5000
+clean 205 of 5000
+clean_correlated 3858 of 5000
+affected alert fraction 0.5417
+both threshold 123.5006301
+disk 501 of 5000
+edge 787 of 5000
+crescent 6 of 5000
+winding 10 of 5000
+irregular 408 of 5000
+sparse 0 of 5000
+correlated 1211 of 5000
+moving 482 of 5000
+clean 0 of 5000
+clean_correlated 177 of 5000
+affected alert fraction 0.085125
+v0.2 finite-sample event separation 0.7306

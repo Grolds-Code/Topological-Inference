@@ -1,0 +1,2 @@
+lower rank 2826 threshold floor 113.02216283 observed affected fraction 0.1125 upper limit 0.12768403654770763
+counts by affected family 136 206 4 4 114 0 306 130

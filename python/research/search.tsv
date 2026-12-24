@@ -1,0 +1,81 @@
+record	decision	query	url
+Q1.1	retain	Manski partial identification missing data bounds MNAR	https://www.sciencedirect.com/science/article/pii/S0888613X04001124
+Q1.2	omit	Manski partial identification missing data bounds MNAR	https://www.sciencedirect.com/science/article/pii/S030440760500062X
+Q1.3	omit	Manski partial identification missing data bounds MNAR	https://escholarship.org/content/qt03f6g5zx/qt03f6g5zx.pdf?t=rko0s1#page=5
+Q1.4	omit	Manski partial identification missing data bounds MNAR	https://academic.oup.com/biomet/article/110/2/485/6649721
+Q2.1	retain	Stoner hierarchical framework correcting underreporting count data identifiability	https://eprints.gla.ac.uk/249540/
+Q2.2	omit	Stoner hierarchical framework correcting underreporting count data identifiability	https://eprints.gla.ac.uk/249540/1/249540.pdf#page=4
+Q2.3	omit	Stoner hierarchical framework correcting underreporting count data identifiability	https://www.tandfonline.com/doi/full/10.1080/01621459.2019.1573732
+Q3.1	retain	Diggle preferential sampling geostatistical inference preferential sampling	https://rss.onlinelibrary.wiley.com/doi/full/10.1111/j.1467-9876.2009.00701.x
+Q3.2	omit	Diggle preferential sampling geostatistical inference preferential sampling	https://rss.onlinelibrary.wiley.com/doi/abs/10.1111/j.1467-9876.2009.00701.x
+Q3.3	omit	Diggle preferential sampling geostatistical inference preferential sampling	https://onlinelibrary.wiley.com/doi/10.1111/j.1467-9876.2009.00701.x
+Q3.4	omit	Diggle preferential sampling geostatistical inference preferential sampling	https://econpapers.repec.org/article/blajorssc/v_3a59_3ay_3a2010_3ai_3a2_3ap_3a191-232.htm
+Q4.1	retain	Fithian bias correction species distribution presence only thinning pooled survey	https://besjournals.onlinelibrary.wiley.com/doi/abs/10.1111/2041-210X.12242
+Q4.2	omit	Fithian bias correction species distribution presence only thinning pooled survey	https://www.stat.berkeley.edu/~wfithian/biasCorrection.pdf#page=1
+Q4.3	omit	Fithian bias correction species distribution presence only thinning pooled survey	https://onlinelibrary.wiley.com/doi/10.1111/2041-210X.12242/full
+Q5.1	retain	Hickok density scaled filtered complexes sampling persistent homology	https://arxiv.org/abs/2112.03334
+Q5.2	omit	Hickok density scaled filtered complexes sampling persistent homology	https://www.youtube.com/watch?v=rJF3Gjuuu_c
+Q5.3	omit	Hickok density scaled filtered complexes sampling persistent homology	https://zhangyk8.github.io/portfolio/Paper_Reading/Density_Scaled_Complexes.pdf#page=41
+Q5.4	retain	Hickok density scaled filtered complexes sampling persistent homology	https://www.math.ucla.edu/~mason/papers/PH-resource-august2024.pdf#page=6
+Q6.1	retain	dual digital image constructions persistent homology boundary Bleile	https://arxiv.org/abs/2102.11397
+Q6.2	omit	dual digital image constructions persistent homology boundary Bleile	https://researchers.une.edu.au/en/publications/the-persistent-homology-of-dual-digital-image-constructions/
+Q6.3	omit	dual digital image constructions persistent homology boundary Bleile	https://rune.une.edu.au/entities/publication/90e405bc-013a-4d0c-9da5-46e447cd228c
+Q6.4	omit	dual digital image constructions persistent homology boundary Bleile	https://www.ub.edu/tml_ub/slides/Talk_25Oct2022.pdf#page=3
+Q7.1	omit	Cauchois robust validation distribution shifts f divergence conformal	https://www.tandfonline.com/doi/abs/10.1080/01621459.2023.2298037
+Q7.2	omit	Cauchois robust validation distribution shifts f divergence conformal	https://arxiv.org/pdf/2008.04267#page=1
+Q7.3	omit	Cauchois robust validation distribution shifts f divergence conformal	https://ideas.repec.org/a/taf/jnlasa/v119y2024i548p3033-3044.html
+Q7.4	retain	Cauchois robust validation distribution shifts f divergence conformal	https://arxiv.org/abs/2008.04267
+Q8.1	omit	Bates distribution free risk controlling prediction sets calibration	https://www.gsb.stanford.edu/faculty-research/publications/distribution-free-risk-controlling-prediction-sets
+Q8.2	omit	Bates distribution free risk controlling prediction sets calibration	https://www.gatsby.ucl.ac.uk/~balaji/udl2021/accepted-papers/UDL2021-paper-098.pdf#page=1
+Q8.3	retain	Bates distribution free risk controlling prediction sets calibration	https://arxiv.org/abs/2101.02703
+Q8.4	omit	Bates distribution free risk controlling prediction sets calibration	https://www.imstat.org/publications/aoas/aoas_19_2/aoas_19_2.pdf#page=115
+Q9.1	retain	spatial scan statistic overdispersion false positive spatial correlation adjusted scan statistic Loh	https://projecteuclid.org/journals/annals-of-applied-statistics/volume-1/issue-2/Accounting-for-spatial-correlation-in-the-scan-statistic/10.1214/07-AOAS129.pdf#page=1
+Q9.2	omit	spatial scan statistic overdispersion false positive spatial correlation adjusted scan statistic Loh	https://www.stat.purdue.edu/~tlzhang/zhang2012SIM.pdf#page=1
+Q9.3	retain	spatial scan statistic overdispersion false positive spatial correlation adjusted scan statistic Loh	https://pubmed.ncbi.nlm.nih.gov/22052573/
+Q9.4	omit	spatial scan statistic overdispersion false positive spatial correlation adjusted scan statistic Loh	https://onlinelibrary.wiley.com/doi/10.1111/gean.12301
+Q10.1	retain	adaptive submodularity Golovin Krause stochastic coverage adaptive policies	https://ocs.aaai.org/Library/JAIR/Vol42/jair42-012.php
+Q10.2	omit	adaptive submodularity Golovin Krause stochastic coverage adaptive policies	https://www.cs.cmu.edu/~dgolovin/papers/colt10.pdf#page=1
+Q10.3	omit	adaptive submodularity Golovin Krause stochastic coverage adaptive policies	https://www.cs.cmu.edu/~dgolovin/papers/submodular_survey12.pdf#page=19
+Q10.4	omit	adaptive submodularity Golovin Krause stochastic coverage adaptive policies	https://las.inf.ethz.ch/files/krause12survey.pdf#page=20
+Q11.1	omit	optimal search allocation imperfect detection discrete search effort probability detection search theory	https://static1.squarespace.com/static/66df04513496457821598763/t/6799a0c2eb91db18138ac60d/1738121411460/Principles%2Bof%2BSearch%2BTheory_2000.pdf#page=27
+Q11.2	omit	optimal search allocation imperfect detection discrete search effort probability detection search theory	https://epubs.siam.org/doi/10.1137/0120029
+Q11.3	omit	optimal search allocation imperfect detection discrete search effort probability detection search theory	https://www.metsci.com/wp-content/uploads/2019/08/Notes-on-Search-Theory.pdf#page=63
+Q11.4	omit	optimal search allocation imperfect detection discrete search effort probability detection search theory	https://ideas.repec.org/a/inm/oropre/v28y1980i6p1275-1289.html
+Q12.1	retain	Neyman Pearson testing composite null convex hull minimax robust hypothesis tests Huber Strassen	https://researchmonitor.ie/institutions/rcsi/search/publication?pid=10.1214%2Faos%2F1176342363
+Q12.2	omit	Neyman Pearson testing composite null convex hull minimax robust hypothesis tests Huber Strassen	https://meetsci.com/Minimax-Tests-and-the-Neyman-Pearson-Lemma-for-Capacities
+Q12.3	omit	Neyman Pearson testing composite null convex hull minimax robust hypothesis tests Huber Strassen	https://encyclopediaofmath.org/wiki/Robust_inference
+Q12.4	omit	Neyman Pearson testing composite null convex hull minimax robust hypothesis tests Huber Strassen	https://www.cambridge.org/core/journals/mathematical-proceedings-of-the-cambridge-philosophical-society/article/abs/fixed-point-approach-to-local-minimax-theory/0D1E981AFAAA659F5B807F016F4DE72D
+Q13.1	retain	nonidentifiability MNAR observed data fit Molenberghs MAR counterpart	https://ideas.repec.org/a/bla/jorssb/v70y2008i2p371-388.html
+Q13.2	omit	nonidentifiability MNAR observed data fit Molenberghs MAR counterpart	https://www.stat.ubc.ca/~lang/Book/mybook.pdf#page=118
+Q13.3	omit	nonidentifiability MNAR observed data fit Molenberghs MAR counterpart	https://documentserver.uhasselt.be/bitstream/1942/14676/1/enrichment16.pdf#page=35
+Q13.4	omit	nonidentifiability MNAR observed data fit Molenberghs MAR counterpart	https://api.pageplace.de/preview/DT0400.9780470510438_A23623367/preview-9780470510438_A23623367.pdf#page=49
+Q14.1	omit	conformal prediction worst group coverage multiple groups calibration multigroup conformal prediction	https://unece.org/sites/default/files/2026-06/Uncertainty%20Quantification%20in%20ML-Enhanced%20Statistical%20Inference.pdf#page=52
+Q14.2	omit	conformal prediction worst group coverage multiple groups calibration multigroup conformal prediction	https://www.vps.fmvz.usp.br/CRAN/web/packages/pintervals/vignettes/pintervals.html
+Q14.3	omit	conformal prediction worst group coverage multiple groups calibration multigroup conformal prediction	https://github.com/scikit-learn-contrib/MAPIE/blob/master/doc/content/conformal-prediction/conditional-guarantees.md
+Q14.4	omit	conformal prediction worst group coverage multiple groups calibration multigroup conformal prediction	https://courses.cs.duke.edu/current/compsci590.6/Lectures/CS590_Pr7_Neal_Nick_Sachin_fairnessinDB_conformalprediction.pdf#page=6
+Q15.1	retain	site:arxiv.org conditional guarantees conformal prediction Gibbs Cherian Candes groups	https://arxiv.org/abs/2305.12616
+Q15.2	omit	site:arxiv.org conditional guarantees conformal prediction Gibbs Cherian Candes groups	https://www.imo.universite-paris-saclay.fr/media/filer_public/34/39/343994b0-8f33-422d-a89f-0795d12093a7/1-candes.pdf#page=24
+Q15.3	omit	site:arxiv.org conditional guarantees conformal prediction Gibbs Cherian Candes groups	https://academic.oup.com/jrsssb/article/87/4/1100/8058684?searchresult=1
+Q16.1	retain	site:arxiv.org discrete search imperfect detection optimal search sequence Gittins hiding locations	https://arxiv.org/abs/2306.10908
+Q16.2	omit	site:arxiv.org discrete search imperfect detection optimal search sequence Gittins hiding locations	https://ideas.repec.org/a/inm/oropre/v68y2020i2p552-571.html
+Q16.3	omit	site:arxiv.org discrete search imperfect detection optimal search sequence Gittins hiding locations	https://www.researchwithrutgers.org/en/publications/optimal-pure-strategies-for-a-discrete-search-game/
+Q16.4	omit	site:arxiv.org discrete search imperfect detection optimal search sequence Gittins hiding locations	https://onlinelibrary.wiley.com/doi/full/10.1002/nav.22241
+Q17.1	retain	site:nist.gov nonparametric tolerance limits order statistic binomial	https://www.itl.nist.gov/div898/handbook/semstat/semstat-doc.pdf#page=170
+Q17.2	omit	site:nist.gov nonparametric tolerance limits order statistic binomial	https://www.jmp.com/support/help/en/19.2/jmp/statistical-details-for-tolerance-intervals.shtml
+Q17.3	omit	site:nist.gov nonparametric tolerance limits order statistic binomial	https://www.jmp.com/content/dam/jmp/documents/en/support/jmp15/basic-analysis.pdf#page=85
+Q17.4	omit	site:nist.gov nonparametric tolerance limits order statistic binomial	https://32352161.s21i.faiusr.com/61/ABUIABA9GAAg56XTygYo4t2ugwU.pdf#page=50
+Q18.1	retain	site:arxiv.org adaptive stochastic maximization probability at least one success adaptivity gap stochastic probing Bernoulli	https://arxiv.org/abs/2504.15547
+Q18.2	omit	site:arxiv.org adaptive stochastic maximization probability at least one success adaptivity gap stochastic probing Bernoulli	https://arxiv.org/abs/1608.00673
+Q18.3	omit	site:arxiv.org adaptive stochastic maximization probability at least one success adaptivity gap stochastic probing Bernoulli	https://collaborate.princeton.edu/en/publications/algorithms-and-adaptivity-gaps-for-stochastic-probing/
+Q18.4	omit	site:arxiv.org adaptive stochastic maximization probability at least one success adaptivity gap stochastic probing Bernoulli	https://arxiv.org/abs/1902.01461
+Q19.1	retain	site:arxiv.org distribution free uncertainty quantification distribution shift impossibility unknown shift labels	https://www.auai.org/uai2021/pdf/uai2021.321.pdf#page=1
+Q19.2	omit	site:arxiv.org distribution free uncertainty quantification distribution shift impossibility unknown shift labels	https://arxiv.org/abs/2103.03323
+Q19.3	omit	site:arxiv.org distribution free uncertainty quantification distribution shift impossibility unknown shift labels	https://proceedings.nips.cc/paper_files/paper/2023/file/5bacb12bf81e98e2ee0eed953a23c656-Paper-Conference.pdf#page=1
+Q19.4	omit	site:arxiv.org distribution free uncertainty quantification distribution shift impossibility unknown shift labels	https://arxiv.org/abs/2306.00312
+Q20.1	retain	Neyman Pearson classification umbrella algorithm ROC bands Tong Feng Li order statistics false positive control	https://arxiv.org/abs/1608.03109
+Q20.2	omit	Neyman Pearson classification umbrella algorithm ROC bands Tong Feng Li order statistics false positive control	https://pmc.ncbi.nlm.nih.gov/articles/PMC5804623/
+Q20.3	omit	Neyman Pearson classification umbrella algorithm ROC bands Tong Feng Li order statistics false positive control	https://stat.arizona.edu/sites/default/files/2023-09/Journal%20Paper%20091823.pdf#page=4
+Q21.1	retain	site:arxiv.org nonparametric confidence bounds detection probability false alarm ROC curve confidence bands	https://arxiv.org/abs/1807.06711
+Q21.2	omit	site:arxiv.org nonparametric confidence bounds detection probability false alarm ROC curve confidence bands	https://arxiv.org/abs/2405.12953
+Q21.3	omit	site:arxiv.org nonparametric confidence bounds detection probability false alarm ROC curve confidence bands	https://pmc.ncbi.nlm.nih.gov/articles/PMC3329129/
+Q21.4	omit	site:arxiv.org nonparametric confidence bounds detection probability false alarm ROC curve confidence bands	https://www.nist.gov/publications/estimating-instrument-performance-confidence-intervals-and-confidence-bounds
