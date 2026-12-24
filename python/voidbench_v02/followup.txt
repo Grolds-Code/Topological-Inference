@@ -1,0 +1,13 @@
+Expected confirmation (%): exterior depth, exterior persistence, spaced
+disk 74.21817 73.80337 67.80365
+edge 50.47342 44.86682 74.32655
+crescent 45.09335 45.89532 35.3991
+winding 54.08422 57.27555 47.26935
+irregular 73.45912 72.87347 67.08115
+sparse 57.9054 56.40727 48.33652
+correlated 54.50072 55.15565 41.93815
+moving 74.664 74.1761 68.1071
+fresh 72.539 68.4505 84.93455
+Original affected maps 60.5498 60.0567 56.2827
+Persistence minus matched depth (pp) -0.49311 -0.64771 -0.33851
+Persistence minus matched depth (pp) -4.0885 -4.4359 -3.7411
