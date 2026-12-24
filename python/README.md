@@ -1,5 +1,7 @@
 # TDA Engine | Python research pilot 0.1
 
+[VoidBench v0.1](voidbench/README.md) expands this pilot to 10,000 test maps and compares H₀ and H₁ with spatial baselines.
+
 Can two independent audits reach a hidden reporting failure when an equally convincing low-count area has a different cause?
 
 **Finding.** In 2,000 simulated maps, a five-cell separation rule reached the failure on 1,864 maps. The persistence strategy reached it on 1,806. This is an exploratory experiment with synthetic counts. It does not validate any method for field use.
