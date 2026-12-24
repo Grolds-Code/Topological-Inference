@@ -1,0 +1,12 @@
+primary rank 3833 cutoffs 0.66779547797871 0.5975558116302091
+Calibration bootstrap pp (2.5%, median, 97.5%) 1.2246875000000093 3.4500000000000055 5.592499999999995
+Fraction >1pp 0.988
+Subset exclusions, paired difference pp
+without disk 3.4914
+without edge 2.62
+without crescent 4.3943
+without winding 4.4171
+without irregular 3.5257
+without sparse 3.5743
+without correlated 4.2
+without moving 3.5971

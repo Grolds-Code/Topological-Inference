@@ -1,0 +1,3 @@
+7 vs 61, median p95 max absolute log score delta 0.05974131322409426 0.27649905446030315 0.6952802907392384 fixed threshold flips 2
+15 vs 61, median p95 max absolute log score delta 0.01841487532707664 0.06649869223388766 0.1167163181719939 fixed threshold flips 1
+31 vs 61, median p95 max absolute log score delta 0.0007953708948749139 0.0025158870679241603 0.0037928362170722707 fixed threshold flips 0
