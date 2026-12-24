@@ -1,5 +1,7 @@
 # TDA Engine | Python research pilot 0.1
 
+[Phase 3E](phase3e/README.md) separates the value of skipping irrelevant audits from the value of changing their order, including exact small-grid and sequential verification checks.
+
 [Phase 3D](phase3d/README.md) tests when three linked registries and a biased audit can identify a spatial enclosure. Includes exact counterexamples and a path-based decision rule.
 
 [Phase 3C](phase3c/README.md) compares spatial Bayesian evidence with an audit-only model on paired maps and tests sensitivity to registry quality.

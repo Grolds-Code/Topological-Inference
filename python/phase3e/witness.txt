@@ -1,0 +1,27 @@
+exits 24, + known passable, # blocked, digits uncertain
+#+#+#
+#012#
+#3+4#
+#567#
+#####
+pass probabilities [0.6534379272295985, 0.7382343519934175, 0.15216049113178717, 0.27279261790512077, 0.4679130282292, 0.3007709421318039, 0.249524871563039, 0.5877471418838806]
+costs [3, 4, 3, 3, 3, 3, 1, 3]
+tested 40320 best priority [1, 3, 0, 2, 4, 5, 6, 7] cost 8.725262169363702
+adaptive cost 7.8488656972516395 fixed cost 9.205574444408281 certificate 6.8380385620761786
+ query 0
+ B query 2
+ B B enclosed
+ B P query 1
+ B P B query 4
+ B P B B enclosed
+ B P B P escape
+ B P P escape
+ P query 1
+ P B query 3
+ P B B query 2
+ P B B B enclosed
+ P B B P query 4
+ P B B P B enclosed
+ P B B P P escape
+ P B P escape
+ P P escape
