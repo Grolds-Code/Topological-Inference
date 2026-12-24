@@ -1,0 +1,3 @@
+locations 1 n per site, trigger, null tail, alternative power 16 5 0.04066189058827874 0.9615936279296875
+locations 16 n per site, trigger, null tail, alternative power 28 10 0.0014261351980528719 0.956420723348856
+locations 49 n per site, trigger, null tail, alternative power 30 11 0.000643874645937585 0.9506314266473055
