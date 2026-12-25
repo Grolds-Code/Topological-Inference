@@ -1,0 +1,5 @@
+# Follow-up after seeing the remote-rim failure
+
+On maps where a 9×9 window contains only low sites, forcing two groups can produce a spurious early proposal. Freeze a safeguard: do not accept a local proposal unless at least one proposed high site in its certificate has a routine proportion strictly above .30. Otherwise expand. The full-window rule never changes. This threshold is a proposal heuristic, not a true label or a verification test.
+
+Use fresh seeds 1270201 and 1270202, 500 new standard and 500 new remote-rim maps. Share potential observations within maps. Compare full, nested and guarded under 24 sites and 750 draws. Report correct, wrong, abstention, distinct routine sites read, audit visits, mean events and early claims inconsistent with at least one true site sign (diagnostic only). Record decisions lost or gained by guarding. Exploratory only. No change to original analysis.
