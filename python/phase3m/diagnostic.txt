@@ -1,0 +1,8 @@
+one site set to 0 resolved min median max 0 0.0 0
+one site set to 1 resolved min median max 0 0.0 9
+shared 105 reversals 5
+reversed fields and sources 4 2
+induced original connected 33 reversals connected 0
+induced rebuilt connected 33 reversals connected 0
+rebuilt original connected 56 reversals connected 5
+rebuilt rebuilt connected 56 reversals connected 5

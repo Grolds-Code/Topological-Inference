@@ -1,5 +1,7 @@
 # TDA Engine | Python research pilot 0.1
 
+[Phase 3M](phase3m/README.md) examines missing service flags on a Kisumu facility snapshot and tests how rebuilding links changes connectivity. [Methods and limitations](phase3m/METHODS.md).
+
 [Phase 3L](phase3l/README.md) tests nested spatial search and shows how aggregation can hide an opening. See the [working methods manuscript](phase3l/METHODS_DRAFT.md).
 
 [Phase 3K](phase3k/README.md) compares minimum-cut audit placement, pruning and adaptive checks under separate location and event limits. See the [proofs and limitations](phase3k/THEORY.md).
