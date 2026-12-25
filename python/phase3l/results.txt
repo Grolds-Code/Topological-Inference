@@ -1,0 +1,38 @@
+primary 1000 enclosed 496 coarse errors 509
+arm TP TN wrong abstain wrong/answers sites_read visits draws stopped_9/17/31
+full 335 257 0 408 0.0 961.0 15.648 573.545 0 0 1000
+nested 371 257 0 372 0.0 669.336 16.047 565.984 97 307 596
+intermediate 371 257 0 372 0.0 689.512 16.047 565.984 0 404 596
+wins losses gain lower upper pp read_fraction wrong_upper 36 0 3.6 2.444784 4.755216 0.696499 0.002991
+pass True
+replication 1000 enclosed 527 coarse errors 536
+arm TP TN wrong abstain wrong/answers sites_read visits draws stopped_9/17/31
+full 331 234 0 435 0.0 961.0 15.197 561.593 0 0 1000
+nested 367 234 0 399 0.0 665.88 15.663 552.697 91 320 589
+intermediate 367 234 0 399 0.0 684.808 15.663 552.697 0 411 589
+wins losses gain lower upper pp read_fraction wrong_upper 36 0 3.6 2.444784 4.755216 0.692903 0.002991
+pass True
+irregular 300 enclosed 146 coarse errors 152
+arm TP TN wrong abstain wrong/answers sites_read visits draws stopped_9/17/31
+full 4 24 0 272 0.0 961.0 6.86 732.543 0 0 300
+nested 20 24 0 256 0.0 432.093 8.477 721.3 65 151 84
+intermediate 16 24 0 260 0.0 479.4 8.18 723.787 0 215 85
+wins losses gain lower upper pp read_fraction wrong_upper 16 0 5.333333 2.786395 7.880271 0.449629 0.009936
+shared 300 enclosed 161 coarse errors 159
+arm TP TN wrong abstain wrong/answers sites_read visits draws stopped_9/17/31
+full 0 131 0 169 0.0 961.0 8.983 501.47 0 0 300
+nested 0 131 0 169 0.0 642.44 8.993 501.47 33 99 168
+intermediate 0 131 0 169 0.0 665.32 8.993 501.47 0 132 168
+wins losses gain lower upper pp read_fraction wrong_upper 0 0 0.0 0.0 0.0 0.668512 0.009936
+limited 300 enclosed 154 coarse errors 154
+arm TP TN wrong abstain wrong/answers sites_read visits draws stopped_9/17/31
+full 0 0 0 300 NA 961.0 0.0 0.0 0 0 300
+nested 0 0 0 300 NA 961.0 0.0 0.0 0 0 300
+intermediate 0 0 0 300 NA 961.0 0.0 0.0 0 0 300
+wins losses gain lower upper pp read_fraction wrong_upper 0 0 0.0 0.0 0.0 1.0 0.009936
+remote 300 enclosed 135 coarse errors 164
+arm TP TN wrong abstain wrong/answers sites_read visits draws stopped_9/17/31
+full 0 19 0 281 0.0 961.0 2.05 318.143 0 0 300
+nested 0 10 0 290 0.0 292.2 1.64 593.27 228 0 72
+intermediate 0 19 0 281 0.0 961.0 2.05 318.143 0 0 300
+wins losses gain lower upper pp read_fraction wrong_upper 0 9 -3.0 -4.933601 -1.066399 0.304058 0.009936

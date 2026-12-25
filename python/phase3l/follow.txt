@@ -1,0 +1,12 @@
+primary 500 enclosed 223
+arm correct wrong abstain summaries visits draws early invalid_early
+full 292 0 208 961.0 15.856 581.752 0 0
+nested 304 0 196 702.44 16.124 577.038 180 0
+guarded 304 0 196 702.44 16.124 577.038 180 0
+guard gains losses 0 0
+remote 500 enclosed 251
+arm correct wrong abstain summaries visits draws early invalid_early
+full 30 0 470 961.0 2.166 356.024 0 0
+nested 13 0 487 283.4 1.622 605.474 385 385
+guarded 30 0 470 961.0 2.166 356.024 0 0
+guard gains losses 17 0
