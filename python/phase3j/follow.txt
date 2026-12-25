@@ -1,0 +1,12 @@
+split primary correct wrong abstain mean cost 2000 0 0 0
+split A correct wrong abstain mean cost 0 1000 0 0
+split B correct wrong abstain mean cost 1000 0 0 0
+split both correct 0
+verified primary correct wrong abstain mean cost 1780 0 220 320.53
+verified A correct wrong abstain mean cost 0 0 1000 500.0
+verified B correct wrong abstain mean cost 961 0 39 340.055
+verified both correct 0
+selected primary correct wrong abstain mean cost 1286 0 714 500
+selected A correct wrong abstain mean cost 997 0 3 500
+selected B correct wrong abstain mean cost 641 0 359 500
+selected both correct 639

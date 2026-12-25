@@ -1,0 +1,5 @@
+ring 13
+opened 4
+nested 5
+solid 1
+common shift interval (np.float64(0.8109302162163285), np.float64(2.816263785742443))

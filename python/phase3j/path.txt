@@ -1,0 +1,6 @@
+500 original correct wrong abstain mean draws 181 0 1819 490.298
+500 reduced correct wrong abstain mean draws 193 0 1807 486.4755
+gains losses 12 0
+1960 original correct wrong abstain mean draws 1901 0 99 905.452
+1960 reduced correct wrong abstain mean draws 1901 0 99 882.898
+gains losses 0 0
