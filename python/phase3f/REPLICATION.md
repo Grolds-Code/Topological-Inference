@@ -1,0 +1,3 @@
+# Follow-up freeze after exploration of the primary records
+
+The cap of 160 came from an exploratory sweep. Before using new maps, lock a paired test on 20,000 new independent maps from the primary generator with root seed 391726. Compare the selected rule limited to 160 per site versus the original 1,960 total budget. Share the first draws at each site and simulate the remainder independently. A loss occurs if full is correct and capped is not. Require one-sided exact 95% upper bound on loss probability <1%, one-sided exact 95% wrong-per-map bound <5%, and mean verification draws below 1,000. These are separate bounds. No claim on other distributions or equivalence of conditional errors. No early look.
