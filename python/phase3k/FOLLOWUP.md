@@ -1,0 +1,5 @@
+# Phase 3K follow-up | Is maximum flow necessary for the observed gain?
+
+After seeing the first two 9×9 runs, freeze a comparison with a stronger baseline. New 2,000 primary maps (seed 1169201). Under the same labels, 14 distinct sites, 750 draws and threshold 20, start from the ordinary high frontier and remove a site in ascending index order whenever the remaining high frontier still separates the centre from the edge. Treat every other site as low. Use the same reduced path or high centre as before. Compare against exact minimum and whole frontier. No retries. Record counts and paired correctness differences, plus exact vs greedy certificate sizes. Descriptive only.
+
+For scale diagnostics use 500 new 31×31 maps (seed 1169202) with the original wide design. Evaluate exact minimum on the routine split and, separately, the true label map (infeasible oracle for diagnosis only), at 14, 24 and 40 sites with 750 events each, common draws. Record structural feasibility, true positives, true negatives, errors, abstention, mean draws. The oracle is not an estimate of attainable performance. No changes to main study.
