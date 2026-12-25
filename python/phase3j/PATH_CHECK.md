@@ -1,0 +1,3 @@
+# Additional check after exhaustive enumeration
+
+The first attempted oracle counted the centre on an open low path. Exhaustive 3×3 enumeration refuted it. With all other path sites low, either centre state rules out enclosure. The original locked experiments remain unchanged. Freeze a fresh 2,000 primary-map comparison (seed 1058301) of 3I audit-only versus removing the centre check only on low escape paths. Representative caps 500 and 1,960. Use the same scout and site outcome streams within each comparison, as in the main study. Report change in correct calls and draws, errors, abstentions and paired losses. Descriptive. Do not change historical policies.
