@@ -1,0 +1,4 @@
+correct capped/full, gains, losses, wrong capped 13456 13456 0 0 0
+loss upper, wrong upper 0.00014977539622296283 0.00014977539622296283
+draws capped/full, relative reduction 785.695 1958.5472 0.5988378528738036
+pass True

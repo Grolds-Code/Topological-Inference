@@ -1,5 +1,7 @@
 # TDA Engine | Python research pilot 0.1
 
+[Phase 3F](phase3f/README.md) tests independent verification of spatial enclosures, sample cost and the failure of checks under shared selection bias.
+
 [Phase 3E](phase3e/README.md) separates the value of skipping irrelevant audits from the value of changing their order, including exact small-grid and sequential verification checks.
 
 [Phase 3D](phase3d/README.md) tests when three linked registries and a biased audit can identify a spatial enclosure. Includes exact counterexamples and a path-based decision rule.
