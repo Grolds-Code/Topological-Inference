@@ -1,0 +1,5 @@
+# Descriptive diagnostic after the main analysis
+
+Five queries definitely separated on the 36-site graph appeared connected on the rebuilt 17-site graph. For all shared queries hold recorded labels fixed and isolate graph construction. Compare induced original links vs rebuilt three-neighbour links, crossed with the original hull restricted to retained vertices vs the rebuilt hull. Summarise reversals among those five and all shared queries. Compare complete-case deletion against restricting the full graph with all N/A blocked. Treat this as an exploratory decomposition. It does not determine which graph represents physical access.
+
+On the 36-site graph, for each of the 19 incomplete sites separately, compute how many of the 75 unresolved queries would become identified if that site's missing service indicators were all YES, or all NO, keeping all other unknowns unresolved. These are scenario counts. Publish only aggregate ranges, no recommendations for particular facilities.
