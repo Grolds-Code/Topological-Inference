@@ -1,0 +1,72 @@
+primary8 2000 enclosed 1027 raw errors 80
+policy TP TN wrong abstain wrong/answered visits events feasible both_if_pairs
+frontier 0 891 0 1109 0.0 2.178 95.82 894 -
+minimum 0 891 0 1109 0.0 2.178 95.82 894 -
+adaptive 0 888 0 1112 0.0 2.187 129.83 894 -
+random 0 0 0 2000 NA 0.0 0.0 0 -
+spread 0 0 0 2000 NA 0.001 0.75 2 -
+primary14 2000 enclosed 1027 raw errors 80
+policy TP TN wrong abstain wrong/answered visits events feasible both_if_pairs
+frontier 506 891 0 603 0.0 5.542 210.1 1472 -
+minimum 579 891 0 530 0.0 6.056 228.48 1555 -
+adaptive 569 905 0 526 0.0 6.157 286.16 1555 -
+random 0 0 0 2000 NA 0.0 0.38 1 -
+spread 0 0 0 2000 NA 0.001 0.75 2 -
+gain lower upper pp wrong_upper pass 7.1081 5.5357 8.6804 0.0014967448951882837 True
+primary20 2000 enclosed 1027 raw errors 80
+policy TP TN wrong abstain wrong/answered visits events feasible both_if_pairs
+frontier 966 891 0 143 0.0 9.598 337.55 1999 -
+minimum 969 891 0 140 0.0 9.384 332.07 2000 -
+adaptive 920 925 0 155 0.0 9.604 421.51 2000 -
+random 0 1 0 1999 0.0 0.004 0.55 2 -
+spread 0 0 0 2000 NA 0.001 0.75 2 -
+replicate14 2000 enclosed 977 raw errors 67
+policy TP TN wrong abstain wrong/answered visits events feasible both_if_pairs
+frontier 479 951 0 570 0.0 5.526 217.23 1515 -
+minimum 546 951 0 503 0.0 5.988 232.18 1589 -
+adaptive 537 972 0 491 0.0 6.121 290.02 1589 -
+random 0 0 0 2000 NA 0.001 0.75 2 -
+spread 0 0 0 2000 NA 0.004 3.38 9 -
+gain lower upper pp wrong_upper pass 6.8577 5.2721 8.4433 0.0014967448951882837 True
+large14 500 enclosed 247 raw errors 18
+policy TP TN wrong abstain wrong/answered visits events feasible both_if_pairs
+frontier 0 234 0 266 0.0 3.494 157.17 235 -
+minimum 0 234 0 266 0.0 3.494 157.17 235 -
+adaptive 0 222 0 278 0.0 3.478 213.84 235 -
+random 0 0 0 500 NA 0.0 0.0 0 -
+spread 0 0 0 500 NA 0.0 0.0 0 -
+step14 500 enclosed 257 raw errors 221
+policy TP TN wrong abstain wrong/answered visits events feasible both_if_pairs
+frontier 127 20 0 353 0.0 3.57 107.78 151 -
+minimum 142 20 0 338 0.0 3.958 120.15 168 -
+adaptive 140 20 0 340 0.0 3.954 154.44 168 -
+random 0 0 0 500 NA 0.0 0.0 0 -
+spread 0 0 0 500 NA 0.0 0.0 0 -
+irregular14 500 enclosed 252 raw errors 106
+policy TP TN wrong abstain wrong/answered visits events feasible both_if_pairs
+frontier 54 159 0 287 0.0 4.554 395.93 410 -
+minimum 61 159 0 280 0.0 4.816 410.85 424 -
+adaptive 92 205 0 203 0.0 6.408 330.11 424 -
+random 0 0 0 500 NA 0.01 7.5 5 -
+spread 0 0 0 500 NA 0.084 63.0 42 -
+shared14 500 enclosed 254 raw errors 25
+policy TP TN wrong abstain wrong/answered visits events feasible both_if_pairs
+frontier 0 223 2 275 0.00889 3.336 287.98 385 -
+minimum 0 223 2 275 0.00889 3.456 304.48 396 -
+adaptive 0 225 11 264 0.04661 3.556 307.3 396 -
+random 0 0 0 500 NA 0.0 0.0 0 -
+spread 0 0 0 500 NA 0.0 0.0 0 -
+wide14 500 enclosed 249 raw errors 13
+policy TP TN wrong abstain wrong/answered visits events feasible both_if_pairs
+frontier 0 0 0 500 NA 0.006 4.5 3 -
+minimum 0 0 0 500 NA 0.006 4.5 3 -
+adaptive 0 0 0 500 NA 0.006 0.27 3 -
+random 0 0 0 500 NA 0.0 0.0 0 -
+spread 0 0 0 500 NA 0.006 4.5 3 -
+pairs14 1000 enclosed 500 raw errors 500
+policy TP TN wrong abstain wrong/answered visits events feasible both_if_pairs
+frontier 491 0 0 509 0.0 10.145 621.38 1000 0
+minimum 491 0 0 509 0.0 10.145 621.38 1000 0
+adaptive 384 336 0 280 0.0 11.339 583.92 1000 257
+random 0 0 0 1000 NA 0.0 0.0 0 0
+spread 0 0 0 1000 NA 0.0 0.0 0 0

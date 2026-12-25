@@ -1,0 +1,10 @@
+primary8 50 matched
+primary14 50 matched
+primary20 50 matched
+replicate14 50 matched
+large14 50 matched
+step14 50 matched
+irregular14 50 matched
+shared14 50 matched
+wide14 50 matched
+pairs14 100 matched

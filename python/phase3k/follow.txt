@@ -1,0 +1,15 @@
+arm feasible TP TN wrong abstain mean_draws
+maps 2000 enclosed 949
+frontier 1513 478 950 0 572 214.95
+prune 1584 537 950 0 513 229.72
+minimum 1584 537 950 0 513 229.72
+maps 500 enclosed 248
+routine14 0 0 0 0 500 0.0
+oracle14 0 0 0 0 500 0.0
+routine24 443 165 112 0 223 566.68
+oracle24 447 184 134 0 182 559.28
+routine40 500 194 112 0 194 645.84
+oracle40 500 219 134 0 147 630.77
+shorter vs prune, equal, longer 0 2000 0
+minimum wins losses vs 2 59 0
+minimum wins losses vs 7 0 0

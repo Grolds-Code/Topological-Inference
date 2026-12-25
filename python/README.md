@@ -1,5 +1,7 @@
 # TDA Engine | Python research pilot 0.1
 
+[Phase 3K](phase3k/README.md) compares minimum-cut audit placement, pruning and adaptive checks under separate location and event limits. See the [proofs and limitations](phase3k/THEORY.md).
+
 [Phase 3J](phase3j/README.md) tests when an independent audit at one site can calibrate a biased map. See the [identifiability results](phase3j/THEORY.md) and [paired controls](phase3j/follow.txt).
 
 [Phase 3I](phase3i/README.md) evaluates sequential confirmation under a fixed audit budget. See the [error guarantee](phase3i/THEORY.md) and [2027 Kenya feasibility concept](phase3i/PILOT_2027.md).
