@@ -1,0 +1,14 @@
+# Phase 3G | Prospective internal protocol
+
+Freeze before simulation. Can representative scouting recover enclosures completely invisible to routine observation? Keep the 3F four-neighbour target (low centre disconnected from edge), high if p > .30. No tuning on results.
+
+Primary seed 725031. Generate 10,000 independent 9×9 maps. Grow a connected low interior from centre by uniformly adding distinct adjacent sites inside the central 5×5 square to a uniformly chosen size 5–14. Surround by its entire four-neighbour high frontier. Add independent 10% exterior high clutter. With probability half, open by clearing a straight ray from a randomly chosen extreme interior site in a uniformly chosen cardinal direction to the edge. Verify labels independently by boundary flooding. Rates .125 and .50, routine q=.125 everywhere as in 3F hidden. Draw 200 routine samples per site. All methods have the same ceiling of 1,960 additional draws. Use paired maps and common site prefixes, separate independent confirmation. No retries.
+
+- Frozen routine proposal with all 1,960 available for confirmation (3F full rule).
+- Uniform representative scouting, 10 draws per site.
+- Uncertainty scouting, 5 per site then 81 blocks of 5 allocated to smallest absolute log likelihood ratio, ties by site index.
+- Adaptive breadth-first scouting from centre, classify neighbours on demand in fixed up/down/left/right order. At each visited site draw blocks of 5 until absolute log likelihood ratio reaches 4 or 50 draws. Stop search on reaching a low edge or exhausting component. If 810 draws run out, default unvisited to low. 
+
+All scouts use Bernoulli likelihood ratio .50 vs .125, high if positive. Use 3F proposal on completed labels. Reserve 1,150 for independent exact 5% directional joint confirmation split evenly over proposal sites. Discard unused scouting capacity. Report actual draws. Baseline scout rules share the same topology readout.
+
+Primary success requires adaptive minus uniform correct enclosure confirmations per true enclosure to have paired normal two-sided 95% lower endpoint above zero, plus one-sided 95% exact upper bound on adaptive wrong decisions per map below 5%. Report counts, errors among answers, correct absences, abstentions and proposal accuracy. Secondary comparisons descriptive. Repeat primary design on seed 725032, 10,000 maps. Stress seeds 725033–36 respectively, 2,000 each, changing one condition at a time (i) representative rates .28/.32 with routine constant .28, (ii) scout shares routine bias, (iii) both scout and confirmation share bias, (iv) 13×13 grid with central 9×9 growth and size 15–30, uniform and uncertainty budgets spread as evenly as possible for their respective initial passes, remainder in complete 5-draw blocks for uncertainty. No pooling for primary inference. Synthetic only.
