@@ -1,0 +1,15 @@
+# Phase 3H | Internal protocol before evaluation
+
+Question: when hidden site probabilities vary, can we increase verified enclosure recovery under the Phase 3G cap? No routine information enters any decision. The target remains low centre with no four-neighbour low escape at 0.30. Low includes equality. Unused scouting draws can be transferred to fresh independent confirmation. Fix one proposal, no retries. Use Phase 3F exact directional tests at 5%, split confirmation evenly. No tuning on outcomes.
+
+Generate 4,000 independent Phase 3G 9×9 shapes per run, seeds 836101 and 836102 (replication). Independently sample each low p uniformly on [.06,.19] and each high p on [.46,.68]. Pair methods by common map and per-site prefixes within two independent streams. 1,960 draws total per method, up to 810 scouting.
+
+1. Original Phase 3G adaptive search and fixed reserve.
+2. Same search with all unused scouting budget recycled into confirmation.
+3. Unknown-rate search with recycling. Same breadth-first order. Inspect blocks of five, stop locally when squared deviation of count from 0.30n reaches 4n(0.30)(0.70) or n reaches 50. Use empirical rate and zero for unseen sites. Propose using 3F.
+4. Same unknown-rate search with marked relative H0 persistence. If centre high use it. For escape choose a minimum-bottleneck path. For enclosure consider frontiers of centre components as level increases from .30 to just below escape. Choose smallest frontier, breaking ties toward largest minimum frontier rate and then earliest level. Recycle unused budget. This is the primary candidate.
+5. Uniform scouting then graph Laplacian smoothing with leave-one-site-out squared loss over lambda 0, .05, .25, 1, 4, 16 (zero smoothing uses neighbour average for held-out predictions). Use 3F threshold readout. Also report unsmoothed uniform. 
+
+Primary success in each run requires the paired normal 95% lower endpoint for improvement of method 4 over 1 in correct positive calls per true enclosure above zero and one-sided exact 95% upper bound on wrong decisions per map below .05. Separately report 4 vs 3 to isolate persistence, 2 vs 1 for recycling and 3 vs 2 for unknown-rate scouting. Report errors among answers and abstentions. Other comparisons descriptive.
+
+Secondary seeds 836103 through 836107, 1,000 maps each in order. (i) Smooth 9×9 Gaussian noise fields, reflected sigma 1.2, p=.06+.62 expit(2z) for within-map standardized z, include high centres. (ii) Phase 3G 13×13 geometries. (iii) Independent blocks of ten observations per site sharing beta-distributed probability around p with intraclass correlation .25, both streams independent. Also verify candidate with one observation per full block. (iv) Spatially coherent selection bias in both streams, multiply odds by 1/7 within central 7×7 square. (v) Double budget and scout cap on primary geometry. Unless specified use primary design. Uniform scout remainder in index order. Independent confirmation means fresh events even after recycling. Simulation only. No deployment or clinical claims.
