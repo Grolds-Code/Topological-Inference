@@ -1,0 +1,7 @@
+maps 4000 enclosed 2067
+policy correct TP TN wrong abstain unvisited paths
+unknown 3501 1640 1861 0 499 148 1957
+marked 2875 1645 1230 0 1125 1412 1957
+hybrid 3506 1645 1861 0 494 148 1957
+gain/lower/upper pp 0.125 0.01549 0.23451
+wrong upper 0.0007486526880177799 pass True

@@ -1,0 +1,4 @@
+0.125 0.5 16 high sites, centre, separator, total 27.6892 327.0882 354.7774
+0.125 0.5 32 high sites, centre, separator, total 27.6892 109.0294 136.7186
+0.28 0.32 16 high sites, centre, separator, total 2462.3191 30308.6879 32771.007
+0.28 0.32 32 high sites, centre, separator, total 2462.3191 10102.896 12565.2151

@@ -1,5 +1,7 @@
 # TDA Engine | Python research pilot 0.1
 
+[Phase 3H](phase3h/README.md) separates the effects of budget allocation, unknown-rate scouting and marked persistence. See the [weighted separator bound](phase3h/THEORY.md) and [validation design](phase3h/VALIDATION.md).
+
 [Phase 3G](phase3g/README.md) tests adaptive recovery of hidden enclosures and derives [sampling limits](phase3g/THEORY.md) from possible escape paths.
 
 [Phase 3F](phase3f/README.md) tests independent verification of spatial enclosures, sample cost and the failure of checks under shared selection bias.

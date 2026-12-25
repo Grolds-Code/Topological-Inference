@@ -1,0 +1,87 @@
+primary 4000 enclosed 2053
+policy TP TN wrong abstain wrong/answered wrong_upper mean_scout mean_total
+fixed 1338 1769 0 893 0.0 0.0007487 324.96 1469.71
+recycle 1587 1793 0 620 0.0 0.0007487 324.96 1956.05
+unknown 1652 1852 0 496 0.0 0.0007487 528.52 1956.02
+marked 1660 1245 0 1095 0.0 0.0007487 528.52 1955.22
+smooth 3 255 0 3742 0.0 0.0007487 810.0 1959.81
+uniform 354 1067 0 2579 0.0 0.0007487 810.0 1957.08
+recycle - fixed gain/lower/upper pp 12.1286 10.5983 13.6589
+unknown - recycle gain/lower/upper pp 3.1661 1.4447 4.8875
+marked - unknown gain/lower/upper pp 0.3897 0.0882 0.6912
+marked - fixed gain/lower/upper pp 15.6844 13.8687 17.5
+pass True
+replicate 4000 enclosed 1977
+policy TP TN wrong abstain wrong/answered wrong_upper mean_scout mean_total
+fixed 1241 1819 0 940 0.0 0.0007487 324.43 1469.33
+recycle 1486 1837 0 677 0.0 0.0007487 324.43 1956.25
+unknown 1572 1933 0 495 0.0 0.0007487 528.36 1956.27
+marked 1577 1276 0 1147 0.0 0.0007487 528.36 1955.45
+smooth 5 247 0 3748 0.0 0.0007487 810.0 1959.81
+uniform 317 1161 0 2522 0.0 0.0007487 810.0 1957.15
+recycle - fixed gain/lower/upper pp 12.3925 10.8478 13.9372
+unknown - recycle gain/lower/upper pp 4.35 2.5208 6.1792
+marked - unknown gain/lower/upper pp 0.2529 -0.0092 0.515
+marked - fixed gain/lower/upper pp 16.9954 15.1168 18.8741
+pass True
+smooth 1000 enclosed 6
+policy TP TN wrong abstain wrong/answered wrong_upper mean_scout mean_total
+fixed 0 723 0 277 0.0 0.0029912 192.37 1341.91
+recycle 0 741 0 259 0.0 0.0029912 192.37 1959.66
+unknown 0 692 0 308 0.0 0.0029912 308.0 1959.75
+marked 0 631 0 369 0.0 0.0029912 308.0 1958.85
+smooth 0 676 0 324 0.0 0.0029912 810.0 1959.55
+uniform 0 617 0 383 0.0 0.0029912 810.0 1959.43
+recycle - fixed gain/lower/upper pp 0.0 0.0 0.0
+unknown - recycle gain/lower/upper pp 0.0 0.0 0.0
+marked - unknown gain/lower/upper pp 0.0 0.0 0.0
+marked - fixed gain/lower/upper pp 0.0 0.0 0.0
+large 1000 enclosed 485
+policy TP TN wrong abstain wrong/answered wrong_upper mean_scout mean_total
+fixed 89 420 0 491 0.0 0.0029912 656.01 1798.65
+recycle 131 431 0 438 0.0 0.0029912 656.01 1953.07
+unknown 48 216 0 736 0.0 0.0029912 797.56 1955.45
+marked 48 76 0 876 0.0 0.0029912 797.56 1953.53
+smooth 0 48 0 952 0.0 0.0029912 810.0 1957.9
+uniform 0 140 0 860 0.0 0.0029912 810.0 1955.37
+recycle - fixed gain/lower/upper pp 8.6598 5.7324 11.5871
+unknown - recycle gain/lower/upper pp -17.1134 -20.8823 -13.3445
+marked - unknown gain/lower/upper pp 0.0 -0.5721 0.5721
+marked - fixed gain/lower/upper pp -8.4536 -11.627 -5.2802
+cluster 1000 enclosed 477
+policy TP TN wrong abstain wrong/answered wrong_upper mean_scout mean_total
+fixed 25 201 0 774 0.0 0.0029912 258.9 1405.8
+recycle 39 228 0 733 0.0 0.0029912 258.9 1957.61
+unknown 69 278 0 653 0.0 0.0029912 395.02 1957.44
+marked 69 155 0 776 0.0 0.0029912 395.02 1956.48
+smooth 0 56 0 944 0.0 0.0029912 810.0 1959.88
+uniform 9 112 0 879 0.0 0.0029912 810.0 1958.37
+one_per_block 0 8 0 992 0.0 0.0029912 395.02 1956.48
+recycle - fixed gain/lower/upper pp 2.935 1.0238 4.8462
+unknown - recycle gain/lower/upper pp 6.2893 3.7499 8.8287
+marked - unknown gain/lower/upper pp 0.0 0.0 0.0
+marked - fixed gain/lower/upper pp 9.2243 6.2598 12.1888
+bias 1000 enclosed 484
+policy TP TN wrong abstain wrong/answered wrong_upper mean_scout mean_total
+fixed 0 490 470 40 0.489583 0.4965011 393.94 1543.94
+recycle 0 499 475 26 0.48768 0.5015045 393.94 1960.0
+unknown 0 493 472 35 0.489119 0.4985028 565.02 1960.0
+marked 0 464 429 107 0.480403 0.4553745 565.02 1957.32
+smooth 0 463 435 102 0.48441 0.4614041 810.0 1960.0
+uniform 0 492 472 36 0.489627 0.4985028 810.0 1959.99
+recycle - fixed gain/lower/upper pp 0.0 0.0 0.0
+unknown - recycle gain/lower/upper pp 0.0 0.0 0.0
+marked - unknown gain/lower/upper pp 0.0 0.0 0.0
+marked - fixed gain/lower/upper pp 0.0 0.0 0.0
+double 1000 enclosed 499
+policy TP TN wrong abstain wrong/answered wrong_upper mean_scout mean_total
+fixed 401 454 0 145 0.0 0.0029912 319.68 2615.6
+recycle 410 454 0 136 0.0 0.0029912 319.68 3916.14
+unknown 463 482 0 55 0.0 0.0029912 526.48 3916.14
+marked 464 325 0 211 0.0 0.0029912 526.48 3915.27
+smooth 2 80 0 918 0.0 0.0029912 1620.0 3919.85
+uniform 281 416 0 303 0.0 0.0029912 1620.0 3916.51
+recycle - fixed gain/lower/upper pp 1.8036 0.6348 2.9725
+unknown - recycle gain/lower/upper pp 10.6212 7.8032 13.4393
+marked - unknown gain/lower/upper pp 0.2004 -0.1924 0.5932
+marked - fixed gain/lower/upper pp 12.6253 9.604 15.6465
