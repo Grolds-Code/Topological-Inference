@@ -1,0 +1,3 @@
+high False boundary crossing 0.04647818847629453
+high True boundary crossing 0.03995425489543159
+mean bound, mean realized cost, ratio of means, recovered 258.9108059436196 959.94 3.7076088674685765 45

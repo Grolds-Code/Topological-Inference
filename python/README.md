@@ -1,5 +1,7 @@
 # TDA Engine | Python research pilot 0.1
 
+[Phase 3I](phase3i/README.md) evaluates sequential confirmation under a fixed audit budget. See the [error guarantee](phase3i/THEORY.md) and [2027 Kenya feasibility concept](phase3i/PILOT_2027.md).
+
 [Phase 3H](phase3h/README.md) separates the effects of budget allocation, unknown-rate scouting and marked persistence. See the [weighted separator bound](phase3h/THEORY.md) and [validation design](phase3h/VALIDATION.md).
 
 [Phase 3G](phase3g/README.md) tests adaptive recovery of hidden enclosures and derives [sampling limits](phase3g/THEORY.md) from possible escape paths.

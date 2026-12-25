@@ -1,0 +1,7 @@
+primary 3000 matched
+replication 3000 matched
+large 40 matched
+smooth 40 matched
+cluster 40 matched
+bias 40 matched
+near 40 matched
