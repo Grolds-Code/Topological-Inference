@@ -1,0 +1,44 @@
+primary 10000 enclosed 4956
+method proposal_correct TP TN wrong abstain wrong/answered mean_draws
+routine 5044 0 476 0 9524 0.0 1960.0
+uniform 6708 577 2383 0 7040 0.0 1956.436
+uncertain 7668 1583 3704 0 4713 0.0 1956.111
+adaptive 9485 2887 4736 0 2377 0.0 1501.543
+gain, lower, upper, wrong/map upper 0.4661017 0.4520995 0.4801039 0.0002995
+pass True
+replication 10000 enclosed 4996
+method proposal_correct TP TN wrong abstain wrong/answered mean_draws
+routine 5004 0 473 0 9527 0.0 1960.0
+uniform 6654 604 2415 0 6981 0.0 1956.387
+uncertain 7636 1562 3691 0 4747 0.0 1956.13
+adaptive 9501 2874 4699 0 2427 0.0 1500.827
+gain, lower, upper, wrong/map upper 0.4543635 0.4403889 0.4683381 0.0002995
+pass True
+near 2000 enclosed 1032
+method proposal_correct TP TN wrong abstain wrong/answered mean_draws
+routine 968 0 0 0 2000 NA 1959.442
+uniform 975 0 1 0 1999 0.0 1958.252
+uncertain 1001 0 1 0 1999 0.0 1958.33
+adaptive 996 0 1 1 1998 0.5 1474.6
+gain, lower, upper, wrong/map upper 0.0 0.0 0.0 0.0023697
+blind_scout 2000 enclosed 983
+method proposal_correct TP TN wrong abstain wrong/answered mean_draws
+routine 1017 0 106 0 1894 0.0 1960.0
+uniform 1017 0 101 0 1899 0.0 1959.93
+uncertain 1017 0 109 0 1891 0.0 1960.0
+adaptive 1017 0 107 0 1893 0.0 1583.125
+gain, lower, upper, wrong/map upper 0.0 0.0 0.0 0.0014967
+shared 2000 enclosed 974
+method proposal_correct TP TN wrong abstain wrong/answered mean_draws
+routine 1026 0 1026 974 0 0.487 1960.0
+uniform 1026 0 909 864 227 0.48731 1959.928
+uncertain 1026 0 999 944 57 0.485847 1960.0
+adaptive 1026 0 1018 966 16 0.486895 1580.455
+gain, lower, upper, wrong/map upper 0.0 0.0 0.0 0.5016391
+large 2000 enclosed 1013
+method proposal_correct TP TN wrong abstain wrong/answered mean_draws
+routine 987 0 44 0 1956 0.0 1960.0
+uniform 1022 0 221 0 1779 0.0 1955.668
+uncertain 1002 0 292 0 1708 0.0 1955.766
+adaptive 1742 60 835 0 1105 0.0 1845.359
+gain, lower, upper, wrong/map upper 0.05923 0.0446862 0.0737738 0.0014967

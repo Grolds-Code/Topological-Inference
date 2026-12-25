@@ -1,0 +1,2 @@
+(0.125, 0.5) per pivotal high 5.748801237444591 12 gates 69 uniform n, cutoff, total, risk bound 58 17 4698 0.04347452421803384
+(0.28, 0.32) per pivotal high 615.2268068537248 12 gates 7383 uniform n, cutoff, total, risk bound 5480 1643 443880 0.04978333429392821

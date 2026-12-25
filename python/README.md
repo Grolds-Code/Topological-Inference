@@ -1,5 +1,7 @@
 # TDA Engine | Python research pilot 0.1
 
+[Phase 3G](phase3g/README.md) tests adaptive recovery of hidden enclosures and derives [sampling limits](phase3g/THEORY.md) from possible escape paths.
+
 [Phase 3F](phase3f/README.md) tests independent verification of spatial enclosures, sample cost and the failure of checks under shared selection bias.
 
 [Phase 3E](phase3e/README.md) separates the value of skipping irrelevant audits from the value of changing their order, including exact small-grid and sequential verification checks.

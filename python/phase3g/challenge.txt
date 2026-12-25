@@ -1,0 +1,6 @@
+irregular independent sites 4000 enclosed 715
+method TP TN wrong abstain
+uniform 308 1980 0 1712
+Gaussian 33 1267 0 2700
+uncertain 452 2771 0 777
+adaptive 575 2958 0 467
