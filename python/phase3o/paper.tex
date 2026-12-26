@@ -1,0 +1,140 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm]{geometry}
+\usepackage{graphicx,amsmath,booktabs}
+\usepackage{xcolor}
+\definecolor{ink}{RGB}{16,54,76}
+\definecolor{teal}{RGB}{12,104,100}
+\setlength\parindent{0pt}
+\setlength\parskip{6pt}
+\newcommand{\head}[1]{\section*{\color{ink}#1}}
+\newcommand{\tagline}[1]{{\small\bfseries\color{teal}#1}\par\smallskip}
+\pagestyle{myheadings}
+\markright{\small Grold Otieno Mboya \quad / \quad Missing labels and spatial connectivity}
+\begin{document}
+\thispagestyle{plain}
+\tagline{METHODS \quad / \quad WORKING PAPER \quad / \quad 27 DECEMBER 2026}
+{\LARGE\bfseries\color{ink}Can one map explain every connection?\\[5pt]
+Repairing reachability after spatial deletion\par}
+\medskip
+{\large Grold Otieno Mboya}\par
+\smallskip
+\textit{Working draft for author and independent review. No peer review or field validation.}
+\head{Abstract}
+Rebuilding a neighbourhood graph after records disappear can connect locations even when every assignment of the missing labels forbids a path. We study three distinct requirements for repair. An edge constraint protects all retained pairs under every labelling. Correcting only logically impossible answers protects individual predictions under binary loss. A further test decides whether a single completion explains an entire set of answers. The distinction matters in a controlled deletion study of historical opening-schedule flags on 1,388 Kenyan ward points. Across 299,535 repeated queries, edge repair removed 2,778 definite contradictions but reduced total error by only 849. Individual correction removed all 2,778 without changing any ambiguous prediction. We give a constructive test for joint feasibility and examine its failures. The reference is the unmasked graph, whose links and labels can themselves be wrong.
+
+\head{1 \quad What disappeared?}
+Suppose that a ward's location is known but its opening schedule is absent. A map analyst can retain the location as an unknown or discard the record and find new neighbours. The second operation changes which paths can exist. An extreme example has three retained vertices $s,u,t$ in a chain, with $u$ closed and $s,t$ open. Add a missing leaf at $s$. If rebuilding introduces $st$, the new path survives even though no state of the leaf can open the old chain.
+
+We study connected components of the positive subgraph, a zero-dimensional topological question. No inference about persistent loops, disease incidence or travel times follows. The spatial construction is motivated by health mapping, where empirical accessibility analysis requires much richer geographic information [4].
+
+\textbf{Scope.} We assume a known finite undirected graph $G=(V,E)$, missing vertices $D$ with unrestricted binary states, retained vertices $R=V\setminus D$ and retained positives $P\subseteq R$. A completion opens $P\cup X$ for some $X\subseteq D$. A query asks if a positive start reaches an open member of a fixed target set $B\subseteq V$, allowing paths of length zero. All paths use open vertices only. Reachability increases with $X$, so $X=\emptyset,D$ give sharp endpoints. Unknown geography or a constrained missingness model requires separate treatment.
+
+\newpage
+\head{2 \quad Which rebuilt graphs respect every bound?}
+Write $I=G[R]$. Form $T$ by joining every pair of retained neighbours of each component of $G[D]$. Keep the edges of $I$. This is the standard graph torso [1]. Let $B_-=B\cap R$ and enlarge it to $B_+$ by adding the retained neighbours of every deleted component meeting $B$.
+
+\textbf{Lemma.} On $P$, the lower graph is $I[P]$ with targets $B_-$ and the upper graph is $T[P]$ with targets $B_+$. These graphs also give the exact extremes for retained pairs.
+
+\textit{Proof.} With missing vertices closed only induced edges remain. With all open, compress each excursion through a deleted component to its attachment edge. If the path ends at a deleted target, stop at the last attachment. Conversely, expand each added edge within its component and append a path to a deleted target if required. Erase cycles from the resulting walk. This is the torso path argument with a terminal extension. \hfill$\rule{5pt}{5pt}$
+
+\textbf{Proposition 1.} For every $P$ and every pair in $P$, connectivity in $H[P]$ lies between the original extremes exactly when
+\[
+                      I\subseteq H\subseteq T .
+\]
+\textit{Proof.} Edge inclusion preserves paths. For necessity, take $P$ to be just the endpoints of a disputed edge. A missing induced edge violates the lower bound and an edge outside the torso violates the upper bound. \hfill$\rule{5pt}{5pt}$
+
+Thus $H^*=I\cup(H\cap T)$ uniquely minimises the number of changed edges subject to this guarantee. Every forced edit is necessary and any other edit costs one more. This objective ignores predictive loss. With fixed surviving targets the same sandwich suffices, but can be stronger than needed. For instance, join two leaves of a star with the centre as sole target and no deletions. Target reachability is unchanged for every $P$, even though this added edge lies outside $T$.
+
+\textbf{Proposition 2 (fixed targets).} For a specified start $s$, write $(A,U)\preceq(C,W)$ when for every $P$ containing $s$, success in $A[P]$ to $U$ implies success in $C[P]$ to $W$. This holds exactly when every chordless path in $A$ from $s$ stopping at its first $U$ vertex contains, on its vertex set, a path in $C$ from $s$ to $W$.
+
+\textit{Proof.} Use the path vertex set as $P$ for necessity. Conversely a shortest successful path is chordless and stops at its first target. The stipulated second path stays in $P$. This includes singleton paths. \hfill$\rule{5pt}{5pt}$
+
+Apply the criterion twice, from $(I,B_-)$ to $(H,B_-)$ and then to $(T,B_+)$, for each allowed start. It is a minimal path-set argument [2]. Enumerating witnesses may require exponential time. For a single observed $P$, two floods suffice to obtain the bounds.
+
+\newpage
+\head{3 \quad Can all the answers coexist?}
+\tagline{An exploratory extension after examining the edge repair}
+For one query let $L,U$ be its sharp bounds, $h$ its rebuilt answer and $y$ its unmasked answer. The nearest feasible bit is $q=L\lor(h\land U)$. Since $L\leq y\leq U$,
+\[
+              {\bf1}\{h\ne y\}-{\bf1}\{q\ne y\}={\bf1}\{q\ne h\}.
+\]
+Indeed, the rule changes a prediction only when the two bounds agree against it. If the bounds differ, either answer can occur. Thus no change on that query can improve binary loss for every completion. This is a pointwise statement. The possible answers to several queries can depend on the same missing vertex [3].
+
+\textbf{Example.} Let $s_1,s_2,t$ be retained positives, all adjacent only to a single hidden vertex $d$. Take $t$ as sole target. Each start has bounds $[0,1]$. The pair of answers $(1,0)$ satisfies both intervals. Opening $d$ connects both starts, and closing it separates both. No completion gives the proposed pair.
+
+\textbf{Proposition 3 (common completion).} Let $Y,N\subseteq P$ be the starts required to succeed and fail, respectively. Let $F$ be the union of components of $G[P]$ meeting $N$. Define
+\[
+          X_0=D\setminus\{d\in D:\ d\text{ has a neighbour in }F\}.
+\]
+A common completion exists exactly when $F\cap B=\emptyset$ and every start in $Y$ reaches a target in $G[P\cup X_0]$. When feasible, $X_0$ is one such completion.
+
+\textit{Proof.} An open retained target in $F$ already contradicts a required failure. In any feasible completion, no successful path can touch $F$ or a hidden neighbour of $F$. Such contact would give a start in $N$ a route to the same target by undirectedness. Hence all required successful paths survive in $P\cup X_0$. Conversely, under this assignment $F$ is isolated from all other open vertices. If it contains no target, every required failure holds. The second condition supplies the successes. \hfill$\rule{5pt}{5pt}$
+
+Two floods and a neighbourhood scan suffice, linear in vertices plus edges with adjacency lists. Our small-graph reference uses dense matrices, with quadratic storage and scanning. The constructed assignment need not be unique or most probable. The argument does not extend directly to directed referral systems or constraints on the number of missing positives.
+
+\textbf{Implication.} An interface returning independent flags can use $q$ while labelling ambiguous answers. An interface claiming one coherent reconstruction must check joint feasibility. On failure it should retain the uncertainty and withhold that reconstruction. The check does not select which uncertain answers to reverse.
+
+\newpage
+\head{4 \quad A controlled deletion study in Kenya}
+A 2020 facility register mirror [5] yielded 11,761 of 12,394 records with a unique normalised county and ward key in [6]. After filtering for coordinates and interpretable flags, 1,388 of 1,450 ward points remained. A ward was positive if any linked facility reported yes for the flag, negative if all reported no. We considered whole-day, holiday, weekend and late-night schedules separately. The linked records do not establish whether facilities were open on a particular date.
+
+Within each of 47 counties we joined each ward to its three nearest neighbours by great-circle distance, symmetrised and added a minimum spanning tree. Targets were original convex hull vertices in a local equirectangular projection. We hid $\min(\lfloor0.30n\rfloor,n-6)$ wards uniformly without replacement or nearest to a random ward including itself, with 100 draws per design per county. One draw covered all flags. Positive retained starts were interior to both hulls. Rebuilds used surviving original targets. Upper bounds allowed hidden original targets. Truth for scoring was the fully labelled original graph.
+
+\textbf{Design status.} The edge comparison was locked before this replay on previously examined inputs. Query correction and joint feasibility were added after inspection. Masks can recur and queries share wards, graphs and flags. We report descriptive totals only. Every error has equal weight.
+
+\begin{center}
+\includegraphics[width=.97\linewidth]{errors.pdf}
+\end{center}
+{\small\textbf{Figure 1.} False connections and missed connections relative to the unmasked graph. Labels give total errors per 1,000 eligible queries. Denominators are 150,161 random and 149,374 clustered. The two methods of repair have different objectives.}
+
+\begin{center}
+\small
+\begin{tabular}{lrrrr}
+\toprule
+&\multicolumn{2}{c}{Random}&\multicolumn{2}{c}{Clustered}\\
+Method & False yes & False no & False yes & False no\\
+\midrule
+Induced &0&33,648&0&7,510\\
+Rebuilt &7,628&9,701&3,167&3,546\\
+Edge repair &4,288&12,730&1,786&4,389\\
+Query repair &5,728&9,701&2,289&3,546\\
+\bottomrule
+\end{tabular}
+\end{center}
+\newpage
+\head{5 \quad Where the guarantees stop}
+The rebuild contradicted 1,900 of 13,680 definite separations under random deletion and 878 of 19,399 under clustered deletion. It lost no definite connections. Edge repair removed 22,051 and 11,412 links respectively across draws, restoring all definite answers. But on ambiguous starts it increased errors by 1,589 and 340. Under random deletion, it helped 19 counties and hurt 24 despite a pooled improvement of 311 errors. Under clustered deletion it helped 25 and hurt 11.
+
+\begin{center}
+\includegraphics[width=.88\linewidth]{geography.pdf}
+\end{center}
+{\small\textbf{Figure 2.} Change in errors per 1,000 queries after edge repair relative to rebuilding. Dots mark ward points [6]. Circles mark coordinate-wise county medians, with area in squared points $16+3|\text{change}|$. Isiolo had no eligible queries and has no circle. Symbols may overlap. This is a sensitivity map, with no administrative boundaries or estimates of health need.}
+
+\textbf{Joint feasibility.} A field is one county, mask draw and schedule with at least one eligible start. The rebuilt answers were incompatible in 1,177 of 17,616 random fields and 488 of 17,435 clustered fields. Even after query correction, 177 and 31 fields respectively had no common completion. Every unmasked reference vector passed. The 208 residual failures count repeated scenarios, not unique places.
+
+\textbf{What to test next.} Freeze a second geography and link rule before opening its outcomes. Obtain a dated, independently checked frame and a documented pattern of record loss. Compare query correction against simply retaining the three states definite yes, definite no and unresolved. Report coverage, error costs and joint failures by area. A wrong original graph can make every guarantee misleading. Even perfect reconstruction would not validate the map as a model of care.
+
+\newpage
+\head{6 \quad Verification and research context}
+\textbf{Relation to prior work.} The torso construction and separation argument are established [1]. Minimal path sets are standard in reliability [2], and reasoning across possible completions has a long history in database research [3]. The graph sandwich here follows from testing pairs in isolation. The most useful candidate for further theoretical review is the common-completion criterion for a shared target set. We make no priority claim. A focused search cannot establish that the criterion is absent from related literatures.
+
+\textbf{Implementation checks.} For every simple graph on four labelled vertices, the tests enumerate all retained sets, active subsets and candidate rebuilds, comparing the edge criterion to independent transitive closure. Singleton targets include deleted targets. For three vertices, the tests enumerate both graphs and both target sets for the implication criterion. They also enumerate every graph, target set and assignment of five vertex states (closed, hidden, open unrestricted, required success and required failure) and compare the constructive joint test with direct enumeration of hidden states.
+
+The recorded county totals reproduce the earlier analysis for every county and mask design. For every draw, both retained-graph endpoints were checked against floods on the original graph. These checks share preprocessing and cannot detect systematic input errors. Random and clustered draws are two stress scenarios. Neither estimates the actual missing-data mechanism.
+
+\textbf{Materials.} See \texttt{Grolds-Code/Topological-Inference} on branch \texttt{python-pilot}. The directory \texttt{python/phase3o} includes code, county aggregates, tests, figures and a search note. The locked protocol is at commit \texttt{aae4378}. The adjacent Phase 3N manifest pins input versions and checksums. Source records are excluded. This AI-assisted draft requires author verification of derivations, provenance, reuse terms and interpretation before submission.
+
+\head{Selected references and data}
+\small
+[1] Marx D, O'Sullivan B, Razgon I. Linear-time algorithms for constrained separation and applications. \textit{ACM Transactions on Algorithms}. Definition 2.5 and Proposition 2.7.
+
+[2] Rai S, Soh S. \textit{Telecommunication Network Reliability}. Encyclopedia of Life Support Systems. Network reliability and path sets.
+
+[3] Console M, Guagliardo P, Libkin L, Toussaint E. Coping with incomplete data, recent advances. \textit{PODS 2020}, pp. 33--47.
+
+[4] Moturi AK et al. Geographic accessibility to public and private health facilities in Kenya in 2021. \textit{Frontiers in Public Health}. 2022, 10, 1002975. DOI 10.3389/fpubh.2022.1002975.
+
+[5] Kenya Master Health Facility List, 2020 CSV via MrLoU1s/afya-atlas, revision \texttt{132e2b7}.
+
+[6] Open Admin Data. Kenya administrative divisions, ward points, revision \texttt{60f5076}.
+\end{document}

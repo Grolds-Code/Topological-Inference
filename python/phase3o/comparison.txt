@@ -1,0 +1,12 @@
+Missing coordinates Nyandarua kiritta
+register matched total 11761 12394 ward coverage 1388 1450 counties 47
+random induced 150161 0 33648 33648
+random rebuilt 150161 7628 9701 17329
+random repaired 150161 4288 12730 17018
+random projected 150161 5728 9701 15429
+random better tied worse 19 3 24
+cluster induced 149374 0 7510 7510
+cluster rebuilt 149374 3167 3546 6713
+cluster repaired 149374 1786 4389 6175
+cluster projected 149374 2289 3546 5835
+cluster better tied worse 25 10 11

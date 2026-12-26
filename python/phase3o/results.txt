@@ -1,0 +1,9 @@
+Missing coordinates Nyandarua kiritta
+register matched total 11761 12394 ward coverage 1388 1450 counties 47
+mask method queries impossible certain strict_gain strict_loss false_yes false_no ambiguous_errors changed added_edges removed_edges
+random induced 150161 13680 86818 0 0 0 33648 33648 31575 0 57532
+random rebuilt 150161 13680 86818 1900 0 7628 9701 15429 0 0 0
+random repaired 150161 13680 86818 0 0 4288 12730 17018 6369 0 22051
+cluster induced 149374 19399 112987 0 0 0 7510 7510 7131 0 23509
+cluster rebuilt 149374 19399 112987 878 0 3167 3546 5835 0 0 0
+cluster repaired 149374 19399 112987 0 0 1786 4389 6175 2224 0 11412

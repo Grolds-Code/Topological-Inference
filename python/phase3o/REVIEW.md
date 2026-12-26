@@ -1,0 +1,17 @@
+# Focused prior-art review | 27 December 2026
+
+Scope was public web search of papers, repositories and abstracts. We sought direct logical precedents and competing explanations for apparent novelty. We included sources bearing on reachability under vertex deletion, missing spatial records, shared completions or the Kenyan application. We set aside implementations with no relevant argument and models answering only a probabilistic prediction question. Search families below are reproducible starting points. This is a targeted review with no deduplicated database export, independent screening or claim to systematic coverage.
+
+| Search family | Evidence | Consequence |
+|---|---|---|
+| graph torso separator path preservation deleted vertices | [Marx, O’Sullivan and Razgon, Definition 2.5 and Proposition 2.7](https://www.cs.bme.hu/~dmarx/papers/marx-tw-reduction-talg.pdf) | Credit the compression lemma. The pairwise sandwich is a short consequence once two-site positive sets are allowed. |
+| coherent network reliability minimal path sets | [Rai and Soh, §1.3](https://eolss.net/Sample-Chapters/C05/E6-108-13-00.pdf) | Fixed-target comparison uses familiar minimal success sets. Enumerating paths can be expensive. |
+| incomplete databases certain possible answers possible worlds | [Console et al., PODS 2020](https://www.pure.ed.ac.uk/ws/portalfiles/portal/157812273/Coping_with_Incomplete_CONSOLE_DOA25032020_AFV.pdf) | Distinguish certainty for a single query from existence of a common world. The distinction itself predates this work. |
+| graph sandwich problems required forbidden connectivity vertex failures | [Graph sandwich problems](https://scispace.com/pdf/graph-sandwich-problems-276h4a18yt.pdf) | Edge constraints and simultaneous answer constraints concern different variables. No conclusion of priority from a limited search. |
+| vertex deletion in Delaunay triangulations | [TU Eindhoven, chapter 4](https://pure.tue.nl/ws/portalfiles/portal/46911070/740382-1.pdf#page=63) | Geometric retriangulation is established. Distinguish geometric deletion from the label-dependent target problem in [Phase 3N](../phase3n/MANUSCRIPT.md). |
+| spatial lag missing observations neighbourhood matrix | [Spatial lag dependence in the presence of missing observations](https://ideas.repec.org/a/spr/anresc/v60y2018i1d10.1007_s00168-015-0737-2.html) | Related missing-data issue. A spatial regression estimand differs from binary reachability. |
+| Kenya health facilities travel time geographic accessibility | [Moturi et al.](https://doi.org/10.3389/fpubh.2022.1002975) | Use independent access modelling to challenge the choice of graph. An opening flag cannot stand in for accessibility. |
+
+## What merits external review
+
+The candidate contribution is a constructive common-completion test for an undirected graph with independent unknown vertex states and one shared target set, coupled with measurement of failures after marginal correction. It may be a special case of existing graph-realisation or network-tomography results. Before claiming novelty, search MathSciNet, zbMATH, DBLP and Scopus for inverse reachability, consistent failure diagnosis, connected graph partitions with prescribed terminals and simultaneous possible answers. Trace citations in both directions, record exclusions and ask an independent graph theorist to attempt a reduction or counterexample. Separate any software paper from a methods paper by contribution and disclose overlap.
