@@ -1,0 +1,15 @@
+Missing coordinates Nyandarua kiritta
+register matched total 11761 12394 ward coverage 1388 1450 counties 47
+rule endpoint positive_wards queries certain_separated strict rebuilt_rim certain_connected lost_fixed lost_rebuilt masks_with_strict
+3 pct80 16 8311 560 225 262 5033 0 0 158
+3 pct50 26 13348 0 0 0 11662 0 0 0
+3 pct90 12 6443 782 156 183 3034 0 0 153
+3 count3 19 10496 142 10 10 5554 0 0 10
+D pct80 16 8311 0 0 0 7077 0 0 0
+D pct50 26 13348 0 0 0 13239 0 0 0
+D pct90 12 6443 0 0 0 4188 0 0 0
+D count3 19 10496 0 0 0 9493 0 0 0
+radius pct80 16 8311 2026 0 22 3452 0 0 0
+radius pct50 26 13348 4148 0 306 7502 0 0 0
+radius pct90 12 6443 2185 0 37 1301 0 0 0
+radius count3 19 10496 4343 0 23 3078 0 0 0

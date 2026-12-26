@@ -1,0 +1,2351 @@
+county,mask,rule,schedule,queries,certainly_separate,new_link_reversals,rebuilt_rim_reversals,certainly_connected,lost_fixed_rim,lost_rebuilt_rim,masks_with_reversals
+Baringo,random,3,Open_whole_day,849,17,6,10,571,0,0,
+Baringo,random,3,Open_public_holidays,449,82,7,8,142,0,0,
+Baringo,random,3,Open_weekends,838,84,0,9,430,0,0,
+Baringo,random,3,Open_late_night,319,133,4,6,0,0,0,
+Baringo,random,3,all,2455,316,17,33,1143,0,0,14
+Baringo,random,2,Open_whole_day,849,94,47,48,390,0,0,
+Baringo,random,2,Open_public_holidays,449,108,10,10,96,0,0,
+Baringo,random,2,Open_weekends,838,187,44,47,246,0,0,
+Baringo,random,2,Open_late_night,319,175,1,1,0,0,0,
+Baringo,random,2,all,2455,564,102,106,732,0,0,36
+Baringo,random,5,Open_whole_day,849,0,0,0,794,0,0,
+Baringo,random,5,Open_public_holidays,449,15,9,9,196,0,0,
+Baringo,random,5,Open_weekends,838,36,1,1,616,0,0,
+Baringo,random,5,Open_late_night,319,28,11,11,58,0,0,
+Baringo,random,5,all,2455,79,21,21,1664,0,0,11
+Baringo,random,D,Open_whole_day,849,0,0,0,753,0,0,
+Baringo,random,D,Open_public_holidays,449,35,0,0,183,0,0,
+Baringo,random,D,Open_weekends,838,36,0,0,591,0,0,
+Baringo,random,D,Open_late_night,319,51,0,0,58,0,0,
+Baringo,random,D,all,2455,122,0,0,1585,0,0,0
+Baringo,random,radius,Open_whole_day,849,54,0,0,401,0,0,
+Baringo,random,radius,Open_public_holidays,449,249,0,0,0,0,0,
+Baringo,random,radius,Open_weekends,838,159,0,0,285,0,0,
+Baringo,random,radius,Open_late_night,319,190,0,0,0,0,0,
+Baringo,random,radius,all,2455,652,0,0,686,0,0,0
+Baringo,cluster,3,Open_whole_day,780,64,2,2,634,0,0,
+Baringo,cluster,3,Open_public_holidays,420,169,24,24,162,0,0,
+Baringo,cluster,3,Open_weekends,788,208,0,0,452,0,0,
+Baringo,cluster,3,Open_late_night,301,189,4,4,0,0,0,
+Baringo,cluster,3,all,2289,630,30,30,1248,0,0,14
+Baringo,cluster,2,Open_whole_day,780,155,20,20,459,0,0,
+Baringo,cluster,2,Open_public_holidays,420,187,16,16,111,0,0,
+Baringo,cluster,2,Open_weekends,788,330,20,20,293,0,0,
+Baringo,cluster,2,Open_late_night,301,207,0,0,0,0,0,
+Baringo,cluster,2,all,2289,879,56,56,863,0,0,18
+Baringo,cluster,5,Open_whole_day,780,0,0,0,752,0,0,
+Baringo,cluster,5,Open_public_holidays,420,34,17,20,248,0,0,
+Baringo,cluster,5,Open_weekends,788,159,42,42,496,0,0,
+Baringo,cluster,5,Open_late_night,301,114,41,44,55,0,0,
+Baringo,cluster,5,all,2289,307,100,106,1551,0,0,39
+Baringo,cluster,D,Open_whole_day,780,0,0,0,772,0,0,
+Baringo,cluster,D,Open_public_holidays,420,110,0,0,205,0,0,
+Baringo,cluster,D,Open_weekends,788,159,0,0,492,0,0,
+Baringo,cluster,D,Open_late_night,301,150,0,0,55,0,0,
+Baringo,cluster,D,all,2289,419,0,0,1524,0,0,0
+Baringo,cluster,radius,Open_whole_day,780,77,0,0,517,0,0,
+Baringo,cluster,radius,Open_public_holidays,420,325,0,0,0,0,0,
+Baringo,cluster,radius,Open_weekends,788,221,0,0,369,0,0,
+Baringo,cluster,radius,Open_late_night,301,260,0,0,0,0,0,
+Baringo,cluster,radius,all,2289,883,0,0,886,0,0,0
+Bomet,random,3,Open_whole_day,759,0,0,0,673,0,0,
+Bomet,random,3,Open_public_holidays,207,0,0,0,152,0,0,
+Bomet,random,3,Open_weekends,866,0,0,0,834,0,0,
+Bomet,random,3,Open_late_night,207,0,0,0,152,0,0,
+Bomet,random,3,all,2039,0,0,0,1811,0,0,0
+Bomet,random,2,Open_whole_day,759,0,0,0,524,0,0,
+Bomet,random,2,Open_public_holidays,207,125,66,69,57,0,0,
+Bomet,random,2,Open_weekends,866,0,0,0,638,0,0,
+Bomet,random,2,Open_late_night,207,131,72,75,57,0,0,
+Bomet,random,2,all,2039,256,138,144,1276,0,0,45
+Bomet,random,5,Open_whole_day,759,0,0,0,721,0,0,
+Bomet,random,5,Open_public_holidays,207,0,0,0,152,0,0,
+Bomet,random,5,Open_weekends,866,0,0,0,853,0,0,
+Bomet,random,5,Open_late_night,207,0,0,0,152,0,0,
+Bomet,random,5,all,2039,0,0,0,1878,0,0,0
+Bomet,random,D,Open_whole_day,759,0,0,0,716,0,0,
+Bomet,random,D,Open_public_holidays,207,0,0,0,164,0,0,
+Bomet,random,D,Open_weekends,866,0,0,0,851,0,0,
+Bomet,random,D,Open_late_night,207,0,0,0,164,0,0,
+Bomet,random,D,all,2039,0,0,0,1895,0,0,0
+Bomet,random,radius,Open_whole_day,759,322,0,19,105,0,0,
+Bomet,random,radius,Open_public_holidays,207,101,0,0,57,0,0,
+Bomet,random,radius,Open_weekends,866,0,0,0,340,0,0,
+Bomet,random,radius,Open_late_night,207,101,0,0,57,0,0,
+Bomet,random,radius,all,2039,524,0,19,559,0,0,0
+Bomet,cluster,3,Open_whole_day,791,0,0,0,777,0,0,
+Bomet,cluster,3,Open_public_holidays,176,0,0,0,157,0,0,
+Bomet,cluster,3,Open_weekends,829,0,0,0,829,0,0,
+Bomet,cluster,3,Open_late_night,176,0,0,0,157,0,0,
+Bomet,cluster,3,all,1972,0,0,0,1920,0,0,0
+Bomet,cluster,2,Open_whole_day,791,0,0,0,737,0,0,
+Bomet,cluster,2,Open_public_holidays,176,41,10,10,67,0,0,
+Bomet,cluster,2,Open_weekends,829,0,0,0,777,0,0,
+Bomet,cluster,2,Open_late_night,176,41,10,10,67,0,0,
+Bomet,cluster,2,all,1972,82,20,20,1648,0,0,10
+Bomet,cluster,5,Open_whole_day,791,0,0,0,784,0,0,
+Bomet,cluster,5,Open_public_holidays,176,0,0,0,157,0,0,
+Bomet,cluster,5,Open_weekends,829,0,0,0,829,0,0,
+Bomet,cluster,5,Open_late_night,176,0,0,0,157,0,0,
+Bomet,cluster,5,all,1972,0,0,0,1927,0,0,0
+Bomet,cluster,D,Open_whole_day,791,0,0,0,791,0,0,
+Bomet,cluster,D,Open_public_holidays,176,0,0,0,161,0,0,
+Bomet,cluster,D,Open_weekends,829,0,0,0,829,0,0,
+Bomet,cluster,D,Open_late_night,176,0,0,0,161,0,0,
+Bomet,cluster,D,all,1972,0,0,0,1942,0,0,0
+Bomet,cluster,radius,Open_whole_day,791,287,0,8,150,0,0,
+Bomet,cluster,radius,Open_public_holidays,176,40,0,0,67,0,0,
+Bomet,cluster,radius,Open_weekends,829,0,0,0,501,0,0,
+Bomet,cluster,radius,Open_late_night,176,40,0,0,67,0,0,
+Bomet,cluster,radius,all,1972,367,0,8,785,0,0,0
+Bungoma,random,3,Open_whole_day,1567,28,23,23,1080,0,0,
+Bungoma,random,3,Open_public_holidays,1175,30,9,18,530,0,0,
+Bungoma,random,3,Open_weekends,1688,0,0,0,1264,0,0,
+Bungoma,random,3,Open_late_night,1034,73,27,37,333,0,0,
+Bungoma,random,3,all,5464,131,59,78,3207,0,0,33
+Bungoma,random,2,Open_whole_day,1567,82,18,19,817,0,0,
+Bungoma,random,2,Open_public_holidays,1175,310,48,70,304,0,0,
+Bungoma,random,2,Open_weekends,1688,75,4,4,1015,0,0,
+Bungoma,random,2,Open_late_night,1034,471,66,91,124,0,0,
+Bungoma,random,2,all,5464,938,136,184,2260,0,0,50
+Bungoma,random,5,Open_whole_day,1567,0,0,0,1555,0,0,
+Bungoma,random,5,Open_public_holidays,1175,0,0,0,906,0,0,
+Bungoma,random,5,Open_weekends,1688,0,0,0,1613,0,0,
+Bungoma,random,5,Open_late_night,1034,0,0,0,769,0,0,
+Bungoma,random,5,all,5464,0,0,0,4843,0,0,0
+Bungoma,random,D,Open_whole_day,1567,0,0,0,1493,0,0,
+Bungoma,random,D,Open_public_holidays,1175,0,0,0,644,0,0,
+Bungoma,random,D,Open_weekends,1688,0,0,0,1636,0,0,
+Bungoma,random,D,Open_late_night,1034,35,0,0,367,0,0,
+Bungoma,random,D,all,5464,35,0,0,4140,0,0,0
+Bungoma,random,radius,Open_whole_day,1567,254,0,35,458,0,0,
+Bungoma,random,radius,Open_public_holidays,1175,568,0,25,210,0,0,
+Bungoma,random,radius,Open_weekends,1688,459,0,23,771,0,0,
+Bungoma,random,radius,Open_late_night,1034,662,0,25,0,0,0,
+Bungoma,random,radius,all,5464,1943,0,108,1439,0,0,0
+Bungoma,cluster,3,Open_whole_day,1556,66,0,0,1356,0,0,
+Bungoma,cluster,3,Open_public_holidays,1123,59,0,3,958,0,0,
+Bungoma,cluster,3,Open_weekends,1691,0,0,0,1622,0,0,
+Bungoma,cluster,3,Open_late_night,992,195,8,11,643,0,0,
+Bungoma,cluster,3,all,5362,320,8,14,4579,0,0,2
+Bungoma,cluster,2,Open_whole_day,1556,114,19,19,1309,0,0,
+Bungoma,cluster,2,Open_public_holidays,1123,497,36,36,508,0,0,
+Bungoma,cluster,2,Open_weekends,1691,119,0,0,1429,0,0,
+Bungoma,cluster,2,Open_late_night,992,633,30,30,193,0,0,
+Bungoma,cluster,2,all,5362,1363,85,85,3439,0,0,44
+Bungoma,cluster,5,Open_whole_day,1556,0,0,0,1556,0,0,
+Bungoma,cluster,5,Open_public_holidays,1123,0,0,0,1090,0,0,
+Bungoma,cluster,5,Open_weekends,1691,0,0,0,1673,0,0,
+Bungoma,cluster,5,Open_late_night,992,0,0,0,966,0,0,
+Bungoma,cluster,5,all,5362,0,0,0,5285,0,0,0
+Bungoma,cluster,D,Open_whole_day,1556,0,0,0,1522,0,0,
+Bungoma,cluster,D,Open_public_holidays,1123,0,0,0,960,0,0,
+Bungoma,cluster,D,Open_weekends,1691,0,0,0,1689,0,0,
+Bungoma,cluster,D,Open_late_night,992,189,0,0,528,0,0,
+Bungoma,cluster,D,all,5362,189,0,0,4699,0,0,0
+Bungoma,cluster,radius,Open_whole_day,1556,397,0,0,813,0,0,
+Bungoma,cluster,radius,Open_public_holidays,1123,635,0,0,317,0,0,
+Bungoma,cluster,radius,Open_weekends,1691,611,0,8,893,0,0,
+Bungoma,cluster,radius,Open_late_night,992,792,0,0,0,0,0,
+Bungoma,cluster,radius,all,5362,2435,0,8,2023,0,0,0
+Busia,random,3,Open_whole_day,851,366,169,196,74,0,0,
+Busia,random,3,Open_public_holidays,577,349,72,114,74,0,0,
+Busia,random,3,Open_weekends,908,287,188,231,153,0,0,
+Busia,random,3,Open_late_night,292,141,2,9,74,0,0,
+Busia,random,3,all,2628,1143,431,550,375,0,0,61
+Busia,random,2,Open_whole_day,851,618,91,114,74,0,0,
+Busia,random,2,Open_public_holidays,577,420,12,49,74,0,0,
+Busia,random,2,Open_weekends,908,435,72,137,136,0,0,
+Busia,random,2,Open_late_night,292,173,0,3,74,0,0,
+Busia,random,2,all,2628,1646,175,303,358,0,0,39
+Busia,random,5,Open_whole_day,851,0,0,0,603,0,0,
+Busia,random,5,Open_public_holidays,577,37,9,11,230,0,0,
+Busia,random,5,Open_weekends,908,0,0,0,853,0,0,
+Busia,random,5,Open_late_night,292,68,6,15,74,0,0,
+Busia,random,5,all,2628,105,15,26,1760,0,0,13
+Busia,random,D,Open_whole_day,851,17,0,0,507,0,0,
+Busia,random,D,Open_public_holidays,577,59,0,0,225,0,0,
+Busia,random,D,Open_weekends,908,0,0,0,775,0,0,
+Busia,random,D,Open_late_night,292,89,0,0,74,0,0,
+Busia,random,D,all,2628,165,0,0,1581,0,0,0
+Busia,random,radius,Open_whole_day,851,477,0,22,74,0,0,
+Busia,random,radius,Open_public_holidays,577,379,0,13,74,0,0,
+Busia,random,radius,Open_weekends,908,321,0,13,271,0,0,
+Busia,random,radius,Open_late_night,292,132,0,0,74,0,0,
+Busia,random,radius,all,2628,1309,0,48,493,0,0,0
+Busia,cluster,3,Open_whole_day,800,431,7,36,149,0,0,
+Busia,cluster,3,Open_public_holidays,570,292,0,0,149,0,0,
+Busia,cluster,3,Open_weekends,841,382,0,32,270,0,0,
+Busia,cluster,3,Open_late_night,323,156,0,0,149,0,0,
+Busia,cluster,3,all,2534,1261,7,68,717,0,0,7
+Busia,cluster,2,Open_whole_day,800,486,3,22,149,0,0,
+Busia,cluster,2,Open_public_holidays,570,294,0,0,149,0,0,
+Busia,cluster,2,Open_weekends,841,407,0,23,270,0,0,
+Busia,cluster,2,Open_late_night,323,158,0,0,149,0,0,
+Busia,cluster,2,all,2534,1345,3,45,717,0,0,3
+Busia,cluster,5,Open_whole_day,800,0,0,0,744,0,0,
+Busia,cluster,5,Open_public_holidays,570,103,2,2,437,0,0,
+Busia,cluster,5,Open_weekends,841,0,0,0,841,0,0,
+Busia,cluster,5,Open_late_night,323,134,0,2,149,0,0,
+Busia,cluster,5,all,2534,237,2,4,2171,0,0,2
+Busia,cluster,D,Open_whole_day,800,61,0,0,723,0,0,
+Busia,cluster,D,Open_public_holidays,570,116,0,0,435,0,0,
+Busia,cluster,D,Open_weekends,841,0,0,0,841,0,0,
+Busia,cluster,D,Open_late_night,323,147,0,0,149,0,0,
+Busia,cluster,D,all,2534,324,0,0,2148,0,0,0
+Busia,cluster,radius,Open_whole_day,800,578,0,61,149,0,0,
+Busia,cluster,radius,Open_public_holidays,570,382,0,0,149,0,0,
+Busia,cluster,radius,Open_weekends,841,375,0,0,395,0,0,
+Busia,cluster,radius,Open_late_night,323,150,0,0,149,0,0,
+Busia,cluster,radius,all,2534,1485,0,61,842,0,0,0
+Elgeyo-Marakwet,random,3,Open_whole_day,662,0,0,0,308,0,0,
+Elgeyo-Marakwet,random,3,Open_public_holidays,389,94,13,20,112,0,0,
+Elgeyo-Marakwet,random,3,Open_weekends,582,0,0,0,387,0,0,
+Elgeyo-Marakwet,random,3,Open_late_night,240,104,0,16,112,0,0,
+Elgeyo-Marakwet,random,3,all,1873,198,13,36,919,0,0,6
+Elgeyo-Marakwet,random,2,Open_whole_day,662,0,0,0,244,0,0,
+Elgeyo-Marakwet,random,2,Open_public_holidays,389,225,4,47,108,0,0,
+Elgeyo-Marakwet,random,2,Open_weekends,582,0,0,0,368,0,0,
+Elgeyo-Marakwet,random,2,Open_late_night,240,118,0,19,108,0,0,
+Elgeyo-Marakwet,random,2,all,1873,343,4,66,828,0,0,1
+Elgeyo-Marakwet,random,5,Open_whole_day,662,0,0,0,654,0,0,
+Elgeyo-Marakwet,random,5,Open_public_holidays,389,0,0,0,247,0,0,
+Elgeyo-Marakwet,random,5,Open_weekends,582,0,0,0,548,0,0,
+Elgeyo-Marakwet,random,5,Open_late_night,240,33,0,9,112,0,0,
+Elgeyo-Marakwet,random,5,all,1873,33,0,9,1561,0,0,0
+Elgeyo-Marakwet,random,D,Open_whole_day,662,0,0,0,602,0,0,
+Elgeyo-Marakwet,random,D,Open_public_holidays,389,0,0,0,216,0,0,
+Elgeyo-Marakwet,random,D,Open_weekends,582,0,0,0,521,0,0,
+Elgeyo-Marakwet,random,D,Open_late_night,240,17,0,0,108,0,0,
+Elgeyo-Marakwet,random,D,all,1873,17,0,0,1447,0,0,0
+Elgeyo-Marakwet,random,radius,Open_whole_day,662,104,0,2,263,0,0,
+Elgeyo-Marakwet,random,radius,Open_public_holidays,389,237,0,34,112,0,0,
+Elgeyo-Marakwet,random,radius,Open_weekends,582,102,0,14,323,0,0,
+Elgeyo-Marakwet,random,radius,Open_late_night,240,127,0,19,112,0,0,
+Elgeyo-Marakwet,random,radius,all,1873,570,0,69,810,0,0,0
+Elgeyo-Marakwet,cluster,3,Open_whole_day,607,0,0,0,375,0,0,
+Elgeyo-Marakwet,cluster,3,Open_public_holidays,375,50,4,40,136,0,0,
+Elgeyo-Marakwet,cluster,3,Open_weekends,559,0,0,0,491,0,0,
+Elgeyo-Marakwet,cluster,3,Open_late_night,266,60,0,22,136,0,0,
+Elgeyo-Marakwet,cluster,3,all,1807,110,4,62,1138,0,0,4
+Elgeyo-Marakwet,cluster,2,Open_whole_day,607,0,0,0,375,0,0,
+Elgeyo-Marakwet,cluster,2,Open_public_holidays,375,135,0,70,136,0,0,
+Elgeyo-Marakwet,cluster,2,Open_weekends,559,0,0,0,491,0,0,
+Elgeyo-Marakwet,cluster,2,Open_late_night,266,60,0,22,136,0,0,
+Elgeyo-Marakwet,cluster,2,all,1807,195,0,92,1138,0,0,0
+Elgeyo-Marakwet,cluster,5,Open_whole_day,607,0,0,0,607,0,0,
+Elgeyo-Marakwet,cluster,5,Open_public_holidays,375,0,0,0,247,0,0,
+Elgeyo-Marakwet,cluster,5,Open_weekends,559,0,0,0,559,0,0,
+Elgeyo-Marakwet,cluster,5,Open_late_night,266,38,0,0,136,0,0,
+Elgeyo-Marakwet,cluster,5,all,1807,38,0,0,1549,0,0,0
+Elgeyo-Marakwet,cluster,D,Open_whole_day,607,0,0,0,603,0,0,
+Elgeyo-Marakwet,cluster,D,Open_public_holidays,375,0,0,0,247,0,0,
+Elgeyo-Marakwet,cluster,D,Open_weekends,559,0,0,0,559,0,0,
+Elgeyo-Marakwet,cluster,D,Open_late_night,266,26,0,0,136,0,0,
+Elgeyo-Marakwet,cluster,D,all,1807,26,0,0,1545,0,0,0
+Elgeyo-Marakwet,cluster,radius,Open_whole_day,607,132,0,0,355,0,0,
+Elgeyo-Marakwet,cluster,radius,Open_public_holidays,375,175,0,76,136,0,0,
+Elgeyo-Marakwet,cluster,radius,Open_weekends,559,85,0,25,398,0,0,
+Elgeyo-Marakwet,cluster,radius,Open_late_night,266,85,0,25,136,0,0,
+Elgeyo-Marakwet,cluster,radius,all,1807,477,0,126,1025,0,0,0
+Embu,random,3,Open_whole_day,408,0,0,0,370,0,0,
+Embu,random,3,Open_public_holidays,393,24,12,12,252,0,0,
+Embu,random,3,Open_weekends,712,0,0,0,698,0,0,
+Embu,random,3,Open_late_night,247,49,5,5,86,0,0,
+Embu,random,3,all,1760,73,17,17,1406,0,0,12
+Embu,random,2,Open_whole_day,408,119,69,80,172,0,0,
+Embu,random,2,Open_public_holidays,393,189,60,79,60,0,0,
+Embu,random,2,Open_weekends,712,0,0,0,613,0,0,
+Embu,random,2,Open_late_night,247,161,22,32,0,0,0,
+Embu,random,2,all,1760,469,151,191,845,0,0,66
+Embu,random,5,Open_whole_day,408,0,0,0,401,0,0,
+Embu,random,5,Open_public_holidays,393,0,0,0,354,0,0,
+Embu,random,5,Open_weekends,712,0,0,0,712,0,0,
+Embu,random,5,Open_late_night,247,10,2,2,158,0,0,
+Embu,random,5,all,1760,10,2,2,1625,0,0,1
+Embu,random,D,Open_whole_day,408,0,0,0,393,0,0,
+Embu,random,D,Open_public_holidays,393,0,0,0,251,0,0,
+Embu,random,D,Open_weekends,712,0,0,0,707,0,0,
+Embu,random,D,Open_late_night,247,40,0,0,94,0,0,
+Embu,random,D,all,1760,40,0,0,1445,0,0,0
+Embu,random,radius,Open_whole_day,408,278,0,37,68,0,0,
+Embu,random,radius,Open_public_holidays,393,68,0,0,209,0,0,
+Embu,random,radius,Open_weekends,712,68,0,0,398,0,0,
+Embu,random,radius,Open_late_night,247,207,0,10,0,0,0,
+Embu,random,radius,all,1760,621,0,47,675,0,0,0
+Embu,cluster,3,Open_whole_day,506,0,0,0,478,0,0,
+Embu,cluster,3,Open_public_holidays,477,40,9,9,386,0,0,
+Embu,cluster,3,Open_weekends,747,0,0,0,736,0,0,
+Embu,cluster,3,Open_late_night,343,124,9,9,100,0,0,
+Embu,cluster,3,all,2073,164,18,18,1700,0,0,9
+Embu,cluster,2,Open_whole_day,506,84,28,31,312,0,0,
+Embu,cluster,2,Open_public_holidays,477,260,45,56,65,0,0,
+Embu,cluster,2,Open_weekends,747,0,0,0,696,0,0,
+Embu,cluster,2,Open_late_night,343,240,10,18,0,0,0,
+Embu,cluster,2,all,2073,584,83,105,1073,0,0,33
+Embu,cluster,5,Open_whole_day,506,0,0,0,506,0,0,
+Embu,cluster,5,Open_public_holidays,477,0,0,0,462,0,0,
+Embu,cluster,5,Open_weekends,747,0,0,0,747,0,0,
+Embu,cluster,5,Open_late_night,343,68,26,26,184,0,0,
+Embu,cluster,5,all,2073,68,26,26,1899,0,0,13
+Embu,cluster,D,Open_whole_day,506,0,0,0,506,0,0,
+Embu,cluster,D,Open_public_holidays,477,0,0,0,390,0,0,
+Embu,cluster,D,Open_weekends,747,0,0,0,747,0,0,
+Embu,cluster,D,Open_late_night,343,115,0,0,117,0,0,
+Embu,cluster,D,all,2073,115,0,0,1760,0,0,0
+Embu,cluster,radius,Open_whole_day,506,279,0,17,148,0,0,
+Embu,cluster,radius,Open_public_holidays,477,148,0,0,246,0,0,
+Embu,cluster,radius,Open_weekends,747,148,0,0,426,0,0,
+Embu,cluster,radius,Open_late_night,343,290,0,10,0,0,0,
+Embu,cluster,radius,all,2073,865,0,27,820,0,0,0
+Garissa,random,3,Open_whole_day,916,39,14,14,484,0,0,
+Garissa,random,3,Open_public_holidays,594,117,17,17,202,0,0,
+Garissa,random,3,Open_weekends,968,39,14,14,536,0,0,
+Garissa,random,3,Open_late_night,519,117,11,11,178,0,0,
+Garissa,random,3,all,2997,312,56,56,1400,0,0,21
+Garissa,random,2,Open_whole_day,916,679,286,316,53,0,0,
+Garissa,random,2,Open_public_holidays,594,533,81,95,0,0,0,
+Garissa,random,2,Open_weekends,968,481,254,262,228,0,0,
+Garissa,random,2,Open_late_night,519,489,65,79,0,0,0,
+Garissa,random,2,all,2997,2182,686,752,281,0,0,87
+Garissa,random,5,Open_whole_day,916,0,0,0,745,0,0,
+Garissa,random,5,Open_public_holidays,594,10,2,2,396,0,0,
+Garissa,random,5,Open_weekends,968,0,0,0,818,0,0,
+Garissa,random,5,Open_late_night,519,10,2,2,261,0,0,
+Garissa,random,5,all,2997,20,4,4,2220,0,0,2
+Garissa,random,D,Open_whole_day,916,0,0,0,780,0,0,
+Garissa,random,D,Open_public_holidays,594,17,0,0,366,0,0,
+Garissa,random,D,Open_weekends,968,0,0,0,841,0,0,
+Garissa,random,D,Open_late_night,519,48,0,0,264,0,0,
+Garissa,random,D,all,2997,65,0,0,2251,0,0,0
+Garissa,random,radius,Open_whole_day,916,687,0,2,85,0,0,
+Garissa,random,radius,Open_public_holidays,594,575,0,2,0,0,0,
+Garissa,random,radius,Open_weekends,968,687,0,2,113,0,0,
+Garissa,random,radius,Open_late_night,519,505,0,2,0,0,0,
+Garissa,random,radius,all,2997,2454,0,8,198,0,0,0
+Garissa,cluster,3,Open_whole_day,928,56,0,0,688,0,0,
+Garissa,cluster,3,Open_public_holidays,598,174,4,4,340,0,0,
+Garissa,cluster,3,Open_weekends,1009,56,0,0,769,0,0,
+Garissa,cluster,3,Open_late_night,522,174,4,4,283,0,0,
+Garissa,cluster,3,all,3057,460,8,8,2080,0,0,4
+Garissa,cluster,2,Open_whole_day,928,621,136,207,83,0,0,
+Garissa,cluster,2,Open_public_holidays,598,516,4,89,0,0,0,
+Garissa,cluster,2,Open_weekends,1009,392,111,182,397,0,0,
+Garissa,cluster,2,Open_late_night,522,454,3,58,0,0,0,
+Garissa,cluster,2,all,3057,1983,254,536,480,0,0,32
+Garissa,cluster,5,Open_whole_day,928,0,0,0,797,0,0,
+Garissa,cluster,5,Open_public_holidays,598,47,0,5,463,0,0,
+Garissa,cluster,5,Open_weekends,1009,0,0,0,878,0,0,
+Garissa,cluster,5,Open_late_night,522,47,0,5,394,0,0,
+Garissa,cluster,5,all,3057,94,0,10,2532,0,0,0
+Garissa,cluster,D,Open_whole_day,928,0,0,0,819,0,0,
+Garissa,cluster,D,Open_public_holidays,598,50,0,0,481,0,0,
+Garissa,cluster,D,Open_weekends,1009,0,0,0,900,0,0,
+Garissa,cluster,D,Open_late_night,522,108,0,0,361,0,0,
+Garissa,cluster,D,all,3057,158,0,0,2561,0,0,0
+Garissa,cluster,radius,Open_whole_day,928,535,0,57,141,0,0,
+Garissa,cluster,radius,Open_public_holidays,598,442,0,77,0,0,0,
+Garissa,cluster,radius,Open_weekends,1009,535,0,57,222,0,0,
+Garissa,cluster,radius,Open_late_night,522,404,0,49,0,0,0,
+Garissa,cluster,radius,all,3057,1916,0,240,363,0,0,0
+Homa Bay,random,3,Open_whole_day,1526,0,0,0,893,0,0,
+Homa Bay,random,3,Open_public_holidays,1015,270,33,36,393,0,0,
+Homa Bay,random,3,Open_weekends,1526,0,0,0,893,0,0,
+Homa Bay,random,3,Open_late_night,1015,270,33,36,393,0,0,
+Homa Bay,random,3,all,5082,540,66,72,2572,0,0,11
+Homa Bay,random,2,Open_whole_day,1526,144,20,66,589,0,0,
+Homa Bay,random,2,Open_public_holidays,1015,441,32,34,211,0,0,
+Homa Bay,random,2,Open_weekends,1526,144,20,66,589,0,0,
+Homa Bay,random,2,Open_late_night,1015,441,32,34,211,0,0,
+Homa Bay,random,2,all,5082,1170,104,200,1600,0,0,22
+Homa Bay,random,5,Open_whole_day,1526,0,0,0,1365,0,0,
+Homa Bay,random,5,Open_public_holidays,1015,4,0,0,602,0,0,
+Homa Bay,random,5,Open_weekends,1526,0,0,0,1365,0,0,
+Homa Bay,random,5,Open_late_night,1015,4,0,0,602,0,0,
+Homa Bay,random,5,all,5082,8,0,0,3934,0,0,0
+Homa Bay,random,D,Open_whole_day,1526,0,0,0,1416,0,0,
+Homa Bay,random,D,Open_public_holidays,1015,7,0,0,650,0,0,
+Homa Bay,random,D,Open_weekends,1526,0,0,0,1416,0,0,
+Homa Bay,random,D,Open_late_night,1015,7,0,0,650,0,0,
+Homa Bay,random,D,all,5082,14,0,0,4132,0,0,0
+Homa Bay,random,radius,Open_whole_day,1526,423,0,41,205,0,0,
+Homa Bay,random,radius,Open_public_holidays,1015,772,0,0,71,0,0,
+Homa Bay,random,radius,Open_weekends,1526,423,0,41,205,0,0,
+Homa Bay,random,radius,Open_late_night,1015,772,0,0,71,0,0,
+Homa Bay,random,radius,all,5082,2390,0,82,552,0,0,0
+Homa Bay,cluster,3,Open_whole_day,1533,0,0,0,1272,0,0,
+Homa Bay,cluster,3,Open_public_holidays,977,337,18,62,471,0,0,
+Homa Bay,cluster,3,Open_weekends,1533,0,0,0,1272,0,0,
+Homa Bay,cluster,3,Open_late_night,977,337,18,62,471,0,0,
+Homa Bay,cluster,3,all,5020,674,36,124,3486,0,0,9
+Homa Bay,cluster,2,Open_whole_day,1533,114,62,84,1151,0,0,
+Homa Bay,cluster,2,Open_public_holidays,977,521,19,63,301,0,0,
+Homa Bay,cluster,2,Open_weekends,1533,114,62,84,1151,0,0,
+Homa Bay,cluster,2,Open_late_night,977,521,19,63,301,0,0,
+Homa Bay,cluster,2,all,5020,1270,162,294,2904,0,0,23
+Homa Bay,cluster,5,Open_whole_day,1533,0,0,0,1526,0,0,
+Homa Bay,cluster,5,Open_public_holidays,977,26,1,1,608,0,0,
+Homa Bay,cluster,5,Open_weekends,1533,0,0,0,1526,0,0,
+Homa Bay,cluster,5,Open_late_night,977,26,1,1,608,0,0,
+Homa Bay,cluster,5,all,5020,52,2,2,4268,0,0,1
+Homa Bay,cluster,D,Open_whole_day,1533,0,0,0,1510,0,0,
+Homa Bay,cluster,D,Open_public_holidays,977,55,0,0,875,0,0,
+Homa Bay,cluster,D,Open_weekends,1533,0,0,0,1510,0,0,
+Homa Bay,cluster,D,Open_late_night,977,55,0,0,875,0,0,
+Homa Bay,cluster,D,all,5020,110,0,0,4770,0,0,0
+Homa Bay,cluster,radius,Open_whole_day,1533,426,0,22,794,0,0,
+Homa Bay,cluster,radius,Open_public_holidays,977,766,0,53,156,0,0,
+Homa Bay,cluster,radius,Open_weekends,1533,426,0,22,794,0,0,
+Homa Bay,cluster,radius,Open_late_night,977,766,0,53,156,0,0,
+Homa Bay,cluster,radius,all,5020,2384,0,150,1900,0,0,0
+Isiolo,random,3,Open_whole_day,0,0,0,0,0,0,0,
+Isiolo,random,3,Open_public_holidays,0,0,0,0,0,0,0,
+Isiolo,random,3,Open_weekends,0,0,0,0,0,0,0,
+Isiolo,random,3,Open_late_night,0,0,0,0,0,0,0,
+Isiolo,random,3,all,0,0,0,0,0,0,0,0
+Isiolo,random,2,Open_whole_day,0,0,0,0,0,0,0,
+Isiolo,random,2,Open_public_holidays,0,0,0,0,0,0,0,
+Isiolo,random,2,Open_weekends,0,0,0,0,0,0,0,
+Isiolo,random,2,Open_late_night,0,0,0,0,0,0,0,
+Isiolo,random,2,all,0,0,0,0,0,0,0,0
+Isiolo,random,5,Open_whole_day,0,0,0,0,0,0,0,
+Isiolo,random,5,Open_public_holidays,0,0,0,0,0,0,0,
+Isiolo,random,5,Open_weekends,0,0,0,0,0,0,0,
+Isiolo,random,5,Open_late_night,0,0,0,0,0,0,0,
+Isiolo,random,5,all,0,0,0,0,0,0,0,0
+Isiolo,random,D,Open_whole_day,0,0,0,0,0,0,0,
+Isiolo,random,D,Open_public_holidays,0,0,0,0,0,0,0,
+Isiolo,random,D,Open_weekends,0,0,0,0,0,0,0,
+Isiolo,random,D,Open_late_night,0,0,0,0,0,0,0,
+Isiolo,random,D,all,0,0,0,0,0,0,0,0
+Isiolo,random,radius,Open_whole_day,0,0,0,0,0,0,0,
+Isiolo,random,radius,Open_public_holidays,0,0,0,0,0,0,0,
+Isiolo,random,radius,Open_weekends,0,0,0,0,0,0,0,
+Isiolo,random,radius,Open_late_night,0,0,0,0,0,0,0,
+Isiolo,random,radius,all,0,0,0,0,0,0,0,0
+Isiolo,cluster,3,Open_whole_day,0,0,0,0,0,0,0,
+Isiolo,cluster,3,Open_public_holidays,0,0,0,0,0,0,0,
+Isiolo,cluster,3,Open_weekends,0,0,0,0,0,0,0,
+Isiolo,cluster,3,Open_late_night,0,0,0,0,0,0,0,
+Isiolo,cluster,3,all,0,0,0,0,0,0,0,0
+Isiolo,cluster,2,Open_whole_day,0,0,0,0,0,0,0,
+Isiolo,cluster,2,Open_public_holidays,0,0,0,0,0,0,0,
+Isiolo,cluster,2,Open_weekends,0,0,0,0,0,0,0,
+Isiolo,cluster,2,Open_late_night,0,0,0,0,0,0,0,
+Isiolo,cluster,2,all,0,0,0,0,0,0,0,0
+Isiolo,cluster,5,Open_whole_day,0,0,0,0,0,0,0,
+Isiolo,cluster,5,Open_public_holidays,0,0,0,0,0,0,0,
+Isiolo,cluster,5,Open_weekends,0,0,0,0,0,0,0,
+Isiolo,cluster,5,Open_late_night,0,0,0,0,0,0,0,
+Isiolo,cluster,5,all,0,0,0,0,0,0,0,0
+Isiolo,cluster,D,Open_whole_day,0,0,0,0,0,0,0,
+Isiolo,cluster,D,Open_public_holidays,0,0,0,0,0,0,0,
+Isiolo,cluster,D,Open_weekends,0,0,0,0,0,0,0,
+Isiolo,cluster,D,Open_late_night,0,0,0,0,0,0,0,
+Isiolo,cluster,D,all,0,0,0,0,0,0,0,0
+Isiolo,cluster,radius,Open_whole_day,0,0,0,0,0,0,0,
+Isiolo,cluster,radius,Open_public_holidays,0,0,0,0,0,0,0,
+Isiolo,cluster,radius,Open_weekends,0,0,0,0,0,0,0,
+Isiolo,cluster,radius,Open_late_night,0,0,0,0,0,0,0,
+Isiolo,cluster,radius,all,0,0,0,0,0,0,0,0
+Kajiado,random,3,Open_whole_day,785,0,0,0,736,0,0,
+Kajiado,random,3,Open_public_holidays,409,84,4,7,155,0,0,
+Kajiado,random,3,Open_weekends,852,0,0,0,834,0,0,
+Kajiado,random,3,Open_late_night,482,53,25,25,301,0,0,
+Kajiado,random,3,all,2528,137,29,32,2026,0,0,25
+Kajiado,random,2,Open_whole_day,785,0,0,0,548,0,0,
+Kajiado,random,2,Open_public_holidays,409,229,16,24,71,0,0,
+Kajiado,random,2,Open_weekends,852,0,0,0,742,0,0,
+Kajiado,random,2,Open_late_night,482,69,2,3,253,0,0,
+Kajiado,random,2,all,2528,298,18,27,1614,0,0,12
+Kajiado,random,5,Open_whole_day,785,0,0,0,785,0,0,
+Kajiado,random,5,Open_public_holidays,409,23,0,0,216,0,0,
+Kajiado,random,5,Open_weekends,852,0,0,0,852,0,0,
+Kajiado,random,5,Open_late_night,482,0,0,0,445,0,0,
+Kajiado,random,5,all,2528,23,0,0,2298,0,0,0
+Kajiado,random,D,Open_whole_day,785,0,0,0,777,0,0,
+Kajiado,random,D,Open_public_holidays,409,75,0,0,71,0,0,
+Kajiado,random,D,Open_weekends,852,0,0,0,851,0,0,
+Kajiado,random,D,Open_late_night,482,0,0,0,417,0,0,
+Kajiado,random,D,all,2528,75,0,0,2116,0,0,0
+Kajiado,random,radius,Open_whole_day,785,60,0,0,608,0,0,
+Kajiado,random,radius,Open_public_holidays,409,72,0,0,180,0,0,
+Kajiado,random,radius,Open_weekends,852,60,0,0,653,0,0,
+Kajiado,random,radius,Open_late_night,482,30,0,0,353,0,0,
+Kajiado,random,radius,all,2528,222,0,0,1794,0,0,0
+Kajiado,cluster,3,Open_whole_day,805,0,0,0,805,0,0,
+Kajiado,cluster,3,Open_public_holidays,404,186,0,19,172,0,0,
+Kajiado,cluster,3,Open_weekends,870,0,0,0,870,0,0,
+Kajiado,cluster,3,Open_late_night,482,114,0,19,305,0,0,
+Kajiado,cluster,3,all,2561,300,0,38,2152,0,0,0
+Kajiado,cluster,2,Open_whole_day,805,0,0,0,692,0,0,
+Kajiado,cluster,2,Open_public_holidays,404,256,17,44,98,0,0,
+Kajiado,cluster,2,Open_weekends,870,0,0,0,854,0,0,
+Kajiado,cluster,2,Open_late_night,482,124,0,9,305,0,0,
+Kajiado,cluster,2,all,2561,380,17,53,1949,0,0,9
+Kajiado,cluster,5,Open_whole_day,805,0,0,0,805,0,0,
+Kajiado,cluster,5,Open_public_holidays,404,70,0,0,218,0,0,
+Kajiado,cluster,5,Open_weekends,870,0,0,0,870,0,0,
+Kajiado,cluster,5,Open_late_night,482,0,0,0,433,0,0,
+Kajiado,cluster,5,all,2561,70,0,0,2326,0,0,0
+Kajiado,cluster,D,Open_whole_day,805,0,0,0,805,0,0,
+Kajiado,cluster,D,Open_public_holidays,404,102,0,0,98,0,0,
+Kajiado,cluster,D,Open_weekends,870,0,0,0,870,0,0,
+Kajiado,cluster,D,Open_late_night,482,0,0,0,391,0,0,
+Kajiado,cluster,D,all,2561,102,0,0,2164,0,0,0
+Kajiado,cluster,radius,Open_whole_day,805,72,0,0,621,0,0,
+Kajiado,cluster,radius,Open_public_holidays,404,136,0,0,202,0,0,
+Kajiado,cluster,radius,Open_weekends,870,72,0,0,662,0,0,
+Kajiado,cluster,radius,Open_late_night,482,59,0,0,340,0,0,
+Kajiado,cluster,radius,all,2561,339,0,0,1825,0,0,0
+Kakamega,random,3,Open_whole_day,2257,130,72,76,1424,0,0,
+Kakamega,random,3,Open_public_holidays,1350,558,38,65,346,0,0,
+Kakamega,random,3,Open_weekends,2527,122,64,67,1748,0,0,
+Kakamega,random,3,Open_late_night,1031,699,49,56,0,0,0,
+Kakamega,random,3,all,7165,1509,223,264,3518,0,0,52
+Kakamega,random,2,Open_whole_day,2257,333,39,41,1106,0,0,
+Kakamega,random,2,Open_public_holidays,1350,769,49,70,273,0,0,
+Kakamega,random,2,Open_weekends,2527,325,66,67,1002,0,0,
+Kakamega,random,2,Open_late_night,1031,867,21,37,0,0,0,
+Kakamega,random,2,all,7165,2294,175,215,2381,0,0,61
+Kakamega,random,5,Open_whole_day,2257,0,0,0,2004,0,0,
+Kakamega,random,5,Open_public_holidays,1350,95,18,23,408,0,0,
+Kakamega,random,5,Open_weekends,2527,0,0,0,2368,0,0,
+Kakamega,random,5,Open_late_night,1031,259,33,40,71,0,0,
+Kakamega,random,5,all,7165,354,51,63,4851,0,0,17
+Kakamega,random,D,Open_whole_day,2257,13,0,0,2009,0,0,
+Kakamega,random,D,Open_public_holidays,1350,30,0,0,458,0,0,
+Kakamega,random,D,Open_weekends,2527,16,0,0,2359,0,0,
+Kakamega,random,D,Open_late_night,1031,142,0,0,52,0,0,
+Kakamega,random,D,all,7165,201,0,0,4878,0,0,0
+Kakamega,random,radius,Open_whole_day,2257,395,0,0,1213,0,0,
+Kakamega,random,radius,Open_public_holidays,1350,991,0,43,91,0,0,
+Kakamega,random,radius,Open_weekends,2527,467,0,0,740,0,0,
+Kakamega,random,radius,Open_late_night,1031,836,0,31,0,0,0,
+Kakamega,random,radius,all,7165,2689,0,74,2044,0,0,0
+Kakamega,cluster,3,Open_whole_day,2333,277,0,15,1941,0,0,
+Kakamega,cluster,3,Open_public_holidays,1483,677,0,24,597,0,0,
+Kakamega,cluster,3,Open_weekends,2574,283,38,38,2260,0,0,
+Kakamega,cluster,3,Open_late_night,1086,886,5,5,0,0,0,
+Kakamega,cluster,3,all,7476,2123,43,82,4798,0,0,16
+Kakamega,cluster,2,Open_whole_day,2333,377,1,16,1821,0,0,
+Kakamega,cluster,2,Open_public_holidays,1483,864,2,35,442,0,0,
+Kakamega,cluster,2,Open_weekends,2574,396,1,14,2124,0,0,
+Kakamega,cluster,2,Open_late_night,1086,958,0,9,0,0,0,
+Kakamega,cluster,2,all,7476,2595,4,74,4387,0,0,3
+Kakamega,cluster,5,Open_whole_day,2333,0,0,0,2295,0,0,
+Kakamega,cluster,5,Open_public_holidays,1483,243,51,53,674,0,0,
+Kakamega,cluster,5,Open_weekends,2574,0,0,0,2573,0,0,
+Kakamega,cluster,5,Open_late_night,1086,648,25,25,159,0,0,
+Kakamega,cluster,5,all,7476,891,76,78,5701,0,0,13
+Kakamega,cluster,D,Open_whole_day,2333,34,0,0,2199,0,0,
+Kakamega,cluster,D,Open_public_holidays,1483,11,0,0,791,0,0,
+Kakamega,cluster,D,Open_weekends,2574,77,0,0,2491,0,0,
+Kakamega,cluster,D,Open_late_night,1086,581,0,0,77,0,0,
+Kakamega,cluster,D,all,7476,703,0,0,5558,0,0,0
+Kakamega,cluster,radius,Open_whole_day,2333,379,0,0,1834,0,0,
+Kakamega,cluster,radius,Open_public_holidays,1483,1160,0,17,155,0,0,
+Kakamega,cluster,radius,Open_weekends,2574,510,0,0,1618,0,0,
+Kakamega,cluster,radius,Open_late_night,1086,951,0,15,0,0,0,
+Kakamega,cluster,radius,all,7476,3000,0,32,3607,0,0,0
+Kericho,random,3,Open_whole_day,894,29,16,16,564,0,0,
+Kericho,random,3,Open_public_holidays,341,79,9,9,157,0,0,
+Kericho,random,3,Open_weekends,1105,0,0,0,923,0,0,
+Kericho,random,3,Open_late_night,333,38,6,6,205,0,0,
+Kericho,random,3,all,2673,146,31,31,1849,0,0,20
+Kericho,random,2,Open_whole_day,894,141,12,14,400,0,0,
+Kericho,random,2,Open_public_holidays,341,144,16,16,115,0,0,
+Kericho,random,2,Open_weekends,1105,0,0,0,525,0,0,
+Kericho,random,2,Open_late_night,333,78,8,8,156,0,0,
+Kericho,random,2,all,2673,363,36,38,1196,0,0,17
+Kericho,random,5,Open_whole_day,894,0,0,0,735,0,0,
+Kericho,random,5,Open_public_holidays,341,0,0,0,206,0,0,
+Kericho,random,5,Open_weekends,1105,0,0,0,1074,0,0,
+Kericho,random,5,Open_late_night,333,0,0,0,237,0,0,
+Kericho,random,5,all,2673,0,0,0,2252,0,0,0
+Kericho,random,D,Open_whole_day,894,0,0,0,811,0,0,
+Kericho,random,D,Open_public_holidays,341,11,0,0,164,0,0,
+Kericho,random,D,Open_weekends,1105,0,0,0,1078,0,0,
+Kericho,random,D,Open_late_night,333,12,0,0,188,0,0,
+Kericho,random,D,all,2673,23,0,0,2241,0,0,0
+Kericho,random,radius,Open_whole_day,894,490,0,11,320,0,0,
+Kericho,random,radius,Open_public_holidays,341,170,0,0,115,0,0,
+Kericho,random,radius,Open_weekends,1105,556,0,18,389,0,0,
+Kericho,random,radius,Open_late_night,333,102,0,0,163,0,0,
+Kericho,random,radius,all,2673,1318,0,29,987,0,0,0
+Kericho,cluster,3,Open_whole_day,835,49,22,32,727,0,0,
+Kericho,cluster,3,Open_public_holidays,336,90,13,23,209,0,0,
+Kericho,cluster,3,Open_weekends,1027,0,0,0,1007,0,0,
+Kericho,cluster,3,Open_late_night,348,53,13,23,283,0,0,
+Kericho,cluster,3,all,2546,192,48,78,2226,0,0,26
+Kericho,cluster,2,Open_whole_day,835,154,32,99,551,0,0,
+Kericho,cluster,2,Open_public_holidays,336,189,0,10,131,0,0,
+Kericho,cluster,2,Open_weekends,1027,0,0,0,902,0,0,
+Kericho,cluster,2,Open_late_night,348,135,0,10,205,0,0,
+Kericho,cluster,2,all,2546,478,32,119,1789,0,0,8
+Kericho,cluster,5,Open_whole_day,835,0,0,0,803,0,0,
+Kericho,cluster,5,Open_public_holidays,336,0,0,0,270,0,0,
+Kericho,cluster,5,Open_weekends,1027,0,0,0,1027,0,0,
+Kericho,cluster,5,Open_late_night,348,0,0,0,322,0,0,
+Kericho,cluster,5,all,2546,0,0,0,2422,0,0,0
+Kericho,cluster,D,Open_whole_day,835,0,0,0,835,0,0,
+Kericho,cluster,D,Open_public_holidays,336,57,0,0,192,0,0,
+Kericho,cluster,D,Open_weekends,1027,0,0,0,1027,0,0,
+Kericho,cluster,D,Open_late_night,348,57,0,0,244,0,0,
+Kericho,cluster,D,all,2546,114,0,0,2298,0,0,0
+Kericho,cluster,radius,Open_whole_day,835,449,0,116,334,0,0,
+Kericho,cluster,radius,Open_public_holidays,336,194,0,0,131,0,0,
+Kericho,cluster,radius,Open_weekends,1027,461,0,85,425,0,0,
+Kericho,cluster,radius,Open_late_night,348,136,0,0,205,0,0,
+Kericho,cluster,radius,all,2546,1240,0,201,1095,0,0,0
+Kiambu,random,3,Open_whole_day,2737,0,0,0,1577,0,0,
+Kiambu,random,3,Open_public_holidays,2673,119,65,73,1349,0,0,
+Kiambu,random,3,Open_weekends,3195,0,0,0,2587,0,0,
+Kiambu,random,3,Open_late_night,2339,143,35,41,1242,0,0,
+Kiambu,random,3,all,10944,262,100,114,6755,0,0,50
+Kiambu,random,2,Open_whole_day,2737,215,121,130,1144,0,0,
+Kiambu,random,2,Open_public_holidays,2673,230,45,60,734,0,0,
+Kiambu,random,2,Open_weekends,3195,0,0,0,1918,0,0,
+Kiambu,random,2,Open_late_night,2339,510,87,138,710,0,0,
+Kiambu,random,2,all,10944,955,253,328,4506,0,0,59
+Kiambu,random,5,Open_whole_day,2737,0,0,0,2661,0,0,
+Kiambu,random,5,Open_public_holidays,2673,0,0,0,2289,0,0,
+Kiambu,random,5,Open_weekends,3195,0,0,0,3173,0,0,
+Kiambu,random,5,Open_late_night,2339,0,0,0,1812,0,0,
+Kiambu,random,5,all,10944,0,0,0,9935,0,0,0
+Kiambu,random,D,Open_whole_day,2737,0,0,0,2693,0,0,
+Kiambu,random,D,Open_public_holidays,2673,0,0,0,2432,0,0,
+Kiambu,random,D,Open_weekends,3195,0,0,0,3183,0,0,
+Kiambu,random,D,Open_late_night,2339,0,0,0,2026,0,0,
+Kiambu,random,D,all,10944,0,0,0,10334,0,0,0
+Kiambu,random,radius,Open_whole_day,2737,711,0,30,868,0,0,
+Kiambu,random,radius,Open_public_holidays,2673,592,0,30,870,0,0,
+Kiambu,random,radius,Open_weekends,3195,440,0,30,1367,0,0,
+Kiambu,random,radius,Open_late_night,2339,689,0,30,779,0,0,
+Kiambu,random,radius,all,10944,2432,0,120,3884,0,0,0
+Kiambu,cluster,3,Open_whole_day,2741,0,0,0,2439,0,0,
+Kiambu,cluster,3,Open_public_holidays,2657,171,24,27,2089,0,0,
+Kiambu,cluster,3,Open_weekends,3190,0,0,0,3153,0,0,
+Kiambu,cluster,3,Open_late_night,2359,291,29,32,1707,0,0,
+Kiambu,cluster,3,all,10947,462,53,59,9388,0,0,20
+Kiambu,cluster,2,Open_whole_day,2741,191,61,73,2226,0,0,
+Kiambu,cluster,2,Open_public_holidays,2657,274,6,19,1454,0,0,
+Kiambu,cluster,2,Open_weekends,3190,0,0,0,3037,0,0,
+Kiambu,cluster,2,Open_late_night,2359,743,13,64,1251,0,0,
+Kiambu,cluster,2,all,10947,1208,80,156,7968,0,0,23
+Kiambu,cluster,5,Open_whole_day,2741,0,0,0,2710,0,0,
+Kiambu,cluster,5,Open_public_holidays,2657,0,0,0,2537,0,0,
+Kiambu,cluster,5,Open_weekends,3190,0,0,0,3179,0,0,
+Kiambu,cluster,5,Open_late_night,2359,0,0,0,2064,0,0,
+Kiambu,cluster,5,all,10947,0,0,0,10490,0,0,0
+Kiambu,cluster,D,Open_whole_day,2741,0,0,0,2736,0,0,
+Kiambu,cluster,D,Open_public_holidays,2657,0,0,0,2616,0,0,
+Kiambu,cluster,D,Open_weekends,3190,0,0,0,3190,0,0,
+Kiambu,cluster,D,Open_late_night,2359,0,0,0,2247,0,0,
+Kiambu,cluster,D,all,10947,0,0,0,10789,0,0,0
+Kiambu,cluster,radius,Open_whole_day,2741,844,0,37,1553,0,0,
+Kiambu,cluster,radius,Open_public_holidays,2657,791,0,13,1507,0,0,
+Kiambu,cluster,radius,Open_weekends,3190,620,0,13,2052,0,0,
+Kiambu,cluster,radius,Open_late_night,2359,850,0,13,1352,0,0,
+Kiambu,cluster,radius,all,10947,3105,0,76,6464,0,0,0
+Kilifi,random,3,Open_whole_day,1007,0,0,0,796,0,0,
+Kilifi,random,3,Open_public_holidays,539,140,6,9,164,0,0,
+Kilifi,random,3,Open_weekends,1289,0,0,0,1050,0,0,
+Kilifi,random,3,Open_late_night,412,86,5,8,164,0,0,
+Kilifi,random,3,all,3247,226,11,17,2174,0,0,5
+Kilifi,random,2,Open_whole_day,1007,130,16,18,457,0,0,
+Kilifi,random,2,Open_public_holidays,539,293,2,11,133,0,0,
+Kilifi,random,2,Open_weekends,1289,0,0,0,746,0,0,
+Kilifi,random,2,Open_late_night,412,197,2,11,133,0,0,
+Kilifi,random,2,all,3247,620,20,40,1469,0,0,12
+Kilifi,random,5,Open_whole_day,1007,0,0,0,896,0,0,
+Kilifi,random,5,Open_public_holidays,539,43,13,16,194,0,0,
+Kilifi,random,5,Open_weekends,1289,0,0,0,1171,0,0,
+Kilifi,random,5,Open_late_night,412,23,4,6,194,0,0,
+Kilifi,random,5,all,3247,66,17,22,2455,0,0,9
+Kilifi,random,D,Open_whole_day,1007,0,0,0,932,0,0,
+Kilifi,random,D,Open_public_holidays,539,10,0,0,393,0,0,
+Kilifi,random,D,Open_weekends,1289,0,0,0,1233,0,0,
+Kilifi,random,D,Open_late_night,412,12,0,0,266,0,0,
+Kilifi,random,D,all,3247,22,0,0,2824,0,0,0
+Kilifi,random,radius,Open_whole_day,1007,229,0,0,519,0,0,
+Kilifi,random,radius,Open_public_holidays,539,352,0,0,95,0,0,
+Kilifi,random,radius,Open_weekends,1289,404,0,1,641,0,0,
+Kilifi,random,radius,Open_late_night,412,238,0,0,95,0,0,
+Kilifi,random,radius,all,3247,1223,0,1,1350,0,0,0
+Kilifi,cluster,3,Open_whole_day,986,0,0,0,970,0,0,
+Kilifi,cluster,3,Open_public_holidays,550,171,6,36,252,0,0,
+Kilifi,cluster,3,Open_weekends,1369,0,0,0,1359,0,0,
+Kilifi,cluster,3,Open_late_night,443,106,0,0,252,0,0,
+Kilifi,cluster,3,all,3348,277,6,36,2833,0,0,2
+Kilifi,cluster,2,Open_whole_day,986,163,10,69,573,0,0,
+Kilifi,cluster,2,Open_public_holidays,550,260,0,30,198,0,0,
+Kilifi,cluster,2,Open_weekends,1369,0,0,0,1133,0,0,
+Kilifi,cluster,2,Open_late_night,443,175,0,0,198,0,0,
+Kilifi,cluster,2,all,3348,598,10,99,2102,0,0,2
+Kilifi,cluster,5,Open_whole_day,986,0,0,0,976,0,0,
+Kilifi,cluster,5,Open_public_holidays,550,146,9,31,252,0,0,
+Kilifi,cluster,5,Open_weekends,1369,0,0,0,1363,0,0,
+Kilifi,cluster,5,Open_late_night,443,85,0,0,252,0,0,
+Kilifi,cluster,5,all,3348,231,9,31,2843,0,0,5
+Kilifi,cluster,D,Open_whole_day,986,0,0,0,981,0,0,
+Kilifi,cluster,D,Open_public_holidays,550,43,0,0,395,0,0,
+Kilifi,cluster,D,Open_weekends,1369,0,0,0,1369,0,0,
+Kilifi,cluster,D,Open_late_night,443,43,0,0,318,0,0,
+Kilifi,cluster,D,all,3348,86,0,0,3063,0,0,0
+Kilifi,cluster,radius,Open_whole_day,986,248,0,22,648,0,0,
+Kilifi,cluster,radius,Open_public_holidays,550,364,0,15,134,0,0,
+Kilifi,cluster,radius,Open_weekends,1369,489,0,25,790,0,0,
+Kilifi,cluster,radius,Open_late_night,443,278,0,0,134,0,0,
+Kilifi,cluster,radius,all,3348,1379,0,62,1706,0,0,0
+Kirinyaga,random,3,Open_whole_day,619,0,0,0,614,0,0,
+Kirinyaga,random,3,Open_public_holidays,505,0,0,0,457,0,0,
+Kirinyaga,random,3,Open_weekends,619,0,0,0,607,0,0,
+Kirinyaga,random,3,Open_late_night,374,0,0,0,249,0,0,
+Kirinyaga,random,3,all,2117,0,0,0,1927,0,0,0
+Kirinyaga,random,2,Open_whole_day,619,0,0,0,568,0,0,
+Kirinyaga,random,2,Open_public_holidays,505,0,0,0,401,0,0,
+Kirinyaga,random,2,Open_weekends,619,0,0,0,558,0,0,
+Kirinyaga,random,2,Open_late_night,374,34,7,7,228,0,0,
+Kirinyaga,random,2,all,2117,34,7,7,1755,0,0,7
+Kirinyaga,random,5,Open_whole_day,619,0,0,0,617,0,0,
+Kirinyaga,random,5,Open_public_holidays,505,0,0,0,504,0,0,
+Kirinyaga,random,5,Open_weekends,619,0,0,0,617,0,0,
+Kirinyaga,random,5,Open_late_night,374,0,0,0,370,0,0,
+Kirinyaga,random,5,all,2117,0,0,0,2108,0,0,0
+Kirinyaga,random,D,Open_whole_day,619,0,0,0,617,0,0,
+Kirinyaga,random,D,Open_public_holidays,505,0,0,0,502,0,0,
+Kirinyaga,random,D,Open_weekends,619,0,0,0,618,0,0,
+Kirinyaga,random,D,Open_late_night,374,0,0,0,330,0,0,
+Kirinyaga,random,D,all,2117,0,0,0,2067,0,0,0
+Kirinyaga,random,radius,Open_whole_day,619,0,0,0,547,0,0,
+Kirinyaga,random,radius,Open_public_holidays,505,0,0,0,385,0,0,
+Kirinyaga,random,radius,Open_weekends,619,0,0,0,547,0,0,
+Kirinyaga,random,radius,Open_late_night,374,49,0,0,218,0,0,
+Kirinyaga,random,radius,all,2117,49,0,0,1697,0,0,0
+Kirinyaga,cluster,3,Open_whole_day,596,0,0,0,596,0,0,
+Kirinyaga,cluster,3,Open_public_holidays,463,0,0,0,453,0,0,
+Kirinyaga,cluster,3,Open_weekends,596,0,0,0,596,0,0,
+Kirinyaga,cluster,3,Open_late_night,330,0,0,0,245,0,0,
+Kirinyaga,cluster,3,all,1985,0,0,0,1890,0,0,0
+Kirinyaga,cluster,2,Open_whole_day,596,0,0,0,570,0,0,
+Kirinyaga,cluster,2,Open_public_holidays,463,0,0,0,418,0,0,
+Kirinyaga,cluster,2,Open_weekends,596,0,0,0,570,0,0,
+Kirinyaga,cluster,2,Open_late_night,330,51,0,0,234,0,0,
+Kirinyaga,cluster,2,all,1985,51,0,0,1792,0,0,0
+Kirinyaga,cluster,5,Open_whole_day,596,0,0,0,596,0,0,
+Kirinyaga,cluster,5,Open_public_holidays,463,0,0,0,463,0,0,
+Kirinyaga,cluster,5,Open_weekends,596,0,0,0,596,0,0,
+Kirinyaga,cluster,5,Open_late_night,330,0,0,0,330,0,0,
+Kirinyaga,cluster,5,all,1985,0,0,0,1985,0,0,0
+Kirinyaga,cluster,D,Open_whole_day,596,0,0,0,596,0,0,
+Kirinyaga,cluster,D,Open_public_holidays,463,0,0,0,463,0,0,
+Kirinyaga,cluster,D,Open_weekends,596,0,0,0,596,0,0,
+Kirinyaga,cluster,D,Open_late_night,330,0,0,0,265,0,0,
+Kirinyaga,cluster,D,all,1985,0,0,0,1920,0,0,0
+Kirinyaga,cluster,radius,Open_whole_day,596,0,0,0,577,0,0,
+Kirinyaga,cluster,radius,Open_public_holidays,463,0,0,0,418,0,0,
+Kirinyaga,cluster,radius,Open_weekends,596,0,0,0,577,0,0,
+Kirinyaga,cluster,radius,Open_late_night,330,51,0,0,234,0,0,
+Kirinyaga,cluster,radius,all,1985,51,0,0,1806,0,0,0
+Kisii,random,3,Open_whole_day,1226,177,59,80,649,0,0,
+Kisii,random,3,Open_public_holidays,787,251,19,25,197,0,0,
+Kisii,random,3,Open_weekends,1142,149,53,59,736,0,0,
+Kisii,random,3,Open_late_night,628,368,6,16,59,0,0,
+Kisii,random,3,all,3783,945,137,180,1641,0,0,52
+Kisii,random,2,Open_whole_day,1226,415,87,102,479,0,0,
+Kisii,random,2,Open_public_holidays,787,314,0,0,197,0,0,
+Kisii,random,2,Open_weekends,1142,269,28,32,582,0,0,
+Kisii,random,2,Open_late_night,628,434,0,5,59,0,0,
+Kisii,random,2,all,3783,1432,115,139,1317,0,0,61
+Kisii,random,5,Open_whole_day,1226,0,0,0,959,0,0,
+Kisii,random,5,Open_public_holidays,787,66,21,22,318,0,0,
+Kisii,random,5,Open_weekends,1142,0,0,0,989,0,0,
+Kisii,random,5,Open_late_night,628,90,25,27,121,0,0,
+Kisii,random,5,all,3783,156,46,49,2387,0,0,22
+Kisii,random,D,Open_whole_day,1226,0,0,0,925,0,0,
+Kisii,random,D,Open_public_holidays,787,51,0,0,293,0,0,
+Kisii,random,D,Open_weekends,1142,0,0,0,950,0,0,
+Kisii,random,D,Open_late_night,628,141,0,0,59,0,0,
+Kisii,random,D,all,3783,192,0,0,2227,0,0,0
+Kisii,random,radius,Open_whole_day,1226,555,0,0,466,0,0,
+Kisii,random,radius,Open_public_holidays,787,561,0,0,114,0,0,
+Kisii,random,radius,Open_weekends,1142,510,0,0,504,0,0,
+Kisii,random,radius,Open_late_night,628,476,0,0,59,0,0,
+Kisii,random,radius,all,3783,2102,0,0,1143,0,0,0
+Kisii,cluster,3,Open_whole_day,1287,225,27,27,923,0,0,
+Kisii,cluster,3,Open_public_holidays,726,303,15,15,267,0,0,
+Kisii,cluster,3,Open_weekends,1159,173,8,14,906,0,0,
+Kisii,cluster,3,Open_late_night,583,376,5,5,71,0,0,
+Kisii,cluster,3,all,3755,1077,55,61,2167,0,0,29
+Kisii,cluster,2,Open_whole_day,1287,493,54,66,708,0,0,
+Kisii,cluster,2,Open_public_holidays,726,328,5,5,267,0,0,
+Kisii,cluster,2,Open_weekends,1159,328,28,34,773,0,0,
+Kisii,cluster,2,Open_late_night,583,399,5,5,71,0,0,
+Kisii,cluster,2,all,3755,1548,92,110,1819,0,0,41
+Kisii,cluster,5,Open_whole_day,1287,0,0,0,1216,0,0,
+Kisii,cluster,5,Open_public_holidays,726,147,4,8,376,0,0,
+Kisii,cluster,5,Open_weekends,1159,0,0,0,1122,0,0,
+Kisii,cluster,5,Open_late_night,583,198,29,33,180,0,0,
+Kisii,cluster,5,all,3755,345,33,41,2894,0,0,16
+Kisii,cluster,D,Open_whole_day,1287,0,0,0,1196,0,0,
+Kisii,cluster,D,Open_public_holidays,726,112,0,0,458,0,0,
+Kisii,cluster,D,Open_weekends,1159,0,0,0,1074,0,0,
+Kisii,cluster,D,Open_late_night,583,309,0,0,71,0,0,
+Kisii,cluster,D,all,3755,421,0,0,2799,0,0,0
+Kisii,cluster,radius,Open_whole_day,1287,517,0,1,685,0,0,
+Kisii,cluster,radius,Open_public_holidays,726,543,0,0,152,0,0,
+Kisii,cluster,radius,Open_weekends,1159,462,0,1,668,0,0,
+Kisii,cluster,radius,Open_late_night,583,481,0,0,71,0,0,
+Kisii,cluster,radius,all,3755,2003,0,2,1576,0,0,0
+Kisumu,random,3,Open_whole_day,1459,0,0,0,1290,0,0,
+Kisumu,random,3,Open_public_holidays,1179,0,0,0,831,0,0,
+Kisumu,random,3,Open_weekends,1519,0,0,0,1420,0,0,
+Kisumu,random,3,Open_late_night,1106,0,0,0,647,0,0,
+Kisumu,random,3,all,5263,0,0,0,4188,0,0,0
+Kisumu,random,2,Open_whole_day,1459,0,0,0,1129,0,0,
+Kisumu,random,2,Open_public_holidays,1179,36,8,13,648,0,0,
+Kisumu,random,2,Open_weekends,1519,0,0,0,1204,0,0,
+Kisumu,random,2,Open_late_night,1106,27,0,0,546,0,0,
+Kisumu,random,2,all,5263,63,8,13,3527,0,0,8
+Kisumu,random,5,Open_whole_day,1459,0,0,0,1459,0,0,
+Kisumu,random,5,Open_public_holidays,1179,0,0,0,1090,0,0,
+Kisumu,random,5,Open_weekends,1519,0,0,0,1518,0,0,
+Kisumu,random,5,Open_late_night,1106,0,0,0,990,0,0,
+Kisumu,random,5,all,5263,0,0,0,5057,0,0,0
+Kisumu,random,D,Open_whole_day,1459,0,0,0,1439,0,0,
+Kisumu,random,D,Open_public_holidays,1179,0,0,0,1049,0,0,
+Kisumu,random,D,Open_weekends,1519,0,0,0,1500,0,0,
+Kisumu,random,D,Open_late_night,1106,0,0,0,912,0,0,
+Kisumu,random,D,all,5263,0,0,0,4900,0,0,0
+Kisumu,random,radius,Open_whole_day,1459,46,0,0,1026,0,0,
+Kisumu,random,radius,Open_public_holidays,1179,137,0,4,708,0,0,
+Kisumu,random,radius,Open_weekends,1519,168,0,18,967,0,0,
+Kisumu,random,radius,Open_late_night,1106,206,0,4,566,0,0,
+Kisumu,random,radius,all,5263,557,0,26,3267,0,0,0
+Kisumu,cluster,3,Open_whole_day,1390,0,0,0,1330,0,0,
+Kisumu,cluster,3,Open_public_holidays,1109,0,0,0,989,0,0,
+Kisumu,cluster,3,Open_weekends,1456,0,0,0,1380,0,0,
+Kisumu,cluster,3,Open_late_night,1053,0,0,0,868,0,0,
+Kisumu,cluster,3,all,5008,0,0,0,4567,0,0,0
+Kisumu,cluster,2,Open_whole_day,1390,0,0,0,1321,0,0,
+Kisumu,cluster,2,Open_public_holidays,1109,79,0,0,864,0,0,
+Kisumu,cluster,2,Open_weekends,1456,0,0,0,1334,0,0,
+Kisumu,cluster,2,Open_late_night,1053,79,0,0,761,0,0,
+Kisumu,cluster,2,all,5008,158,0,0,4280,0,0,0
+Kisumu,cluster,5,Open_whole_day,1390,0,0,0,1390,0,0,
+Kisumu,cluster,5,Open_public_holidays,1109,0,0,0,1037,0,0,
+Kisumu,cluster,5,Open_weekends,1456,0,0,0,1454,0,0,
+Kisumu,cluster,5,Open_late_night,1053,0,0,0,916,0,0,
+Kisumu,cluster,5,all,5008,0,0,0,4797,0,0,0
+Kisumu,cluster,D,Open_whole_day,1390,0,0,0,1387,0,0,
+Kisumu,cluster,D,Open_public_holidays,1109,0,0,0,1079,0,0,
+Kisumu,cluster,D,Open_weekends,1456,0,0,0,1456,0,0,
+Kisumu,cluster,D,Open_late_night,1053,0,0,0,1016,0,0,
+Kisumu,cluster,D,all,5008,0,0,0,4938,0,0,0
+Kisumu,cluster,radius,Open_whole_day,1390,81,0,0,1183,0,0,
+Kisumu,cluster,radius,Open_public_holidays,1109,235,0,2,758,0,0,
+Kisumu,cluster,radius,Open_weekends,1456,236,0,0,1066,0,0,
+Kisumu,cluster,radius,Open_late_night,1053,393,0,2,549,0,0,
+Kisumu,cluster,radius,all,5008,945,0,4,3556,0,0,0
+Kitui,random,3,Open_whole_day,1295,34,9,9,888,0,0,
+Kitui,random,3,Open_public_holidays,805,336,0,1,0,0,0,
+Kitui,random,3,Open_weekends,1358,77,8,8,849,0,0,
+Kitui,random,3,Open_late_night,570,365,0,7,0,0,0,
+Kitui,random,3,all,4028,812,17,25,1737,0,0,9
+Kitui,random,2,Open_whole_day,1295,50,2,2,567,0,0,
+Kitui,random,2,Open_public_holidays,805,588,0,89,0,0,0,
+Kitui,random,2,Open_weekends,1358,245,23,29,519,0,0,
+Kitui,random,2,Open_late_night,570,436,0,0,0,0,0,
+Kitui,random,2,all,4028,1319,25,120,1086,0,0,13
+Kitui,random,5,Open_whole_day,1295,0,0,0,1125,0,0,
+Kitui,random,5,Open_public_holidays,805,161,0,12,0,0,0,
+Kitui,random,5,Open_weekends,1358,0,0,0,1133,0,0,
+Kitui,random,5,Open_late_night,570,186,0,2,0,0,0,
+Kitui,random,5,all,4028,347,0,14,2258,0,0,0
+Kitui,random,D,Open_whole_day,1295,11,0,0,1093,0,0,
+Kitui,random,D,Open_public_holidays,805,182,0,0,0,0,0,
+Kitui,random,D,Open_weekends,1358,0,0,0,1165,0,0,
+Kitui,random,D,Open_late_night,570,180,0,0,0,0,0,
+Kitui,random,D,all,4028,373,0,0,2258,0,0,0
+Kitui,random,radius,Open_whole_day,1295,323,0,0,249,0,0,
+Kitui,random,radius,Open_public_holidays,805,749,0,0,0,0,0,
+Kitui,random,radius,Open_weekends,1358,870,0,129,0,0,0,
+Kitui,random,radius,Open_late_night,570,539,0,0,0,0,0,
+Kitui,random,radius,all,4028,2481,0,129,249,0,0,0
+Kitui,cluster,3,Open_whole_day,1392,63,3,5,1194,0,0,
+Kitui,cluster,3,Open_public_holidays,953,840,0,2,0,0,0,
+Kitui,cluster,3,Open_weekends,1444,222,22,22,1018,0,0,
+Kitui,cluster,3,Open_late_night,650,604,0,0,0,0,0,
+Kitui,cluster,3,all,4439,1729,25,29,2212,0,0,7
+Kitui,cluster,2,Open_whole_day,1392,72,0,0,1175,0,0,
+Kitui,cluster,2,Open_public_holidays,953,911,0,28,0,0,0,
+Kitui,cluster,2,Open_weekends,1444,415,36,36,907,0,0,
+Kitui,cluster,2,Open_late_night,650,619,0,0,0,0,0,
+Kitui,cluster,2,all,4439,2017,36,64,2082,0,0,17
+Kitui,cluster,5,Open_whole_day,1392,0,0,0,1323,0,0,
+Kitui,cluster,5,Open_public_holidays,953,776,0,3,0,0,0,
+Kitui,cluster,5,Open_weekends,1444,0,0,0,1301,0,0,
+Kitui,cluster,5,Open_late_night,650,533,0,0,0,0,0,
+Kitui,cluster,5,all,4439,1309,0,3,2624,0,0,0
+Kitui,cluster,D,Open_whole_day,1392,29,0,0,1303,0,0,
+Kitui,cluster,D,Open_public_holidays,953,794,0,0,0,0,0,
+Kitui,cluster,D,Open_weekends,1444,0,0,0,1389,0,0,
+Kitui,cluster,D,Open_late_night,650,547,0,0,0,0,0,
+Kitui,cluster,D,all,4439,1370,0,0,2692,0,0,0
+Kitui,cluster,radius,Open_whole_day,1392,495,0,0,352,0,0,
+Kitui,cluster,radius,Open_public_holidays,953,938,0,0,0,0,0,
+Kitui,cluster,radius,Open_weekends,1444,1062,0,19,0,0,0,
+Kitui,cluster,radius,Open_late_night,650,638,0,0,0,0,0,
+Kitui,cluster,radius,all,4439,3133,0,19,352,0,0,0
+Kwale,random,3,Open_whole_day,171,0,0,0,156,0,0,
+Kwale,random,3,Open_public_holidays,249,0,0,0,201,0,0,
+Kwale,random,3,Open_weekends,249,0,0,0,232,0,0,
+Kwale,random,3,Open_late_night,171,0,0,0,156,0,0,
+Kwale,random,3,all,840,0,0,0,745,0,0,0
+Kwale,random,2,Open_whole_day,171,0,0,0,141,0,0,
+Kwale,random,2,Open_public_holidays,249,51,14,17,141,0,0,
+Kwale,random,2,Open_weekends,249,51,24,27,141,0,0,
+Kwale,random,2,Open_late_night,171,0,0,0,141,0,0,
+Kwale,random,2,all,840,102,38,44,564,0,0,24
+Kwale,random,5,Open_whole_day,171,0,0,0,168,0,0,
+Kwale,random,5,Open_public_holidays,249,0,0,0,246,0,0,
+Kwale,random,5,Open_weekends,249,0,0,0,248,0,0,
+Kwale,random,5,Open_late_night,171,0,0,0,168,0,0,
+Kwale,random,5,all,840,0,0,0,830,0,0,0
+Kwale,random,D,Open_whole_day,171,0,0,0,156,0,0,
+Kwale,random,D,Open_public_holidays,249,0,0,0,224,0,0,
+Kwale,random,D,Open_weekends,249,0,0,0,240,0,0,
+Kwale,random,D,Open_late_night,171,0,0,0,156,0,0,
+Kwale,random,D,all,840,0,0,0,776,0,0,0
+Kwale,random,radius,Open_whole_day,171,0,0,0,158,0,0,
+Kwale,random,radius,Open_public_holidays,249,0,0,0,224,0,0,
+Kwale,random,radius,Open_weekends,249,0,0,0,240,0,0,
+Kwale,random,radius,Open_late_night,171,0,0,0,158,0,0,
+Kwale,random,radius,all,840,0,0,0,780,0,0,0
+Kwale,cluster,3,Open_whole_day,150,0,0,0,140,0,0,
+Kwale,cluster,3,Open_public_holidays,220,0,0,0,172,0,0,
+Kwale,cluster,3,Open_weekends,220,0,0,0,210,0,0,
+Kwale,cluster,3,Open_late_night,150,0,0,0,140,0,0,
+Kwale,cluster,3,all,740,0,0,0,662,0,0,0
+Kwale,cluster,2,Open_whole_day,150,0,0,0,140,0,0,
+Kwale,cluster,2,Open_public_holidays,220,55,6,6,140,0,0,
+Kwale,cluster,2,Open_weekends,220,55,14,14,140,0,0,
+Kwale,cluster,2,Open_late_night,150,0,0,0,140,0,0,
+Kwale,cluster,2,all,740,110,20,20,560,0,0,14
+Kwale,cluster,5,Open_whole_day,150,0,0,0,150,0,0,
+Kwale,cluster,5,Open_public_holidays,220,0,0,0,220,0,0,
+Kwale,cluster,5,Open_weekends,220,0,0,0,220,0,0,
+Kwale,cluster,5,Open_late_night,150,0,0,0,150,0,0,
+Kwale,cluster,5,all,740,0,0,0,740,0,0,0
+Kwale,cluster,D,Open_whole_day,150,0,0,0,140,0,0,
+Kwale,cluster,D,Open_public_holidays,220,0,0,0,186,0,0,
+Kwale,cluster,D,Open_weekends,220,0,0,0,220,0,0,
+Kwale,cluster,D,Open_late_night,150,0,0,0,140,0,0,
+Kwale,cluster,D,all,740,0,0,0,686,0,0,0
+Kwale,cluster,radius,Open_whole_day,150,0,0,0,140,0,0,
+Kwale,cluster,radius,Open_public_holidays,220,0,0,0,186,0,0,
+Kwale,cluster,radius,Open_weekends,220,0,0,0,220,0,0,
+Kwale,cluster,radius,Open_late_night,150,0,0,0,140,0,0,
+Kwale,cluster,radius,all,740,0,0,0,686,0,0,0
+Laikipia,random,3,Open_whole_day,177,0,0,0,159,0,0,
+Laikipia,random,3,Open_public_holidays,53,0,0,0,53,0,0,
+Laikipia,random,3,Open_weekends,305,0,0,0,298,0,0,
+Laikipia,random,3,Open_late_night,0,0,0,0,0,0,0,
+Laikipia,random,3,all,535,0,0,0,510,0,0,0
+Laikipia,random,2,Open_whole_day,177,0,0,0,159,0,0,
+Laikipia,random,2,Open_public_holidays,53,0,0,0,53,0,0,
+Laikipia,random,2,Open_weekends,305,0,0,0,283,0,0,
+Laikipia,random,2,Open_late_night,0,0,0,0,0,0,0,
+Laikipia,random,2,all,535,0,0,0,495,0,0,0
+Laikipia,random,5,Open_whole_day,177,0,0,0,176,0,0,
+Laikipia,random,5,Open_public_holidays,53,0,0,0,53,0,0,
+Laikipia,random,5,Open_weekends,305,0,0,0,305,0,0,
+Laikipia,random,5,Open_late_night,0,0,0,0,0,0,0,
+Laikipia,random,5,all,535,0,0,0,534,0,0,0
+Laikipia,random,D,Open_whole_day,177,0,0,0,159,0,0,
+Laikipia,random,D,Open_public_holidays,53,0,0,0,53,0,0,
+Laikipia,random,D,Open_weekends,305,0,0,0,305,0,0,
+Laikipia,random,D,Open_late_night,0,0,0,0,0,0,0,
+Laikipia,random,D,all,535,0,0,0,517,0,0,0
+Laikipia,random,radius,Open_whole_day,177,0,0,0,156,0,0,
+Laikipia,random,radius,Open_public_holidays,53,0,0,0,53,0,0,
+Laikipia,random,radius,Open_weekends,305,0,0,0,259,0,0,
+Laikipia,random,radius,Open_late_night,0,0,0,0,0,0,0,
+Laikipia,random,radius,all,535,0,0,0,468,0,0,0
+Laikipia,cluster,3,Open_whole_day,192,0,0,0,192,0,0,
+Laikipia,cluster,3,Open_public_holidays,53,0,0,0,53,0,0,
+Laikipia,cluster,3,Open_weekends,316,0,0,0,316,0,0,
+Laikipia,cluster,3,Open_late_night,0,0,0,0,0,0,0,
+Laikipia,cluster,3,all,561,0,0,0,561,0,0,0
+Laikipia,cluster,2,Open_whole_day,192,0,0,0,192,0,0,
+Laikipia,cluster,2,Open_public_holidays,53,0,0,0,53,0,0,
+Laikipia,cluster,2,Open_weekends,316,0,0,0,316,0,0,
+Laikipia,cluster,2,Open_late_night,0,0,0,0,0,0,0,
+Laikipia,cluster,2,all,561,0,0,0,561,0,0,0
+Laikipia,cluster,5,Open_whole_day,192,0,0,0,192,0,0,
+Laikipia,cluster,5,Open_public_holidays,53,0,0,0,53,0,0,
+Laikipia,cluster,5,Open_weekends,316,0,0,0,316,0,0,
+Laikipia,cluster,5,Open_late_night,0,0,0,0,0,0,0,
+Laikipia,cluster,5,all,561,0,0,0,561,0,0,0
+Laikipia,cluster,D,Open_whole_day,192,0,0,0,192,0,0,
+Laikipia,cluster,D,Open_public_holidays,53,0,0,0,53,0,0,
+Laikipia,cluster,D,Open_weekends,316,0,0,0,316,0,0,
+Laikipia,cluster,D,Open_late_night,0,0,0,0,0,0,0,
+Laikipia,cluster,D,all,561,0,0,0,561,0,0,0
+Laikipia,cluster,radius,Open_whole_day,192,0,0,0,192,0,0,
+Laikipia,cluster,radius,Open_public_holidays,53,0,0,0,53,0,0,
+Laikipia,cluster,radius,Open_weekends,316,0,0,0,292,0,0,
+Laikipia,cluster,radius,Open_late_night,0,0,0,0,0,0,0,
+Laikipia,cluster,radius,all,561,0,0,0,537,0,0,0
+Lamu,random,3,Open_whole_day,61,0,0,0,40,0,0,
+Lamu,random,3,Open_public_holidays,0,0,0,0,0,0,0,
+Lamu,random,3,Open_weekends,0,0,0,0,0,0,0,
+Lamu,random,3,Open_late_night,0,0,0,0,0,0,0,
+Lamu,random,3,all,61,0,0,0,40,0,0,0
+Lamu,random,2,Open_whole_day,61,27,5,5,0,0,0,
+Lamu,random,2,Open_public_holidays,0,0,0,0,0,0,0,
+Lamu,random,2,Open_weekends,0,0,0,0,0,0,0,
+Lamu,random,2,Open_late_night,0,0,0,0,0,0,0,
+Lamu,random,2,all,61,27,5,5,0,0,0,5
+Lamu,random,5,Open_whole_day,61,0,0,0,57,0,0,
+Lamu,random,5,Open_public_holidays,0,0,0,0,0,0,0,
+Lamu,random,5,Open_weekends,0,0,0,0,0,0,0,
+Lamu,random,5,Open_late_night,0,0,0,0,0,0,0,
+Lamu,random,5,all,61,0,0,0,57,0,0,0
+Lamu,random,D,Open_whole_day,61,0,0,0,40,0,0,
+Lamu,random,D,Open_public_holidays,0,0,0,0,0,0,0,
+Lamu,random,D,Open_weekends,0,0,0,0,0,0,0,
+Lamu,random,D,Open_late_night,0,0,0,0,0,0,0,
+Lamu,random,D,all,61,0,0,0,40,0,0,0
+Lamu,random,radius,Open_whole_day,61,27,0,0,0,0,0,
+Lamu,random,radius,Open_public_holidays,0,0,0,0,0,0,0,
+Lamu,random,radius,Open_weekends,0,0,0,0,0,0,0,
+Lamu,random,radius,Open_late_night,0,0,0,0,0,0,0,
+Lamu,random,radius,all,61,27,0,0,0,0,0,0
+Lamu,cluster,3,Open_whole_day,49,0,0,0,37,0,0,
+Lamu,cluster,3,Open_public_holidays,0,0,0,0,0,0,0,
+Lamu,cluster,3,Open_weekends,0,0,0,0,0,0,0,
+Lamu,cluster,3,Open_late_night,0,0,0,0,0,0,0,
+Lamu,cluster,3,all,49,0,0,0,37,0,0,0
+Lamu,cluster,2,Open_whole_day,49,49,0,0,0,0,0,
+Lamu,cluster,2,Open_public_holidays,0,0,0,0,0,0,0,
+Lamu,cluster,2,Open_weekends,0,0,0,0,0,0,0,
+Lamu,cluster,2,Open_late_night,0,0,0,0,0,0,0,
+Lamu,cluster,2,all,49,49,0,0,0,0,0,0
+Lamu,cluster,5,Open_whole_day,49,0,0,0,49,0,0,
+Lamu,cluster,5,Open_public_holidays,0,0,0,0,0,0,0,
+Lamu,cluster,5,Open_weekends,0,0,0,0,0,0,0,
+Lamu,cluster,5,Open_late_night,0,0,0,0,0,0,0,
+Lamu,cluster,5,all,49,0,0,0,49,0,0,0
+Lamu,cluster,D,Open_whole_day,49,0,0,0,37,0,0,
+Lamu,cluster,D,Open_public_holidays,0,0,0,0,0,0,0,
+Lamu,cluster,D,Open_weekends,0,0,0,0,0,0,0,
+Lamu,cluster,D,Open_late_night,0,0,0,0,0,0,0,
+Lamu,cluster,D,all,49,0,0,0,37,0,0,0
+Lamu,cluster,radius,Open_whole_day,49,49,0,0,0,0,0,
+Lamu,cluster,radius,Open_public_holidays,0,0,0,0,0,0,0,
+Lamu,cluster,radius,Open_weekends,0,0,0,0,0,0,0,
+Lamu,cluster,radius,Open_late_night,0,0,0,0,0,0,0,
+Lamu,cluster,radius,all,49,49,0,0,0,0,0,0
+Machakos,random,3,Open_whole_day,1066,0,0,0,550,0,0,
+Machakos,random,3,Open_public_holidays,844,71,14,17,125,0,0,
+Machakos,random,3,Open_weekends,1396,0,0,0,1080,0,0,
+Machakos,random,3,Open_late_night,844,57,8,10,125,0,0,
+Machakos,random,3,all,4150,128,22,27,1880,0,0,12
+Machakos,random,2,Open_whole_day,1066,226,54,84,92,0,0,
+Machakos,random,2,Open_public_holidays,844,420,55,64,30,0,0,
+Machakos,random,2,Open_weekends,1396,33,0,1,460,0,0,
+Machakos,random,2,Open_late_night,844,414,49,57,30,0,0,
+Machakos,random,2,all,4150,1093,158,206,612,0,0,33
+Machakos,random,5,Open_whole_day,1066,0,0,0,820,0,0,
+Machakos,random,5,Open_public_holidays,844,0,0,0,547,0,0,
+Machakos,random,5,Open_weekends,1396,0,0,0,1371,0,0,
+Machakos,random,5,Open_late_night,844,0,0,0,518,0,0,
+Machakos,random,5,all,4150,0,0,0,3256,0,0,0
+Machakos,random,D,Open_whole_day,1066,0,0,0,717,0,0,
+Machakos,random,D,Open_public_holidays,844,17,0,0,199,0,0,
+Machakos,random,D,Open_weekends,1396,0,0,0,1301,0,0,
+Machakos,random,D,Open_late_night,844,10,0,0,199,0,0,
+Machakos,random,D,all,4150,27,0,0,2416,0,0,0
+Machakos,random,radius,Open_whole_day,1066,1066,0,118,0,0,0,
+Machakos,random,radius,Open_public_holidays,844,844,0,48,0,0,0,
+Machakos,random,radius,Open_weekends,1396,1396,0,138,0,0,0,
+Machakos,random,radius,Open_late_night,844,844,0,48,0,0,0,
+Machakos,random,radius,all,4150,4150,0,352,0,0,0,0
+Machakos,cluster,3,Open_whole_day,1051,0,0,0,894,0,0,
+Machakos,cluster,3,Open_public_holidays,828,96,9,9,425,0,0,
+Machakos,cluster,3,Open_weekends,1332,0,0,0,1300,0,0,
+Machakos,cluster,3,Open_late_night,832,53,11,11,425,0,0,
+Machakos,cluster,3,all,4043,149,20,20,3044,0,0,7
+Machakos,cluster,2,Open_whole_day,1051,337,0,0,166,0,0,
+Machakos,cluster,2,Open_public_holidays,828,453,0,0,79,0,0,
+Machakos,cluster,2,Open_weekends,1332,50,2,2,901,0,0,
+Machakos,cluster,2,Open_late_night,832,412,0,0,79,0,0,
+Machakos,cluster,2,all,4043,1252,2,2,1225,0,0,2
+Machakos,cluster,5,Open_whole_day,1051,0,0,0,938,0,0,
+Machakos,cluster,5,Open_public_holidays,828,0,0,0,691,0,0,
+Machakos,cluster,5,Open_weekends,1332,0,0,0,1332,0,0,
+Machakos,cluster,5,Open_late_night,832,0,0,0,639,0,0,
+Machakos,cluster,5,all,4043,0,0,0,3600,0,0,0
+Machakos,cluster,D,Open_whole_day,1051,0,0,0,940,0,0,
+Machakos,cluster,D,Open_public_holidays,828,59,0,0,514,0,0,
+Machakos,cluster,D,Open_weekends,1332,0,0,0,1327,0,0,
+Machakos,cluster,D,Open_late_night,832,20,0,0,514,0,0,
+Machakos,cluster,D,all,4043,79,0,0,3295,0,0,0
+Machakos,cluster,radius,Open_whole_day,1051,1051,0,58,0,0,0,
+Machakos,cluster,radius,Open_public_holidays,828,828,0,8,0,0,0,
+Machakos,cluster,radius,Open_weekends,1332,1332,0,80,0,0,0,
+Machakos,cluster,radius,Open_late_night,832,832,0,8,0,0,0,
+Machakos,cluster,radius,all,4043,4043,0,154,0,0,0,0
+Makueni,random,3,Open_whole_day,605,0,0,0,432,0,0,
+Makueni,random,3,Open_public_holidays,353,43,11,11,86,0,0,
+Makueni,random,3,Open_weekends,625,0,0,0,538,0,0,
+Makueni,random,3,Open_late_night,353,43,11,11,86,0,0,
+Makueni,random,3,all,1936,86,22,22,1142,0,0,7
+Makueni,random,2,Open_whole_day,605,60,20,20,259,0,0,
+Makueni,random,2,Open_public_holidays,353,80,3,4,86,0,0,
+Makueni,random,2,Open_weekends,625,0,0,0,416,0,0,
+Makueni,random,2,Open_late_night,353,80,3,4,86,0,0,
+Makueni,random,2,all,1936,220,26,28,847,0,0,22
+Makueni,random,5,Open_whole_day,605,0,0,0,593,0,0,
+Makueni,random,5,Open_public_holidays,353,0,0,0,268,0,0,
+Makueni,random,5,Open_weekends,625,0,0,0,621,0,0,
+Makueni,random,5,Open_late_night,353,0,0,0,268,0,0,
+Makueni,random,5,all,1936,0,0,0,1750,0,0,0
+Makueni,random,D,Open_whole_day,605,0,0,0,567,0,0,
+Makueni,random,D,Open_public_holidays,353,8,0,0,139,0,0,
+Makueni,random,D,Open_weekends,625,0,0,0,605,0,0,
+Makueni,random,D,Open_late_night,353,8,0,0,139,0,0,
+Makueni,random,D,all,1936,16,0,0,1450,0,0,0
+Makueni,random,radius,Open_whole_day,605,139,0,0,275,0,0,
+Makueni,random,radius,Open_public_holidays,353,212,0,0,0,0,0,
+Makueni,random,radius,Open_weekends,625,208,0,0,296,0,0,
+Makueni,random,radius,Open_late_night,353,212,0,0,0,0,0,
+Makueni,random,radius,all,1936,771,0,0,571,0,0,0
+Makueni,cluster,3,Open_whole_day,567,0,0,0,495,0,0,
+Makueni,cluster,3,Open_public_holidays,305,92,0,9,121,0,0,
+Makueni,cluster,3,Open_weekends,569,0,0,0,546,0,0,
+Makueni,cluster,3,Open_late_night,305,92,0,9,121,0,0,
+Makueni,cluster,3,all,1746,184,0,18,1283,0,0,0
+Makueni,cluster,2,Open_whole_day,567,119,7,7,400,0,0,
+Makueni,cluster,2,Open_public_holidays,305,107,0,0,121,0,0,
+Makueni,cluster,2,Open_weekends,569,0,0,0,546,0,0,
+Makueni,cluster,2,Open_late_night,305,107,0,0,121,0,0,
+Makueni,cluster,2,all,1746,333,7,7,1188,0,0,7
+Makueni,cluster,5,Open_whole_day,567,0,0,0,567,0,0,
+Makueni,cluster,5,Open_public_holidays,305,0,0,0,282,0,0,
+Makueni,cluster,5,Open_weekends,569,0,0,0,569,0,0,
+Makueni,cluster,5,Open_late_night,305,0,0,0,282,0,0,
+Makueni,cluster,5,all,1746,0,0,0,1700,0,0,0
+Makueni,cluster,D,Open_whole_day,567,0,0,0,556,0,0,
+Makueni,cluster,D,Open_public_holidays,305,52,0,0,165,0,0,
+Makueni,cluster,D,Open_weekends,569,0,0,0,569,0,0,
+Makueni,cluster,D,Open_late_night,305,52,0,0,165,0,0,
+Makueni,cluster,D,all,1746,104,0,0,1455,0,0,0
+Makueni,cluster,radius,Open_whole_day,567,121,0,0,400,0,0,
+Makueni,cluster,radius,Open_public_holidays,305,235,0,0,0,0,0,
+Makueni,cluster,radius,Open_weekends,569,189,0,0,357,0,0,
+Makueni,cluster,radius,Open_late_night,305,235,0,0,0,0,0,
+Makueni,cluster,radius,all,1746,780,0,0,757,0,0,0
+Mandera,random,3,Open_whole_day,690,0,0,0,654,0,0,
+Mandera,random,3,Open_public_holidays,419,0,0,0,358,0,0,
+Mandera,random,3,Open_weekends,690,0,0,0,654,0,0,
+Mandera,random,3,Open_late_night,419,0,0,0,358,0,0,
+Mandera,random,3,all,2218,0,0,0,2024,0,0,0
+Mandera,random,2,Open_whole_day,690,0,0,0,599,0,0,
+Mandera,random,2,Open_public_holidays,419,39,1,1,252,0,0,
+Mandera,random,2,Open_weekends,690,0,0,0,599,0,0,
+Mandera,random,2,Open_late_night,419,39,1,1,252,0,0,
+Mandera,random,2,all,2218,78,2,2,1702,0,0,1
+Mandera,random,5,Open_whole_day,690,0,0,0,690,0,0,
+Mandera,random,5,Open_public_holidays,419,0,0,0,416,0,0,
+Mandera,random,5,Open_weekends,690,0,0,0,690,0,0,
+Mandera,random,5,Open_late_night,419,0,0,0,416,0,0,
+Mandera,random,5,all,2218,0,0,0,2212,0,0,0
+Mandera,random,D,Open_whole_day,690,0,0,0,689,0,0,
+Mandera,random,D,Open_public_holidays,419,0,0,0,407,0,0,
+Mandera,random,D,Open_weekends,690,0,0,0,689,0,0,
+Mandera,random,D,Open_late_night,419,0,0,0,407,0,0,
+Mandera,random,D,all,2218,0,0,0,2192,0,0,0
+Mandera,random,radius,Open_whole_day,690,111,0,0,473,0,0,
+Mandera,random,radius,Open_public_holidays,419,150,0,0,211,0,0,
+Mandera,random,radius,Open_weekends,690,111,0,0,473,0,0,
+Mandera,random,radius,Open_late_night,419,150,0,0,211,0,0,
+Mandera,random,radius,all,2218,522,0,0,1368,0,0,0
+Mandera,cluster,3,Open_whole_day,671,0,0,0,671,0,0,
+Mandera,cluster,3,Open_public_holidays,419,0,0,0,411,0,0,
+Mandera,cluster,3,Open_weekends,671,0,0,0,671,0,0,
+Mandera,cluster,3,Open_late_night,419,0,0,0,411,0,0,
+Mandera,cluster,3,all,2180,0,0,0,2164,0,0,0
+Mandera,cluster,2,Open_whole_day,671,0,0,0,662,0,0,
+Mandera,cluster,2,Open_public_holidays,419,55,0,0,355,0,0,
+Mandera,cluster,2,Open_weekends,671,0,0,0,662,0,0,
+Mandera,cluster,2,Open_late_night,419,55,0,0,355,0,0,
+Mandera,cluster,2,all,2180,110,0,0,2034,0,0,0
+Mandera,cluster,5,Open_whole_day,671,0,0,0,671,0,0,
+Mandera,cluster,5,Open_public_holidays,419,0,0,0,419,0,0,
+Mandera,cluster,5,Open_weekends,671,0,0,0,671,0,0,
+Mandera,cluster,5,Open_late_night,419,0,0,0,419,0,0,
+Mandera,cluster,5,all,2180,0,0,0,2180,0,0,0
+Mandera,cluster,D,Open_whole_day,671,0,0,0,671,0,0,
+Mandera,cluster,D,Open_public_holidays,419,0,0,0,419,0,0,
+Mandera,cluster,D,Open_weekends,671,0,0,0,671,0,0,
+Mandera,cluster,D,Open_late_night,419,0,0,0,419,0,0,
+Mandera,cluster,D,all,2180,0,0,0,2180,0,0,0
+Mandera,cluster,radius,Open_whole_day,671,119,0,0,534,0,0,
+Mandera,cluster,radius,Open_public_holidays,419,174,0,0,241,0,0,
+Mandera,cluster,radius,Open_weekends,671,119,0,0,534,0,0,
+Mandera,cluster,radius,Open_late_night,419,174,0,0,241,0,0,
+Mandera,cluster,radius,all,2180,586,0,0,1550,0,0,0
+Marsabit,random,3,Open_whole_day,275,0,0,0,219,0,0,
+Marsabit,random,3,Open_public_holidays,81,26,7,7,0,0,0,
+Marsabit,random,3,Open_weekends,522,0,0,0,424,0,0,
+Marsabit,random,3,Open_late_night,148,26,7,7,50,0,0,
+Marsabit,random,3,all,1026,52,14,14,693,0,0,7
+Marsabit,random,2,Open_whole_day,275,61,12,18,134,0,0,
+Marsabit,random,2,Open_public_holidays,81,45,0,0,0,0,0,
+Marsabit,random,2,Open_weekends,522,75,23,25,277,0,0,
+Marsabit,random,2,Open_late_night,148,45,0,0,50,0,0,
+Marsabit,random,2,all,1026,226,35,43,461,0,0,24
+Marsabit,random,5,Open_whole_day,275,0,0,0,265,0,0,
+Marsabit,random,5,Open_public_holidays,81,0,0,0,61,0,0,
+Marsabit,random,5,Open_weekends,522,0,0,0,499,0,0,
+Marsabit,random,5,Open_late_night,148,0,0,0,111,0,0,
+Marsabit,random,5,all,1026,0,0,0,936,0,0,0
+Marsabit,random,D,Open_whole_day,275,0,0,0,218,0,0,
+Marsabit,random,D,Open_public_holidays,81,20,0,0,0,0,0,
+Marsabit,random,D,Open_weekends,522,0,0,0,463,0,0,
+Marsabit,random,D,Open_late_night,148,17,0,0,50,0,0,
+Marsabit,random,D,all,1026,37,0,0,731,0,0,0
+Marsabit,random,radius,Open_whole_day,275,139,0,14,135,0,0,
+Marsabit,random,radius,Open_public_holidays,81,81,0,0,0,0,0,
+Marsabit,random,radius,Open_weekends,522,156,0,8,244,0,0,
+Marsabit,random,radius,Open_late_night,148,81,0,0,50,0,0,
+Marsabit,random,radius,all,1026,457,0,22,429,0,0,0
+Marsabit,cluster,3,Open_whole_day,240,0,0,0,240,0,0,
+Marsabit,cluster,3,Open_public_holidays,49,24,0,0,0,0,0,
+Marsabit,cluster,3,Open_weekends,518,0,0,0,502,0,0,
+Marsabit,cluster,3,Open_late_night,109,24,0,0,60,0,0,
+Marsabit,cluster,3,all,916,48,0,0,802,0,0,0
+Marsabit,cluster,2,Open_whole_day,240,80,0,0,132,0,0,
+Marsabit,cluster,2,Open_public_holidays,49,44,0,0,0,0,0,
+Marsabit,cluster,2,Open_weekends,518,91,20,26,378,0,0,
+Marsabit,cluster,2,Open_late_night,109,44,0,0,60,0,0,
+Marsabit,cluster,2,all,916,259,20,26,570,0,0,15
+Marsabit,cluster,5,Open_whole_day,240,0,0,0,240,0,0,
+Marsabit,cluster,5,Open_public_holidays,49,0,0,0,49,0,0,
+Marsabit,cluster,5,Open_weekends,518,0,0,0,518,0,0,
+Marsabit,cluster,5,Open_late_night,109,0,0,0,109,0,0,
+Marsabit,cluster,5,all,916,0,0,0,916,0,0,0
+Marsabit,cluster,D,Open_whole_day,240,0,0,0,240,0,0,
+Marsabit,cluster,D,Open_public_holidays,49,24,0,0,0,0,0,
+Marsabit,cluster,D,Open_weekends,518,0,0,0,502,0,0,
+Marsabit,cluster,D,Open_late_night,109,24,0,0,60,0,0,
+Marsabit,cluster,D,all,916,48,0,0,802,0,0,0
+Marsabit,cluster,radius,Open_whole_day,240,100,0,0,132,0,0,
+Marsabit,cluster,radius,Open_public_holidays,49,45,0,0,0,0,0,
+Marsabit,cluster,radius,Open_weekends,518,155,0,0,335,0,0,
+Marsabit,cluster,radius,Open_late_night,109,45,0,0,60,0,0,
+Marsabit,cluster,radius,all,916,345,0,0,527,0,0,0
+Meru,random,3,Open_whole_day,1556,173,32,35,279,0,0,
+Meru,random,3,Open_public_holidays,1161,630,0,52,0,0,0,
+Meru,random,3,Open_weekends,1854,36,11,11,1338,0,0,
+Meru,random,3,Open_late_night,922,558,0,32,0,0,0,
+Meru,random,3,all,5493,1397,43,130,1617,0,0,20
+Meru,random,2,Open_whole_day,1556,1014,117,240,55,0,0,
+Meru,random,2,Open_public_holidays,1161,909,0,90,0,0,0,
+Meru,random,2,Open_weekends,1854,109,47,57,952,0,0,
+Meru,random,2,Open_late_night,922,796,0,8,0,0,0,
+Meru,random,2,all,5493,2828,164,395,1007,0,0,45
+Meru,random,5,Open_whole_day,1556,52,29,29,942,0,0,
+Meru,random,5,Open_public_holidays,1161,180,26,30,0,0,0,
+Meru,random,5,Open_weekends,1854,0,0,0,1762,0,0,
+Meru,random,5,Open_late_night,922,226,33,38,0,0,0,
+Meru,random,5,all,5493,458,88,97,2704,0,0,24
+Meru,random,D,Open_whole_day,1556,21,0,0,461,0,0,
+Meru,random,D,Open_public_holidays,1161,223,0,0,0,0,0,
+Meru,random,D,Open_weekends,1854,0,0,0,1773,0,0,
+Meru,random,D,Open_late_night,922,422,0,0,0,0,0,
+Meru,random,D,all,5493,666,0,0,2234,0,0,0
+Meru,random,radius,Open_whole_day,1556,1219,0,81,55,0,0,
+Meru,random,radius,Open_public_holidays,1161,1111,0,34,0,0,0,
+Meru,random,radius,Open_weekends,1854,1445,0,123,136,0,0,
+Meru,random,radius,Open_late_night,922,893,0,34,0,0,0,
+Meru,random,radius,all,5493,4668,0,272,191,0,0,0
+Meru,cluster,3,Open_whole_day,1540,456,20,24,640,0,0,
+Meru,cluster,3,Open_public_holidays,1185,918,5,71,0,0,0,
+Meru,cluster,3,Open_weekends,1963,48,4,4,1839,0,0,
+Meru,cluster,3,Open_late_night,956,783,1,14,0,0,0,
+Meru,cluster,3,all,5644,2205,30,113,2479,0,0,11
+Meru,cluster,2,Open_whole_day,1540,1220,90,112,74,0,0,
+Meru,cluster,2,Open_public_holidays,1185,1018,0,94,0,0,0,
+Meru,cluster,2,Open_weekends,1963,176,60,60,1691,0,0,
+Meru,cluster,2,Open_late_night,956,830,0,0,0,0,0,
+Meru,cluster,2,all,5644,3244,150,266,1765,0,0,47
+Meru,cluster,5,Open_whole_day,1540,236,60,60,1238,0,0,
+Meru,cluster,5,Open_public_holidays,1185,461,6,12,0,0,0,
+Meru,cluster,5,Open_weekends,1963,0,0,0,1958,0,0,
+Meru,cluster,5,Open_late_night,956,613,6,15,0,0,0,
+Meru,cluster,5,all,5644,1310,72,87,3196,0,0,21
+Meru,cluster,D,Open_whole_day,1540,135,0,0,836,0,0,
+Meru,cluster,D,Open_public_holidays,1185,436,0,0,0,0,0,
+Meru,cluster,D,Open_weekends,1963,0,0,0,1963,0,0,
+Meru,cluster,D,Open_late_night,956,717,0,0,0,0,0,
+Meru,cluster,D,all,5644,1288,0,0,2799,0,0,0
+Meru,cluster,radius,Open_whole_day,1540,1398,0,97,74,0,0,
+Meru,cluster,radius,Open_public_holidays,1185,1133,0,7,0,0,0,
+Meru,cluster,radius,Open_weekends,1963,1516,0,33,187,0,0,
+Meru,cluster,radius,Open_late_night,956,937,0,7,0,0,0,
+Meru,cluster,radius,all,5644,4984,0,144,261,0,0,0
+Migori,random,3,Open_whole_day,1985,0,0,0,1360,0,0,
+Migori,random,3,Open_public_holidays,1211,226,17,32,516,0,0,
+Migori,random,3,Open_weekends,1962,75,12,12,1266,0,0,
+Migori,random,3,Open_late_night,1132,264,18,40,494,0,0,
+Migori,random,3,all,6290,565,47,84,3636,0,0,25
+Migori,random,2,Open_whole_day,1985,0,0,0,539,0,0,
+Migori,random,2,Open_public_holidays,1211,567,57,80,171,0,0,
+Migori,random,2,Open_weekends,1962,75,0,0,549,0,0,
+Migori,random,2,Open_late_night,1132,515,51,72,171,0,0,
+Migori,random,2,all,6290,1157,108,152,1430,0,0,27
+Migori,random,5,Open_whole_day,1985,0,0,0,1926,0,0,
+Migori,random,5,Open_public_holidays,1211,113,76,79,775,0,0,
+Migori,random,5,Open_weekends,1962,0,0,0,1862,0,0,
+Migori,random,5,Open_late_night,1132,113,25,25,718,0,0,
+Migori,random,5,all,6290,226,101,104,5281,0,0,28
+Migori,random,D,Open_whole_day,1985,0,0,0,1892,0,0,
+Migori,random,D,Open_public_holidays,1211,0,0,0,823,0,0,
+Migori,random,D,Open_weekends,1962,0,0,0,1823,0,0,
+Migori,random,D,Open_late_night,1132,0,0,0,702,0,0,
+Migori,random,D,all,6290,0,0,0,5240,0,0,0
+Migori,random,radius,Open_whole_day,1985,385,0,23,231,0,0,
+Migori,random,radius,Open_public_holidays,1211,430,0,0,262,0,0,
+Migori,random,radius,Open_weekends,1962,514,0,23,717,0,0,
+Migori,random,radius,Open_late_night,1132,465,0,0,244,0,0,
+Migori,random,radius,all,6290,1794,0,46,1454,0,0,0
+Migori,cluster,3,Open_whole_day,1906,0,0,0,1881,0,0,
+Migori,cluster,3,Open_public_holidays,1165,312,22,42,732,0,0,
+Migori,cluster,3,Open_weekends,1922,160,18,18,1596,0,0,
+Migori,cluster,3,Open_late_night,1117,319,29,49,718,0,0,
+Migori,cluster,3,all,6110,791,69,109,4927,0,0,22
+Migori,cluster,2,Open_whole_day,1906,0,0,0,1651,0,0,
+Migori,cluster,2,Open_public_holidays,1165,682,20,81,413,0,0,
+Migori,cluster,2,Open_weekends,1922,160,10,10,1529,0,0,
+Migori,cluster,2,Open_late_night,1117,639,20,61,413,0,0,
+Migori,cluster,2,all,6110,1481,50,152,4006,0,0,11
+Migori,cluster,5,Open_whole_day,1906,0,0,0,1906,0,0,
+Migori,cluster,5,Open_public_holidays,1165,204,56,116,790,0,0,
+Migori,cluster,5,Open_weekends,1922,0,0,0,1888,0,0,
+Migori,cluster,5,Open_late_night,1117,204,52,112,776,0,0,
+Migori,cluster,5,all,6110,408,108,228,5360,0,0,14
+Migori,cluster,D,Open_whole_day,1906,0,0,0,1906,0,0,
+Migori,cluster,D,Open_public_holidays,1165,0,0,0,1128,0,0,
+Migori,cluster,D,Open_weekends,1922,0,0,0,1897,0,0,
+Migori,cluster,D,Open_late_night,1117,0,0,0,964,0,0,
+Migori,cluster,D,all,6110,0,0,0,5895,0,0,0
+Migori,cluster,radius,Open_whole_day,1906,480,0,20,837,0,0,
+Migori,cluster,radius,Open_public_holidays,1165,571,0,0,415,0,0,
+Migori,cluster,radius,Open_weekends,1922,719,0,20,720,0,0,
+Migori,cluster,radius,Open_late_night,1117,571,0,0,403,0,0,
+Migori,cluster,radius,all,6110,2341,0,40,2375,0,0,0
+Mombasa,random,3,Open_whole_day,1199,0,0,0,1175,0,0,
+Mombasa,random,3,Open_public_holidays,845,0,0,0,677,0,0,
+Mombasa,random,3,Open_weekends,1199,0,0,0,1175,0,0,
+Mombasa,random,3,Open_late_night,708,0,0,0,517,0,0,
+Mombasa,random,3,all,3951,0,0,0,3544,0,0,0
+Mombasa,random,2,Open_whole_day,1199,0,0,0,1097,0,0,
+Mombasa,random,2,Open_public_holidays,845,77,39,39,468,0,0,
+Mombasa,random,2,Open_weekends,1199,0,0,0,1097,0,0,
+Mombasa,random,2,Open_late_night,708,77,14,15,382,0,0,
+Mombasa,random,2,all,3951,154,53,54,3044,0,0,29
+Mombasa,random,5,Open_whole_day,1199,0,0,0,1192,0,0,
+Mombasa,random,5,Open_public_holidays,845,0,0,0,791,0,0,
+Mombasa,random,5,Open_weekends,1199,0,0,0,1192,0,0,
+Mombasa,random,5,Open_late_night,708,0,0,0,655,0,0,
+Mombasa,random,5,all,3951,0,0,0,3830,0,0,0
+Mombasa,random,D,Open_whole_day,1199,0,0,0,1194,0,0,
+Mombasa,random,D,Open_public_holidays,845,0,0,0,758,0,0,
+Mombasa,random,D,Open_weekends,1199,0,0,0,1194,0,0,
+Mombasa,random,D,Open_late_night,708,0,0,0,525,0,0,
+Mombasa,random,D,all,3951,0,0,0,3671,0,0,0
+Mombasa,random,radius,Open_whole_day,1199,72,0,0,829,0,0,
+Mombasa,random,radius,Open_public_holidays,845,325,0,4,334,0,0,
+Mombasa,random,radius,Open_weekends,1199,72,0,0,829,0,0,
+Mombasa,random,radius,Open_late_night,708,203,0,3,222,0,0,
+Mombasa,random,radius,all,3951,672,0,7,2214,0,0,0
+Mombasa,cluster,3,Open_whole_day,1166,0,0,0,1151,0,0,
+Mombasa,cluster,3,Open_public_holidays,865,0,0,0,810,0,0,
+Mombasa,cluster,3,Open_weekends,1166,0,0,0,1151,0,0,
+Mombasa,cluster,3,Open_late_night,742,0,0,0,652,0,0,
+Mombasa,cluster,3,all,3939,0,0,0,3764,0,0,0
+Mombasa,cluster,2,Open_whole_day,1166,0,0,0,1149,0,0,
+Mombasa,cluster,2,Open_public_holidays,865,92,34,36,722,0,0,
+Mombasa,cluster,2,Open_weekends,1166,0,0,0,1149,0,0,
+Mombasa,cluster,2,Open_late_night,742,92,14,14,596,0,0,
+Mombasa,cluster,2,all,3939,184,48,50,3616,0,0,17
+Mombasa,cluster,5,Open_whole_day,1166,0,0,0,1166,0,0,
+Mombasa,cluster,5,Open_public_holidays,865,0,0,0,858,0,0,
+Mombasa,cluster,5,Open_weekends,1166,0,0,0,1166,0,0,
+Mombasa,cluster,5,Open_late_night,742,0,0,0,727,0,0,
+Mombasa,cluster,5,all,3939,0,0,0,3917,0,0,0
+Mombasa,cluster,D,Open_whole_day,1166,0,0,0,1166,0,0,
+Mombasa,cluster,D,Open_public_holidays,865,0,0,0,865,0,0,
+Mombasa,cluster,D,Open_weekends,1166,0,0,0,1166,0,0,
+Mombasa,cluster,D,Open_late_night,742,0,0,0,679,0,0,
+Mombasa,cluster,D,all,3939,0,0,0,3876,0,0,0
+Mombasa,cluster,radius,Open_whole_day,1166,76,0,0,953,0,0,
+Mombasa,cluster,radius,Open_public_holidays,865,383,0,20,375,0,0,
+Mombasa,cluster,radius,Open_weekends,1166,76,0,0,953,0,0,
+Mombasa,cluster,radius,Open_late_night,742,260,0,0,360,0,0,
+Mombasa,cluster,radius,all,3939,795,0,20,2641,0,0,0
+Murang'a,random,3,Open_whole_day,541,84,9,17,165,0,0,
+Murang'a,random,3,Open_public_holidays,395,30,0,0,237,0,0,
+Murang'a,random,3,Open_weekends,1081,0,0,0,942,0,0,
+Murang'a,random,3,Open_late_night,278,127,1,1,0,0,0,
+Murang'a,random,3,all,2295,241,10,18,1344,0,0,5
+Murang'a,random,2,Open_whole_day,541,177,7,12,152,0,0,
+Murang'a,random,2,Open_public_holidays,395,79,0,2,237,0,0,
+Murang'a,random,2,Open_weekends,1081,0,0,0,760,0,0,
+Murang'a,random,2,Open_late_night,278,165,0,0,0,0,0,
+Murang'a,random,2,all,2295,421,7,14,1149,0,0,5
+Murang'a,random,5,Open_whole_day,541,0,0,0,330,0,0,
+Murang'a,random,5,Open_public_holidays,395,10,0,0,250,0,0,
+Murang'a,random,5,Open_weekends,1081,0,0,0,1055,0,0,
+Murang'a,random,5,Open_late_night,278,39,3,3,0,0,0,
+Murang'a,random,5,all,2295,49,3,3,1635,0,0,2
+Murang'a,random,D,Open_whole_day,541,16,0,0,178,0,0,
+Murang'a,random,D,Open_public_holidays,395,21,0,0,252,0,0,
+Murang'a,random,D,Open_weekends,1081,0,0,0,976,0,0,
+Murang'a,random,D,Open_late_night,278,73,0,0,0,0,0,
+Murang'a,random,D,all,2295,110,0,0,1406,0,0,0
+Murang'a,random,radius,Open_whole_day,541,453,0,1,0,0,0,
+Murang'a,random,radius,Open_public_holidays,395,149,0,0,145,0,0,
+Murang'a,random,radius,Open_weekends,1081,275,0,0,322,0,0,
+Murang'a,random,radius,Open_late_night,278,223,0,0,0,0,0,
+Murang'a,random,radius,all,2295,1100,0,1,467,0,0,0
+Murang'a,cluster,3,Open_whole_day,556,179,10,32,235,0,0,
+Murang'a,cluster,3,Open_public_holidays,413,112,0,0,268,0,0,
+Murang'a,cluster,3,Open_weekends,1025,0,0,0,1020,0,0,
+Murang'a,cluster,3,Open_late_night,260,160,0,0,0,0,0,
+Murang'a,cluster,3,all,2254,451,10,32,1523,0,0,5
+Murang'a,cluster,2,Open_whole_day,556,235,0,16,235,0,0,
+Murang'a,cluster,2,Open_public_holidays,413,117,0,0,268,0,0,
+Murang'a,cluster,2,Open_weekends,1025,0,0,0,919,0,0,
+Murang'a,cluster,2,Open_late_night,260,202,0,0,0,0,0,
+Murang'a,cluster,2,all,2254,554,0,16,1422,0,0,0
+Murang'a,cluster,5,Open_whole_day,556,0,0,0,414,0,0,
+Murang'a,cluster,5,Open_public_holidays,413,96,0,0,268,0,0,
+Murang'a,cluster,5,Open_weekends,1025,0,0,0,1025,0,0,
+Murang'a,cluster,5,Open_late_night,260,115,2,5,0,0,0,
+Murang'a,cluster,5,all,2254,211,2,5,1707,0,0,2
+Murang'a,cluster,D,Open_whole_day,556,48,0,0,296,0,0,
+Murang'a,cluster,D,Open_public_holidays,413,96,0,0,268,0,0,
+Murang'a,cluster,D,Open_weekends,1025,0,0,0,1025,0,0,
+Murang'a,cluster,D,Open_late_night,260,131,0,0,0,0,0,
+Murang'a,cluster,D,all,2254,275,0,0,1589,0,0,0
+Murang'a,cluster,radius,Open_whole_day,556,496,0,0,0,0,0,
+Murang'a,cluster,radius,Open_public_holidays,413,181,0,0,193,0,0,
+Murang'a,cluster,radius,Open_weekends,1025,342,0,0,424,0,0,
+Murang'a,cluster,radius,Open_late_night,260,203,0,0,0,0,0,
+Murang'a,cluster,radius,all,2254,1222,0,0,617,0,0,0
+Nairobi,random,3,Open_whole_day,4173,0,0,0,2803,0,0,
+Nairobi,random,3,Open_public_holidays,3206,200,148,152,1350,0,0,
+Nairobi,random,3,Open_weekends,4797,0,0,0,3709,0,0,
+Nairobi,random,3,Open_late_night,2652,747,98,144,688,0,0,
+Nairobi,random,3,all,14828,947,246,296,8550,0,0,66
+Nairobi,random,2,Open_whole_day,4173,26,6,7,1731,0,0,
+Nairobi,random,2,Open_public_holidays,3206,431,100,125,989,0,0,
+Nairobi,random,2,Open_weekends,4797,0,0,0,2269,0,0,
+Nairobi,random,2,Open_late_night,2652,1078,27,50,493,0,0,
+Nairobi,random,2,all,14828,1535,133,182,5482,0,0,44
+Nairobi,random,5,Open_whole_day,4173,0,0,0,3940,0,0,
+Nairobi,random,5,Open_public_holidays,3206,0,0,0,2609,0,0,
+Nairobi,random,5,Open_weekends,4797,0,0,0,4721,0,0,
+Nairobi,random,5,Open_late_night,2652,23,2,5,1204,0,0,
+Nairobi,random,5,all,14828,23,2,5,12474,0,0,1
+Nairobi,random,D,Open_whole_day,4173,20,0,0,3901,0,0,
+Nairobi,random,D,Open_public_holidays,3206,0,0,0,2872,0,0,
+Nairobi,random,D,Open_weekends,4797,0,0,0,4774,0,0,
+Nairobi,random,D,Open_late_night,2652,14,0,0,1268,0,0,
+Nairobi,random,D,all,14828,34,0,0,12815,0,0,0
+Nairobi,random,radius,Open_whole_day,4173,4056,0,38,85,0,0,
+Nairobi,random,radius,Open_public_holidays,3206,3097,0,21,85,0,0,
+Nairobi,random,radius,Open_weekends,4797,4638,0,59,127,0,0,
+Nairobi,random,radius,Open_late_night,2652,2637,0,11,0,0,0,
+Nairobi,random,radius,all,14828,14428,0,129,297,0,0,0
+Nairobi,cluster,3,Open_whole_day,4286,0,0,0,4150,0,0,
+Nairobi,cluster,3,Open_public_holidays,3231,238,12,36,2456,0,0,
+Nairobi,cluster,3,Open_weekends,4815,0,0,0,4787,0,0,
+Nairobi,cluster,3,Open_late_night,2717,1094,31,106,1205,0,0,
+Nairobi,cluster,3,all,15049,1332,43,142,12598,0,0,11
+Nairobi,cluster,2,Open_whole_day,4286,32,1,1,4088,0,0,
+Nairobi,cluster,2,Open_public_holidays,3231,527,3,27,2173,0,0,
+Nairobi,cluster,2,Open_weekends,4815,0,0,0,4643,0,0,
+Nairobi,cluster,2,Open_late_night,2717,1131,3,66,1187,0,0,
+Nairobi,cluster,2,all,15049,1690,7,94,12091,0,0,4
+Nairobi,cluster,5,Open_whole_day,4286,0,0,0,4244,0,0,
+Nairobi,cluster,5,Open_public_holidays,3231,0,0,0,3099,0,0,
+Nairobi,cluster,5,Open_weekends,4815,0,0,0,4814,0,0,
+Nairobi,cluster,5,Open_late_night,2717,312,93,146,1880,0,0,
+Nairobi,cluster,5,all,15049,312,93,146,14037,0,0,18
+Nairobi,cluster,D,Open_whole_day,4286,32,0,0,4236,0,0,
+Nairobi,cluster,D,Open_public_holidays,3231,0,0,0,3173,0,0,
+Nairobi,cluster,D,Open_weekends,4815,0,0,0,4815,0,0,
+Nairobi,cluster,D,Open_late_night,2717,84,0,0,2153,0,0,
+Nairobi,cluster,D,all,15049,116,0,0,14377,0,0,0
+Nairobi,cluster,radius,Open_whole_day,4286,4126,0,70,160,0,0,
+Nairobi,cluster,radius,Open_public_holidays,3231,3071,0,26,160,0,0,
+Nairobi,cluster,radius,Open_weekends,4815,4570,0,345,245,0,0,
+Nairobi,cluster,radius,Open_late_night,2717,2717,0,2,0,0,0,
+Nairobi,cluster,radius,all,15049,14484,0,443,565,0,0,0
+Nakuru,random,3,Open_whole_day,2346,0,0,0,1029,0,0,
+Nakuru,random,3,Open_public_holidays,2417,0,0,0,1385,0,0,
+Nakuru,random,3,Open_weekends,2748,0,0,0,1682,0,0,
+Nakuru,random,3,Open_late_night,2024,0,0,0,708,0,0,
+Nakuru,random,3,all,9535,0,0,0,4804,0,0,0
+Nakuru,random,2,Open_whole_day,2346,128,30,41,517,0,0,
+Nakuru,random,2,Open_public_holidays,2417,176,53,61,1042,0,0,
+Nakuru,random,2,Open_weekends,2748,128,58,64,1305,0,0,
+Nakuru,random,2,Open_late_night,2024,957,141,176,302,0,0,
+Nakuru,random,2,all,9535,1389,282,342,3166,0,0,45
+Nakuru,random,5,Open_whole_day,2346,0,0,0,1601,0,0,
+Nakuru,random,5,Open_public_holidays,2417,0,0,0,1981,0,0,
+Nakuru,random,5,Open_weekends,2748,0,0,0,2439,0,0,
+Nakuru,random,5,Open_late_night,2024,0,0,0,1176,0,0,
+Nakuru,random,5,all,9535,0,0,0,7197,0,0,0
+Nakuru,random,D,Open_whole_day,2346,0,0,0,1722,0,0,
+Nakuru,random,D,Open_public_holidays,2417,0,0,0,2268,0,0,
+Nakuru,random,D,Open_weekends,2748,0,0,0,2695,0,0,
+Nakuru,random,D,Open_late_night,2024,0,0,0,1353,0,0,
+Nakuru,random,D,all,9535,0,0,0,8038,0,0,0
+Nakuru,random,radius,Open_whole_day,2346,2256,0,54,38,0,0,
+Nakuru,random,radius,Open_public_holidays,2417,2155,0,61,205,0,0,
+Nakuru,random,radius,Open_weekends,2748,2448,0,79,243,0,0,
+Nakuru,random,radius,Open_late_night,2024,1972,0,24,0,0,0,
+Nakuru,random,radius,all,9535,8831,0,218,486,0,0,0
+Nakuru,cluster,3,Open_whole_day,2376,0,0,0,2286,0,0,
+Nakuru,cluster,3,Open_public_holidays,2429,0,0,0,2317,0,0,
+Nakuru,cluster,3,Open_weekends,2749,0,0,0,2653,0,0,
+Nakuru,cluster,3,Open_late_night,2020,0,0,0,1893,0,0,
+Nakuru,cluster,3,all,9574,0,0,0,9149,0,0,0
+Nakuru,cluster,2,Open_whole_day,2376,240,20,48,1313,0,0,
+Nakuru,cluster,2,Open_public_holidays,2429,240,27,36,1874,0,0,
+Nakuru,cluster,2,Open_weekends,2749,240,44,72,2318,0,0,
+Nakuru,cluster,2,Open_late_night,2020,935,9,24,696,0,0,
+Nakuru,cluster,2,all,9574,1655,100,180,6201,0,0,11
+Nakuru,cluster,5,Open_whole_day,2376,0,0,0,2376,0,0,
+Nakuru,cluster,5,Open_public_holidays,2429,0,0,0,2384,0,0,
+Nakuru,cluster,5,Open_weekends,2749,0,0,0,2733,0,0,
+Nakuru,cluster,5,Open_late_night,2020,0,0,0,1983,0,0,
+Nakuru,cluster,5,all,9574,0,0,0,9476,0,0,0
+Nakuru,cluster,D,Open_whole_day,2376,0,0,0,2372,0,0,
+Nakuru,cluster,D,Open_public_holidays,2429,0,0,0,2419,0,0,
+Nakuru,cluster,D,Open_weekends,2749,0,0,0,2749,0,0,
+Nakuru,cluster,D,Open_late_night,2020,0,0,0,2010,0,0,
+Nakuru,cluster,D,all,9574,0,0,0,9550,0,0,0
+Nakuru,cluster,radius,Open_whole_day,2376,2302,0,368,74,0,0,
+Nakuru,cluster,radius,Open_public_holidays,2429,2112,0,372,317,0,0,
+Nakuru,cluster,radius,Open_weekends,2749,2358,0,436,391,0,0,
+Nakuru,cluster,radius,Open_late_night,2020,2020,0,322,0,0,0,
+Nakuru,cluster,radius,all,9574,8792,0,1498,782,0,0,0
+Nandi,random,3,Open_whole_day,956,83,16,16,453,0,0,
+Nandi,random,3,Open_public_holidays,678,173,25,38,47,0,0,
+Nandi,random,3,Open_weekends,939,83,16,16,517,0,0,
+Nandi,random,3,Open_late_night,463,254,26,35,47,0,0,
+Nandi,random,3,all,3036,593,83,105,1064,0,0,27
+Nandi,random,2,Open_whole_day,956,371,141,141,47,0,0,
+Nandi,random,2,Open_public_holidays,678,333,5,10,47,0,0,
+Nandi,random,2,Open_weekends,939,145,3,3,278,0,0,
+Nandi,random,2,Open_late_night,463,375,20,28,47,0,0,
+Nandi,random,2,all,3036,1224,169,182,419,0,0,32
+Nandi,random,5,Open_whole_day,956,0,0,0,820,0,0,
+Nandi,random,5,Open_public_holidays,678,8,5,5,430,0,0,
+Nandi,random,5,Open_weekends,939,0,0,0,764,0,0,
+Nandi,random,5,Open_late_night,463,35,3,3,166,0,0,
+Nandi,random,5,all,3036,43,8,8,2180,0,0,5
+Nandi,random,D,Open_whole_day,956,0,0,0,807,0,0,
+Nandi,random,D,Open_public_holidays,678,16,0,0,356,0,0,
+Nandi,random,D,Open_weekends,939,2,0,0,732,0,0,
+Nandi,random,D,Open_late_night,463,67,0,0,120,0,0,
+Nandi,random,D,all,3036,85,0,0,2015,0,0,0
+Nandi,random,radius,Open_whole_day,956,619,0,16,59,0,0,
+Nandi,random,radius,Open_public_holidays,678,469,0,5,0,0,0,
+Nandi,random,radius,Open_weekends,939,274,0,0,216,0,0,
+Nandi,random,radius,Open_late_night,463,432,0,0,0,0,0,
+Nandi,random,radius,all,3036,1794,0,21,275,0,0,0
+Nandi,cluster,3,Open_whole_day,900,134,9,9,612,0,0,
+Nandi,cluster,3,Open_public_holidays,643,222,0,0,59,0,0,
+Nandi,cluster,3,Open_weekends,920,134,0,0,592,0,0,
+Nandi,cluster,3,Open_late_night,454,259,0,0,59,0,0,
+Nandi,cluster,3,all,2917,749,9,9,1322,0,0,9
+Nandi,cluster,2,Open_whole_day,900,350,9,9,59,0,0,
+Nandi,cluster,2,Open_public_holidays,643,270,8,8,59,0,0,
+Nandi,cluster,2,Open_weekends,920,163,0,0,579,0,0,
+Nandi,cluster,2,Open_late_night,454,294,0,0,59,0,0,
+Nandi,cluster,2,all,2917,1077,17,17,756,0,0,13
+Nandi,cluster,5,Open_whole_day,900,0,0,0,830,0,0,
+Nandi,cluster,5,Open_public_holidays,643,55,9,18,447,0,0,
+Nandi,cluster,5,Open_weekends,920,0,0,0,708,0,0,
+Nandi,cluster,5,Open_late_night,454,114,4,13,229,0,0,
+Nandi,cluster,5,all,2917,169,13,31,2214,0,0,9
+Nandi,cluster,D,Open_whole_day,900,0,0,0,843,0,0,
+Nandi,cluster,D,Open_public_holidays,643,55,0,0,456,0,0,
+Nandi,cluster,D,Open_weekends,920,20,0,0,713,0,0,
+Nandi,cluster,D,Open_late_night,454,142,0,0,211,0,0,
+Nandi,cluster,D,all,2917,217,0,0,2223,0,0,0
+Nandi,cluster,radius,Open_whole_day,900,508,0,103,68,0,0,
+Nandi,cluster,radius,Open_public_holidays,643,441,0,73,0,0,0,
+Nandi,cluster,radius,Open_weekends,920,350,0,0,448,0,0,
+Nandi,cluster,radius,Open_late_night,454,397,0,0,0,0,0,
+Nandi,cluster,radius,all,2917,1696,0,176,516,0,0,0
+Narok,random,3,Open_whole_day,836,16,6,7,643,0,0,
+Narok,random,3,Open_public_holidays,605,101,21,26,240,0,0,
+Narok,random,3,Open_weekends,908,34,19,21,669,0,0,
+Narok,random,3,Open_late_night,524,119,0,5,152,0,0,
+Narok,random,3,all,2873,270,46,59,1704,0,0,13
+Narok,random,2,Open_whole_day,836,28,1,1,478,0,0,
+Narok,random,2,Open_public_holidays,605,220,21,24,149,0,0,
+Narok,random,2,Open_weekends,908,49,6,6,494,0,0,
+Narok,random,2,Open_late_night,524,274,13,16,55,0,0,
+Narok,random,2,all,2873,571,41,47,1176,0,0,22
+Narok,random,5,Open_whole_day,836,0,0,0,761,0,0,
+Narok,random,5,Open_public_holidays,605,22,0,0,386,0,0,
+Narok,random,5,Open_weekends,908,0,0,0,850,0,0,
+Narok,random,5,Open_late_night,524,73,11,13,184,0,0,
+Narok,random,5,all,2873,95,11,13,2181,0,0,5
+Narok,random,D,Open_whole_day,836,0,0,0,694,0,0,
+Narok,random,D,Open_public_holidays,605,23,0,0,224,0,0,
+Narok,random,D,Open_weekends,908,0,0,0,728,0,0,
+Narok,random,D,Open_late_night,524,55,0,0,55,0,0,
+Narok,random,D,all,2873,78,0,0,1701,0,0,0
+Narok,random,radius,Open_whole_day,836,312,0,0,325,0,0,
+Narok,random,radius,Open_public_holidays,605,392,0,0,55,0,0,
+Narok,random,radius,Open_weekends,908,360,0,0,341,0,0,
+Narok,random,radius,Open_late_night,524,357,0,0,55,0,0,
+Narok,random,radius,all,2873,1421,0,0,776,0,0,0
+Narok,cluster,3,Open_whole_day,857,38,5,5,784,0,0,
+Narok,cluster,3,Open_public_holidays,640,211,0,0,321,0,0,
+Narok,cluster,3,Open_weekends,931,76,10,10,784,0,0,
+Narok,cluster,3,Open_late_night,563,212,19,33,248,0,0,
+Narok,cluster,3,all,2991,537,34,48,2137,0,0,18
+Narok,cluster,2,Open_whole_day,857,38,0,0,704,0,0,
+Narok,cluster,2,Open_public_holidays,640,297,26,26,253,0,0,
+Narok,cluster,2,Open_weekends,931,76,0,0,704,0,0,
+Narok,cluster,2,Open_late_night,563,358,0,14,69,0,0,
+Narok,cluster,2,all,2991,769,26,40,1730,0,0,26
+Narok,cluster,5,Open_whole_day,857,0,0,0,833,0,0,
+Narok,cluster,5,Open_public_holidays,640,121,0,22,462,0,0,
+Narok,cluster,5,Open_weekends,931,0,0,0,925,0,0,
+Narok,cluster,5,Open_late_night,563,196,25,59,251,0,0,
+Narok,cluster,5,all,2991,317,25,81,2471,0,0,16
+Narok,cluster,D,Open_whole_day,857,0,0,0,829,0,0,
+Narok,cluster,D,Open_public_holidays,640,99,0,0,394,0,0,
+Narok,cluster,D,Open_weekends,931,0,0,0,872,0,0,
+Narok,cluster,D,Open_late_night,563,187,0,0,69,0,0,
+Narok,cluster,D,all,2991,286,0,0,2164,0,0,0
+Narok,cluster,radius,Open_whole_day,857,342,0,0,487,0,0,
+Narok,cluster,radius,Open_public_holidays,640,521,0,0,69,0,0,
+Narok,cluster,radius,Open_weekends,931,395,0,0,487,0,0,
+Narok,cluster,radius,Open_late_night,563,475,0,0,69,0,0,
+Narok,cluster,radius,all,2991,1733,0,0,1112,0,0,0
+Nyamira,random,3,Open_whole_day,583,0,0,0,523,0,0,
+Nyamira,random,3,Open_public_holidays,277,53,10,10,121,0,0,
+Nyamira,random,3,Open_weekends,641,0,0,0,628,0,0,
+Nyamira,random,3,Open_late_night,155,44,6,6,44,0,0,
+Nyamira,random,3,all,1656,97,16,16,1316,0,0,6
+Nyamira,random,2,Open_whole_day,583,0,0,0,370,0,0,
+Nyamira,random,2,Open_public_holidays,277,123,20,27,44,0,0,
+Nyamira,random,2,Open_weekends,641,0,0,0,501,0,0,
+Nyamira,random,2,Open_late_night,155,68,1,1,44,0,0,
+Nyamira,random,2,all,1656,191,21,28,959,0,0,17
+Nyamira,random,5,Open_whole_day,583,0,0,0,556,0,0,
+Nyamira,random,5,Open_public_holidays,277,0,0,0,243,0,0,
+Nyamira,random,5,Open_weekends,641,0,0,0,635,0,0,
+Nyamira,random,5,Open_late_night,155,3,1,1,74,0,0,
+Nyamira,random,5,all,1656,3,1,1,1508,0,0,1
+Nyamira,random,D,Open_whole_day,583,0,0,0,534,0,0,
+Nyamira,random,D,Open_public_holidays,277,0,0,0,204,0,0,
+Nyamira,random,D,Open_weekends,641,0,0,0,627,0,0,
+Nyamira,random,D,Open_late_night,155,45,0,0,44,0,0,
+Nyamira,random,D,all,1656,45,0,0,1409,0,0,0
+Nyamira,random,radius,Open_whole_day,583,0,0,0,366,0,0,
+Nyamira,random,radius,Open_public_holidays,277,109,0,0,44,0,0,
+Nyamira,random,radius,Open_weekends,641,0,0,0,499,0,0,
+Nyamira,random,radius,Open_late_night,155,66,0,0,44,0,0,
+Nyamira,random,radius,all,1656,175,0,0,953,0,0,0
+Nyamira,cluster,3,Open_whole_day,625,0,0,0,625,0,0,
+Nyamira,cluster,3,Open_public_holidays,316,128,8,8,171,0,0,
+Nyamira,cluster,3,Open_weekends,690,0,0,0,690,0,0,
+Nyamira,cluster,3,Open_late_night,199,74,4,4,69,0,0,
+Nyamira,cluster,3,all,1830,202,12,12,1555,0,0,4
+Nyamira,cluster,2,Open_whole_day,625,0,0,0,550,0,0,
+Nyamira,cluster,2,Open_public_holidays,316,164,14,21,69,0,0,
+Nyamira,cluster,2,Open_weekends,690,0,0,0,682,0,0,
+Nyamira,cluster,2,Open_late_night,199,87,0,0,69,0,0,
+Nyamira,cluster,2,all,1830,251,14,21,1370,0,0,7
+Nyamira,cluster,5,Open_whole_day,625,0,0,0,625,0,0,
+Nyamira,cluster,5,Open_public_holidays,316,0,0,0,307,0,0,
+Nyamira,cluster,5,Open_weekends,690,0,0,0,690,0,0,
+Nyamira,cluster,5,Open_late_night,199,0,0,0,133,0,0,
+Nyamira,cluster,5,all,1830,0,0,0,1755,0,0,0
+Nyamira,cluster,D,Open_whole_day,625,0,0,0,625,0,0,
+Nyamira,cluster,D,Open_public_holidays,316,0,0,0,280,0,0,
+Nyamira,cluster,D,Open_weekends,690,0,0,0,690,0,0,
+Nyamira,cluster,D,Open_late_night,199,74,0,0,69,0,0,
+Nyamira,cluster,D,all,1830,74,0,0,1664,0,0,0
+Nyamira,cluster,radius,Open_whole_day,625,0,0,0,561,0,0,
+Nyamira,cluster,radius,Open_public_holidays,316,150,0,0,69,0,0,
+Nyamira,cluster,radius,Open_weekends,690,0,0,0,690,0,0,
+Nyamira,cluster,radius,Open_late_night,199,80,0,0,69,0,0,
+Nyamira,cluster,radius,all,1830,230,0,0,1389,0,0,0
+Nyandarua,random,3,Open_whole_day,374,0,0,0,286,0,0,
+Nyandarua,random,3,Open_public_holidays,128,41,0,0,57,0,0,
+Nyandarua,random,3,Open_weekends,742,0,0,0,422,0,0,
+Nyandarua,random,3,Open_late_night,131,50,0,0,57,0,0,
+Nyandarua,random,3,all,1375,91,0,0,822,0,0,0
+Nyandarua,random,2,Open_whole_day,374,42,16,16,238,0,0,
+Nyandarua,random,2,Open_public_holidays,128,57,0,0,57,0,0,
+Nyandarua,random,2,Open_weekends,742,32,11,11,350,0,0,
+Nyandarua,random,2,Open_late_night,131,61,0,0,57,0,0,
+Nyandarua,random,2,all,1375,192,27,27,702,0,0,18
+Nyandarua,random,5,Open_whole_day,374,0,0,0,367,0,0,
+Nyandarua,random,5,Open_public_holidays,128,16,0,0,57,0,0,
+Nyandarua,random,5,Open_weekends,742,0,0,0,729,0,0,
+Nyandarua,random,5,Open_late_night,131,30,1,1,57,0,0,
+Nyandarua,random,5,all,1375,46,1,1,1210,0,0,1
+Nyandarua,random,D,Open_whole_day,374,0,0,0,301,0,0,
+Nyandarua,random,D,Open_public_holidays,128,18,0,0,57,0,0,
+Nyandarua,random,D,Open_weekends,742,0,0,0,695,0,0,
+Nyandarua,random,D,Open_late_night,131,42,0,0,57,0,0,
+Nyandarua,random,D,all,1375,60,0,0,1110,0,0,0
+Nyandarua,random,radius,Open_whole_day,374,101,0,0,193,0,0,
+Nyandarua,random,radius,Open_public_holidays,128,57,0,0,57,0,0,
+Nyandarua,random,radius,Open_weekends,742,47,0,0,347,0,0,
+Nyandarua,random,radius,Open_late_night,131,62,0,0,57,0,0,
+Nyandarua,random,radius,all,1375,267,0,0,654,0,0,0
+Nyandarua,cluster,3,Open_whole_day,377,0,0,0,342,0,0,
+Nyandarua,cluster,3,Open_public_holidays,139,41,0,0,76,0,0,
+Nyandarua,cluster,3,Open_weekends,780,0,0,0,554,0,0,
+Nyandarua,cluster,3,Open_late_night,132,52,0,0,76,0,0,
+Nyandarua,cluster,3,all,1428,93,0,0,1048,0,0,0
+Nyandarua,cluster,2,Open_whole_day,377,53,25,25,304,0,0,
+Nyandarua,cluster,2,Open_public_holidays,139,63,0,0,76,0,0,
+Nyandarua,cluster,2,Open_weekends,780,53,29,29,516,0,0,
+Nyandarua,cluster,2,Open_late_night,132,56,0,0,76,0,0,
+Nyandarua,cluster,2,all,1428,225,54,54,972,0,0,29
+Nyandarua,cluster,5,Open_whole_day,377,0,0,0,377,0,0,
+Nyandarua,cluster,5,Open_public_holidays,139,26,0,0,76,0,0,
+Nyandarua,cluster,5,Open_weekends,780,0,0,0,780,0,0,
+Nyandarua,cluster,5,Open_late_night,132,26,7,7,76,0,0,
+Nyandarua,cluster,5,all,1428,52,7,7,1309,0,0,7
+Nyandarua,cluster,D,Open_whole_day,377,0,0,0,369,0,0,
+Nyandarua,cluster,D,Open_public_holidays,139,19,0,0,76,0,0,
+Nyandarua,cluster,D,Open_weekends,780,0,0,0,776,0,0,
+Nyandarua,cluster,D,Open_late_night,132,24,0,0,76,0,0,
+Nyandarua,cluster,D,all,1428,43,0,0,1297,0,0,0
+Nyandarua,cluster,radius,Open_whole_day,377,127,0,0,232,0,0,
+Nyandarua,cluster,radius,Open_public_holidays,139,63,0,0,76,0,0,
+Nyandarua,cluster,radius,Open_weekends,780,61,0,0,516,0,0,
+Nyandarua,cluster,radius,Open_late_night,132,56,0,0,76,0,0,
+Nyandarua,cluster,radius,all,1428,307,0,0,900,0,0,0
+Nyeri,random,3,Open_whole_day,707,0,0,0,530,0,0,
+Nyeri,random,3,Open_public_holidays,705,0,0,0,415,0,0,
+Nyeri,random,3,Open_weekends,1024,0,0,0,934,0,0,
+Nyeri,random,3,Open_late_night,390,71,13,13,137,0,0,
+Nyeri,random,3,all,2826,71,13,13,2016,0,0,8
+Nyeri,random,2,Open_whole_day,707,34,6,6,410,0,0,
+Nyeri,random,2,Open_public_holidays,705,111,27,27,179,0,0,
+Nyeri,random,2,Open_weekends,1024,0,0,0,811,0,0,
+Nyeri,random,2,Open_late_night,390,230,28,28,30,0,0,
+Nyeri,random,2,all,2826,375,61,61,1430,0,0,31
+Nyeri,random,5,Open_whole_day,707,0,0,0,651,0,0,
+Nyeri,random,5,Open_public_holidays,705,0,0,0,664,0,0,
+Nyeri,random,5,Open_weekends,1024,0,0,0,1024,0,0,
+Nyeri,random,5,Open_late_night,390,0,0,0,284,0,0,
+Nyeri,random,5,all,2826,0,0,0,2623,0,0,0
+Nyeri,random,D,Open_whole_day,707,0,0,0,520,0,0,
+Nyeri,random,D,Open_public_holidays,705,0,0,0,542,0,0,
+Nyeri,random,D,Open_weekends,1024,0,0,0,1015,0,0,
+Nyeri,random,D,Open_late_night,390,62,0,0,30,0,0,
+Nyeri,random,D,all,2826,62,0,0,2107,0,0,0
+Nyeri,random,radius,Open_whole_day,707,298,0,14,111,0,0,
+Nyeri,random,radius,Open_public_holidays,705,150,0,2,138,0,0,
+Nyeri,random,radius,Open_weekends,1024,112,0,0,414,0,0,
+Nyeri,random,radius,Open_late_night,390,293,0,0,30,0,0,
+Nyeri,random,radius,all,2826,853,0,16,693,0,0,0
+Nyeri,cluster,3,Open_whole_day,659,0,0,0,644,0,0,
+Nyeri,cluster,3,Open_public_holidays,714,0,0,0,675,0,0,
+Nyeri,cluster,3,Open_weekends,1034,0,0,0,1034,0,0,
+Nyeri,cluster,3,Open_late_night,348,58,0,0,219,0,0,
+Nyeri,cluster,3,all,2755,58,0,0,2572,0,0,0
+Nyeri,cluster,2,Open_whole_day,659,45,0,0,595,0,0,
+Nyeri,cluster,2,Open_public_holidays,714,135,0,0,388,0,0,
+Nyeri,cluster,2,Open_weekends,1034,0,0,0,1034,0,0,
+Nyeri,cluster,2,Open_late_night,348,206,0,0,74,0,0,
+Nyeri,cluster,2,all,2755,386,0,0,2091,0,0,0
+Nyeri,cluster,5,Open_whole_day,659,0,0,0,659,0,0,
+Nyeri,cluster,5,Open_public_holidays,714,0,0,0,714,0,0,
+Nyeri,cluster,5,Open_weekends,1034,0,0,0,1034,0,0,
+Nyeri,cluster,5,Open_late_night,348,0,0,0,348,0,0,
+Nyeri,cluster,5,all,2755,0,0,0,2755,0,0,0
+Nyeri,cluster,D,Open_whole_day,659,0,0,0,659,0,0,
+Nyeri,cluster,D,Open_public_holidays,714,0,0,0,714,0,0,
+Nyeri,cluster,D,Open_weekends,1034,0,0,0,1034,0,0,
+Nyeri,cluster,D,Open_late_night,348,95,0,0,74,0,0,
+Nyeri,cluster,D,all,2755,95,0,0,2481,0,0,0
+Nyeri,cluster,radius,Open_whole_day,659,168,0,51,251,0,0,
+Nyeri,cluster,radius,Open_public_holidays,714,163,0,8,324,0,0,
+Nyeri,cluster,radius,Open_weekends,1034,138,0,0,569,0,0,
+Nyeri,cluster,radius,Open_late_night,348,224,0,6,74,0,0,
+Nyeri,cluster,radius,all,2755,693,0,65,1218,0,0,0
+Samburu,random,3,Open_whole_day,176,0,0,0,143,0,0,
+Samburu,random,3,Open_public_holidays,112,0,0,0,93,0,0,
+Samburu,random,3,Open_weekends,331,0,0,0,308,0,0,
+Samburu,random,3,Open_late_night,66,0,0,0,47,0,0,
+Samburu,random,3,all,685,0,0,0,591,0,0,0
+Samburu,random,2,Open_whole_day,176,20,0,0,96,0,0,
+Samburu,random,2,Open_public_holidays,112,0,0,0,75,0,0,
+Samburu,random,2,Open_weekends,331,0,0,0,275,0,0,
+Samburu,random,2,Open_late_night,66,0,0,0,47,0,0,
+Samburu,random,2,all,685,20,0,0,493,0,0,0
+Samburu,random,5,Open_whole_day,176,0,0,0,161,0,0,
+Samburu,random,5,Open_public_holidays,112,0,0,0,93,0,0,
+Samburu,random,5,Open_weekends,331,0,0,0,329,0,0,
+Samburu,random,5,Open_late_night,66,0,0,0,47,0,0,
+Samburu,random,5,all,685,0,0,0,630,0,0,0
+Samburu,random,D,Open_whole_day,176,0,0,0,143,0,0,
+Samburu,random,D,Open_public_holidays,112,0,0,0,93,0,0,
+Samburu,random,D,Open_weekends,331,0,0,0,310,0,0,
+Samburu,random,D,Open_late_night,66,0,0,0,47,0,0,
+Samburu,random,D,all,685,0,0,0,593,0,0,0
+Samburu,random,radius,Open_whole_day,176,63,0,0,47,0,0,
+Samburu,random,radius,Open_public_holidays,112,0,0,0,93,0,0,
+Samburu,random,radius,Open_weekends,331,104,0,0,158,0,0,
+Samburu,random,radius,Open_late_night,66,0,0,0,47,0,0,
+Samburu,random,radius,all,685,167,0,0,345,0,0,0
+Samburu,cluster,3,Open_whole_day,200,0,0,0,200,0,0,
+Samburu,cluster,3,Open_public_holidays,119,0,0,0,119,0,0,
+Samburu,cluster,3,Open_weekends,370,0,0,0,370,0,0,
+Samburu,cluster,3,Open_late_night,61,0,0,0,61,0,0,
+Samburu,cluster,3,all,750,0,0,0,750,0,0,0
+Samburu,cluster,2,Open_whole_day,200,38,0,0,131,0,0,
+Samburu,cluster,2,Open_public_holidays,119,0,0,0,100,0,0,
+Samburu,cluster,2,Open_weekends,370,0,0,0,351,0,0,
+Samburu,cluster,2,Open_late_night,61,0,0,0,61,0,0,
+Samburu,cluster,2,all,750,38,0,0,643,0,0,0
+Samburu,cluster,5,Open_whole_day,200,0,0,0,200,0,0,
+Samburu,cluster,5,Open_public_holidays,119,0,0,0,119,0,0,
+Samburu,cluster,5,Open_weekends,370,0,0,0,370,0,0,
+Samburu,cluster,5,Open_late_night,61,0,0,0,61,0,0,
+Samburu,cluster,5,all,750,0,0,0,750,0,0,0
+Samburu,cluster,D,Open_whole_day,200,0,0,0,200,0,0,
+Samburu,cluster,D,Open_public_holidays,119,0,0,0,119,0,0,
+Samburu,cluster,D,Open_weekends,370,0,0,0,370,0,0,
+Samburu,cluster,D,Open_late_night,61,0,0,0,61,0,0,
+Samburu,cluster,D,all,750,0,0,0,750,0,0,0
+Samburu,cluster,radius,Open_whole_day,200,116,0,0,61,0,0,
+Samburu,cluster,radius,Open_public_holidays,119,0,0,0,119,0,0,
+Samburu,cluster,radius,Open_weekends,370,134,0,0,236,0,0,
+Samburu,cluster,radius,Open_late_night,61,0,0,0,61,0,0,
+Samburu,cluster,radius,all,750,250,0,0,477,0,0,0
+Siaya,random,3,Open_whole_day,1104,0,0,0,994,0,0,
+Siaya,random,3,Open_public_holidays,637,57,12,15,362,0,0,
+Siaya,random,3,Open_weekends,1053,0,0,0,860,0,0,
+Siaya,random,3,Open_late_night,484,127,25,31,43,0,0,
+Siaya,random,3,all,3278,184,37,46,2259,0,0,20
+Siaya,random,2,Open_whole_day,1104,38,17,17,830,0,0,
+Siaya,random,2,Open_public_holidays,637,127,13,15,289,0,0,
+Siaya,random,2,Open_weekends,1053,0,0,0,363,0,0,
+Siaya,random,2,Open_late_night,484,241,1,3,43,0,0,
+Siaya,random,2,all,3278,406,31,35,1525,0,0,26
+Siaya,random,5,Open_whole_day,1104,0,0,0,1087,0,0,
+Siaya,random,5,Open_public_holidays,637,0,0,0,517,0,0,
+Siaya,random,5,Open_weekends,1053,0,0,0,1010,0,0,
+Siaya,random,5,Open_late_night,484,0,0,0,287,0,0,
+Siaya,random,5,all,3278,0,0,0,2901,0,0,0
+Siaya,random,D,Open_whole_day,1104,0,0,0,1088,0,0,
+Siaya,random,D,Open_public_holidays,637,0,0,0,499,0,0,
+Siaya,random,D,Open_weekends,1053,0,0,0,1026,0,0,
+Siaya,random,D,Open_late_night,484,0,0,0,129,0,0,
+Siaya,random,D,all,3278,0,0,0,2742,0,0,0
+Siaya,random,radius,Open_whole_day,1104,377,0,35,427,0,0,
+Siaya,random,radius,Open_public_holidays,637,523,0,22,43,0,0,
+Siaya,random,radius,Open_weekends,1053,377,0,35,387,0,0,
+Siaya,random,radius,Open_late_night,484,327,0,0,43,0,0,
+Siaya,random,radius,all,3278,1604,0,92,900,0,0,0
+Siaya,cluster,3,Open_whole_day,1108,0,0,0,1094,0,0,
+Siaya,cluster,3,Open_public_holidays,605,84,29,29,429,0,0,
+Siaya,cluster,3,Open_weekends,1026,0,0,0,1003,0,0,
+Siaya,cluster,3,Open_late_night,419,229,32,32,75,0,0,
+Siaya,cluster,3,all,3158,313,61,61,2601,0,0,25
+Siaya,cluster,2,Open_whole_day,1108,60,6,6,1015,0,0,
+Siaya,cluster,2,Open_public_holidays,605,93,7,7,395,0,0,
+Siaya,cluster,2,Open_weekends,1026,0,0,0,646,0,0,
+Siaya,cluster,2,Open_late_night,419,256,0,11,75,0,0,
+Siaya,cluster,2,all,3158,409,13,24,2131,0,0,13
+Siaya,cluster,5,Open_whole_day,1108,0,0,0,1094,0,0,
+Siaya,cluster,5,Open_public_holidays,605,0,0,0,568,0,0,
+Siaya,cluster,5,Open_weekends,1026,0,0,0,1012,0,0,
+Siaya,cluster,5,Open_late_night,419,0,0,0,358,0,0,
+Siaya,cluster,5,all,3158,0,0,0,3032,0,0,0
+Siaya,cluster,D,Open_whole_day,1108,0,0,0,1099,0,0,
+Siaya,cluster,D,Open_public_holidays,605,0,0,0,553,0,0,
+Siaya,cluster,D,Open_weekends,1026,0,0,0,1026,0,0,
+Siaya,cluster,D,Open_late_night,419,0,0,0,202,0,0,
+Siaya,cluster,D,all,3158,0,0,0,2880,0,0,0
+Siaya,cluster,radius,Open_whole_day,1108,337,0,54,700,0,0,
+Siaya,cluster,radius,Open_public_holidays,605,472,0,9,75,0,0,
+Siaya,cluster,radius,Open_weekends,1026,337,0,54,585,0,0,
+Siaya,cluster,radius,Open_late_night,419,289,0,11,75,0,0,
+Siaya,cluster,radius,all,3158,1435,0,128,1435,0,0,0
+Taita Taveta,random,3,Open_whole_day,302,0,0,0,231,0,0,
+Taita Taveta,random,3,Open_public_holidays,125,72,0,0,0,0,0,
+Taita Taveta,random,3,Open_weekends,227,0,0,0,129,0,0,
+Taita Taveta,random,3,Open_late_night,125,72,0,0,0,0,0,
+Taita Taveta,random,3,all,779,144,0,0,360,0,0,0
+Taita Taveta,random,2,Open_whole_day,302,36,7,15,164,0,0,
+Taita Taveta,random,2,Open_public_holidays,125,90,0,0,0,0,0,
+Taita Taveta,random,2,Open_weekends,227,41,7,15,108,0,0,
+Taita Taveta,random,2,Open_late_night,125,90,0,0,0,0,0,
+Taita Taveta,random,2,all,779,257,14,30,272,0,0,8
+Taita Taveta,random,5,Open_whole_day,302,0,0,0,298,0,0,
+Taita Taveta,random,5,Open_public_holidays,125,15,0,0,0,0,0,
+Taita Taveta,random,5,Open_weekends,227,0,0,0,213,0,0,
+Taita Taveta,random,5,Open_late_night,125,15,0,0,0,0,0,
+Taita Taveta,random,5,all,779,30,0,0,511,0,0,0
+Taita Taveta,random,D,Open_whole_day,302,0,0,0,248,0,0,
+Taita Taveta,random,D,Open_public_holidays,125,50,0,0,0,0,0,
+Taita Taveta,random,D,Open_weekends,227,0,0,0,182,0,0,
+Taita Taveta,random,D,Open_late_night,125,50,0,0,0,0,0,
+Taita Taveta,random,D,all,779,100,0,0,430,0,0,0
+Taita Taveta,random,radius,Open_whole_day,302,0,0,0,174,0,0,
+Taita Taveta,random,radius,Open_public_holidays,125,117,0,5,0,0,0,
+Taita Taveta,random,radius,Open_weekends,227,168,0,81,0,0,0,
+Taita Taveta,random,radius,Open_late_night,125,117,0,5,0,0,0,
+Taita Taveta,random,radius,all,779,402,0,91,174,0,0,0
+Taita Taveta,cluster,3,Open_whole_day,323,0,0,0,302,0,0,
+Taita Taveta,cluster,3,Open_public_holidays,130,103,0,0,0,0,0,
+Taita Taveta,cluster,3,Open_weekends,251,0,0,0,230,0,0,
+Taita Taveta,cluster,3,Open_late_night,130,103,0,0,0,0,0,
+Taita Taveta,cluster,3,all,834,206,0,0,532,0,0,0
+Taita Taveta,cluster,2,Open_whole_day,323,19,0,0,259,0,0,
+Taita Taveta,cluster,2,Open_public_holidays,130,114,0,0,0,0,0,
+Taita Taveta,cluster,2,Open_weekends,251,19,0,0,187,0,0,
+Taita Taveta,cluster,2,Open_late_night,130,114,0,0,0,0,0,
+Taita Taveta,cluster,2,all,834,266,0,0,446,0,0,0
+Taita Taveta,cluster,5,Open_whole_day,323,0,0,0,313,0,0,
+Taita Taveta,cluster,5,Open_public_holidays,130,65,0,0,0,0,0,
+Taita Taveta,cluster,5,Open_weekends,251,0,0,0,236,0,0,
+Taita Taveta,cluster,5,Open_late_night,130,65,0,0,0,0,0,
+Taita Taveta,cluster,5,all,834,130,0,0,549,0,0,0
+Taita Taveta,cluster,D,Open_whole_day,323,0,0,0,308,0,0,
+Taita Taveta,cluster,D,Open_public_holidays,130,103,0,0,0,0,0,
+Taita Taveta,cluster,D,Open_weekends,251,0,0,0,236,0,0,
+Taita Taveta,cluster,D,Open_late_night,130,103,0,0,0,0,0,
+Taita Taveta,cluster,D,all,834,206,0,0,544,0,0,0
+Taita Taveta,cluster,radius,Open_whole_day,323,0,0,0,248,0,0,
+Taita Taveta,cluster,radius,Open_public_holidays,130,107,0,0,0,0,0,
+Taita Taveta,cluster,radius,Open_weekends,251,182,0,29,0,0,0,
+Taita Taveta,cluster,radius,Open_late_night,130,107,0,0,0,0,0,
+Taita Taveta,cluster,radius,all,834,396,0,29,248,0,0,0
+Tana River,random,3,Open_whole_day,213,30,8,17,102,0,0,
+Tana River,random,3,Open_public_holidays,98,72,0,21,0,0,0,
+Tana River,random,3,Open_weekends,271,0,0,0,183,0,0,
+Tana River,random,3,Open_late_night,98,72,0,21,0,0,0,
+Tana River,random,3,all,680,174,8,59,285,0,0,5
+Tana River,random,2,Open_whole_day,213,73,2,12,69,0,0,
+Tana River,random,2,Open_public_holidays,98,96,0,17,0,0,0,
+Tana River,random,2,Open_weekends,271,102,58,71,69,0,0,
+Tana River,random,2,Open_late_night,98,96,0,17,0,0,0,
+Tana River,random,2,all,680,367,60,117,138,0,0,41
+Tana River,random,5,Open_whole_day,213,0,0,0,174,0,0,
+Tana River,random,5,Open_public_holidays,98,19,0,4,0,0,0,
+Tana River,random,5,Open_weekends,271,0,0,0,266,0,0,
+Tana River,random,5,Open_late_night,98,19,0,4,0,0,0,
+Tana River,random,5,all,680,38,0,8,440,0,0,0
+Tana River,random,D,Open_whole_day,213,0,0,0,193,0,0,
+Tana River,random,D,Open_public_holidays,98,17,0,0,0,0,0,
+Tana River,random,D,Open_weekends,271,0,0,0,226,0,0,
+Tana River,random,D,Open_late_night,98,17,0,0,0,0,0,
+Tana River,random,D,all,680,34,0,0,419,0,0,0
+Tana River,random,radius,Open_whole_day,213,91,0,17,43,0,0,
+Tana River,random,radius,Open_public_holidays,98,84,0,24,0,0,0,
+Tana River,random,radius,Open_weekends,271,138,0,24,43,0,0,
+Tana River,random,radius,Open_late_night,98,84,0,24,0,0,0,
+Tana River,random,radius,all,680,397,0,89,86,0,0,0
+Tana River,cluster,3,Open_whole_day,200,25,19,25,138,0,0,
+Tana River,cluster,3,Open_public_holidays,62,62,0,25,0,0,0,
+Tana River,cluster,3,Open_weekends,262,0,0,0,249,0,0,
+Tana River,cluster,3,Open_late_night,62,62,0,25,0,0,0,
+Tana River,cluster,3,all,586,149,19,75,387,0,0,19
+Tana River,cluster,2,Open_whole_day,200,25,0,0,131,0,0,
+Tana River,cluster,2,Open_public_holidays,62,62,0,0,0,0,0,
+Tana River,cluster,2,Open_weekends,262,50,0,12,131,0,0,
+Tana River,cluster,2,Open_late_night,62,62,0,0,0,0,0,
+Tana River,cluster,2,all,586,199,0,12,262,0,0,0
+Tana River,cluster,5,Open_whole_day,200,0,0,0,151,0,0,
+Tana River,cluster,5,Open_public_holidays,62,44,0,7,0,0,0,
+Tana River,cluster,5,Open_weekends,262,0,0,0,262,0,0,
+Tana River,cluster,5,Open_late_night,62,44,0,7,0,0,0,
+Tana River,cluster,5,all,586,88,0,14,413,0,0,0
+Tana River,cluster,D,Open_whole_day,200,0,0,0,200,0,0,
+Tana River,cluster,D,Open_public_holidays,62,37,0,0,0,0,0,
+Tana River,cluster,D,Open_weekends,262,0,0,0,255,0,0,
+Tana River,cluster,D,Open_late_night,62,37,0,0,0,0,0,
+Tana River,cluster,D,all,586,74,0,0,455,0,0,0
+Tana River,cluster,radius,Open_whole_day,200,94,0,25,75,0,0,
+Tana River,cluster,radius,Open_public_holidays,62,62,0,25,0,0,0,
+Tana River,cluster,radius,Open_weekends,262,180,0,50,75,0,0,
+Tana River,cluster,radius,Open_late_night,62,62,0,25,0,0,0,
+Tana River,cluster,radius,all,586,398,0,125,150,0,0,0
+Tharaka-Nithi,random,3,Open_whole_day,120,0,0,0,120,0,0,
+Tharaka-Nithi,random,3,Open_public_holidays,120,28,0,0,47,0,0,
+Tharaka-Nithi,random,3,Open_weekends,416,0,0,0,415,0,0,
+Tharaka-Nithi,random,3,Open_late_night,120,53,0,0,0,0,0,
+Tharaka-Nithi,random,3,all,776,81,0,0,582,0,0,0
+Tharaka-Nithi,random,2,Open_whole_day,120,27,17,17,57,0,0,
+Tharaka-Nithi,random,2,Open_public_holidays,120,53,0,0,47,0,0,
+Tharaka-Nithi,random,2,Open_weekends,416,0,0,0,358,0,0,
+Tharaka-Nithi,random,2,Open_late_night,120,80,0,0,0,0,0,
+Tharaka-Nithi,random,2,all,776,160,17,17,462,0,0,17
+Tharaka-Nithi,random,5,Open_whole_day,120,0,0,0,120,0,0,
+Tharaka-Nithi,random,5,Open_public_holidays,120,20,0,0,47,0,0,
+Tharaka-Nithi,random,5,Open_weekends,416,0,0,0,416,0,0,
+Tharaka-Nithi,random,5,Open_late_night,120,34,0,0,0,0,0,
+Tharaka-Nithi,random,5,all,776,54,0,0,583,0,0,0
+Tharaka-Nithi,random,D,Open_whole_day,120,0,0,0,107,0,0,
+Tharaka-Nithi,random,D,Open_public_holidays,120,33,0,0,47,0,0,
+Tharaka-Nithi,random,D,Open_weekends,416,0,0,0,410,0,0,
+Tharaka-Nithi,random,D,Open_late_night,120,59,0,0,0,0,0,
+Tharaka-Nithi,random,D,all,776,92,0,0,564,0,0,0
+Tharaka-Nithi,random,radius,Open_whole_day,120,44,0,0,47,0,0,
+Tharaka-Nithi,random,radius,Open_public_holidays,120,63,0,0,47,0,0,
+Tharaka-Nithi,random,radius,Open_weekends,416,26,0,0,340,0,0,
+Tharaka-Nithi,random,radius,Open_late_night,120,104,0,0,0,0,0,
+Tharaka-Nithi,random,radius,all,776,237,0,0,434,0,0,0
+Tharaka-Nithi,cluster,3,Open_whole_day,121,0,0,0,121,0,0,
+Tharaka-Nithi,cluster,3,Open_public_holidays,121,60,0,0,61,0,0,
+Tharaka-Nithi,cluster,3,Open_weekends,366,0,0,0,366,0,0,
+Tharaka-Nithi,cluster,3,Open_late_night,121,113,0,0,0,0,0,
+Tharaka-Nithi,cluster,3,all,729,173,0,0,548,0,0,0
+Tharaka-Nithi,cluster,2,Open_whole_day,121,60,0,0,61,0,0,
+Tharaka-Nithi,cluster,2,Open_public_holidays,121,60,0,0,61,0,0,
+Tharaka-Nithi,cluster,2,Open_weekends,366,0,0,0,327,0,0,
+Tharaka-Nithi,cluster,2,Open_late_night,121,113,0,0,0,0,0,
+Tharaka-Nithi,cluster,2,all,729,233,0,0,449,0,0,0
+Tharaka-Nithi,cluster,5,Open_whole_day,121,0,0,0,121,0,0,
+Tharaka-Nithi,cluster,5,Open_public_holidays,121,47,0,0,61,0,0,
+Tharaka-Nithi,cluster,5,Open_weekends,366,0,0,0,366,0,0,
+Tharaka-Nithi,cluster,5,Open_late_night,121,107,0,0,0,0,0,
+Tharaka-Nithi,cluster,5,all,729,154,0,0,548,0,0,0
+Tharaka-Nithi,cluster,D,Open_whole_day,121,0,0,0,121,0,0,
+Tharaka-Nithi,cluster,D,Open_public_holidays,121,47,0,0,61,0,0,
+Tharaka-Nithi,cluster,D,Open_weekends,366,0,0,0,358,0,0,
+Tharaka-Nithi,cluster,D,Open_late_night,121,113,0,0,0,0,0,
+Tharaka-Nithi,cluster,D,all,729,160,0,0,540,0,0,0
+Tharaka-Nithi,cluster,radius,Open_whole_day,121,60,0,0,61,0,0,
+Tharaka-Nithi,cluster,radius,Open_public_holidays,121,60,0,0,61,0,0,
+Tharaka-Nithi,cluster,radius,Open_weekends,366,44,0,0,283,0,0,
+Tharaka-Nithi,cluster,radius,Open_late_night,121,113,0,0,0,0,0,
+Tharaka-Nithi,cluster,radius,all,729,277,0,0,405,0,0,0
+Trans Nzoia,random,3,Open_whole_day,719,0,0,0,337,0,0,
+Trans Nzoia,random,3,Open_public_holidays,567,90,17,17,143,0,0,
+Trans Nzoia,random,3,Open_weekends,893,0,0,0,734,0,0,
+Trans Nzoia,random,3,Open_late_night,280,125,0,2,0,0,0,
+Trans Nzoia,random,3,all,2459,215,17,19,1214,0,0,5
+Trans Nzoia,random,2,Open_whole_day,719,117,48,50,172,0,0,
+Trans Nzoia,random,2,Open_public_holidays,567,270,17,34,79,0,0,
+Trans Nzoia,random,2,Open_weekends,893,78,35,40,234,0,0,
+Trans Nzoia,random,2,Open_late_night,280,205,0,3,0,0,0,
+Trans Nzoia,random,2,all,2459,670,100,127,485,0,0,32
+Trans Nzoia,random,5,Open_whole_day,719,0,0,0,596,0,0,
+Trans Nzoia,random,5,Open_public_holidays,567,0,0,0,322,0,0,
+Trans Nzoia,random,5,Open_weekends,893,0,0,0,890,0,0,
+Trans Nzoia,random,5,Open_late_night,280,12,0,0,0,0,0,
+Trans Nzoia,random,5,all,2459,12,0,0,1808,0,0,0
+Trans Nzoia,random,D,Open_whole_day,719,0,0,0,557,0,0,
+Trans Nzoia,random,D,Open_public_holidays,567,0,0,0,364,0,0,
+Trans Nzoia,random,D,Open_weekends,893,0,0,0,868,0,0,
+Trans Nzoia,random,D,Open_late_night,280,15,0,0,0,0,0,
+Trans Nzoia,random,D,all,2459,15,0,0,1789,0,0,0
+Trans Nzoia,random,radius,Open_whole_day,719,230,0,14,140,0,0,
+Trans Nzoia,random,radius,Open_public_holidays,567,358,0,0,79,0,0,
+Trans Nzoia,random,radius,Open_weekends,893,139,0,14,376,0,0,
+Trans Nzoia,random,radius,Open_late_night,280,235,0,0,0,0,0,
+Trans Nzoia,random,radius,all,2459,962,0,28,595,0,0,0
+Trans Nzoia,cluster,3,Open_whole_day,694,0,0,0,520,0,0,
+Trans Nzoia,cluster,3,Open_public_holidays,510,25,21,21,197,0,0,
+Trans Nzoia,cluster,3,Open_weekends,885,0,0,0,868,0,0,
+Trans Nzoia,cluster,3,Open_late_night,250,147,0,0,0,0,0,
+Trans Nzoia,cluster,3,all,2339,172,21,21,1585,0,0,9
+Trans Nzoia,cluster,2,Open_whole_day,694,131,64,91,331,0,0,
+Trans Nzoia,cluster,2,Open_public_holidays,510,200,16,23,136,0,0,
+Trans Nzoia,cluster,2,Open_weekends,885,20,6,6,367,0,0,
+Trans Nzoia,cluster,2,Open_late_night,250,190,0,0,0,0,0,
+Trans Nzoia,cluster,2,all,2339,541,86,120,834,0,0,35
+Trans Nzoia,cluster,5,Open_whole_day,694,0,0,0,658,0,0,
+Trans Nzoia,cluster,5,Open_public_holidays,510,0,0,0,357,0,0,
+Trans Nzoia,cluster,5,Open_weekends,885,0,0,0,885,0,0,
+Trans Nzoia,cluster,5,Open_late_night,250,59,0,0,0,0,0,
+Trans Nzoia,cluster,5,all,2339,59,0,0,1900,0,0,0
+Trans Nzoia,cluster,D,Open_whole_day,694,0,0,0,639,0,0,
+Trans Nzoia,cluster,D,Open_public_holidays,510,0,0,0,357,0,0,
+Trans Nzoia,cluster,D,Open_weekends,885,0,0,0,883,0,0,
+Trans Nzoia,cluster,D,Open_late_night,250,59,0,0,0,0,0,
+Trans Nzoia,cluster,D,all,2339,59,0,0,1879,0,0,0
+Trans Nzoia,cluster,radius,Open_whole_day,694,298,0,0,291,0,0,
+Trans Nzoia,cluster,radius,Open_public_holidays,510,301,0,0,136,0,0,
+Trans Nzoia,cluster,radius,Open_weekends,885,191,0,0,564,0,0,
+Trans Nzoia,cluster,radius,Open_late_night,250,211,0,0,0,0,0,
+Trans Nzoia,cluster,radius,all,2339,1001,0,0,991,0,0,0
+Turkana,random,3,Open_whole_day,772,0,0,0,626,0,0,
+Turkana,random,3,Open_public_holidays,713,161,41,52,0,0,0,
+Turkana,random,3,Open_weekends,880,40,9,16,626,0,0,
+Turkana,random,3,Open_late_night,443,183,13,21,0,0,0,
+Turkana,random,3,all,2808,384,63,89,1252,0,0,26
+Turkana,random,2,Open_whole_day,772,0,0,0,581,0,0,
+Turkana,random,2,Open_public_holidays,713,316,13,101,0,0,0,
+Turkana,random,2,Open_weekends,880,40,0,10,568,0,0,
+Turkana,random,2,Open_late_night,443,290,0,11,0,0,0,
+Turkana,random,2,all,2808,646,13,122,1149,0,0,5
+Turkana,random,5,Open_whole_day,772,0,0,0,711,0,0,
+Turkana,random,5,Open_public_holidays,713,0,0,0,335,0,0,
+Turkana,random,5,Open_weekends,880,0,0,0,837,0,0,
+Turkana,random,5,Open_late_night,443,3,0,0,57,0,0,
+Turkana,random,5,all,2808,3,0,0,1940,0,0,0
+Turkana,random,D,Open_whole_day,772,0,0,0,700,0,0,
+Turkana,random,D,Open_public_holidays,713,9,0,0,213,0,0,
+Turkana,random,D,Open_weekends,880,0,0,0,786,0,0,
+Turkana,random,D,Open_late_night,443,74,0,0,0,0,0,
+Turkana,random,D,all,2808,83,0,0,1699,0,0,0
+Turkana,random,radius,Open_whole_day,772,91,0,0,484,0,0,
+Turkana,random,radius,Open_public_holidays,713,456,0,77,0,0,0,
+Turkana,random,radius,Open_weekends,880,79,0,0,571,0,0,
+Turkana,random,radius,Open_late_night,443,349,0,0,0,0,0,
+Turkana,random,radius,all,2808,975,0,77,1055,0,0,0
+Turkana,cluster,3,Open_whole_day,792,0,0,0,732,0,0,
+Turkana,cluster,3,Open_public_holidays,636,329,116,123,0,0,0,
+Turkana,cluster,3,Open_weekends,852,83,29,33,676,0,0,
+Turkana,cluster,3,Open_late_night,392,193,44,51,0,0,0,
+Turkana,cluster,3,all,2672,605,189,207,1408,0,0,34
+Turkana,cluster,2,Open_whole_day,792,0,0,0,727,0,0,
+Turkana,cluster,2,Open_public_holidays,636,402,0,31,0,0,0,
+Turkana,cluster,2,Open_weekends,852,83,0,7,673,0,0,
+Turkana,cluster,2,Open_late_night,392,233,0,15,0,0,0,
+Turkana,cluster,2,all,2672,718,0,53,1400,0,0,0
+Turkana,cluster,5,Open_whole_day,792,0,0,0,741,0,0,
+Turkana,cluster,5,Open_public_holidays,636,0,0,0,383,0,0,
+Turkana,cluster,5,Open_weekends,852,0,0,0,838,0,0,
+Turkana,cluster,5,Open_late_night,392,7,0,0,119,0,0,
+Turkana,cluster,5,all,2672,7,0,0,2081,0,0,0
+Turkana,cluster,D,Open_whole_day,792,0,0,0,734,0,0,
+Turkana,cluster,D,Open_public_holidays,636,58,0,0,264,0,0,
+Turkana,cluster,D,Open_weekends,852,0,0,0,842,0,0,
+Turkana,cluster,D,Open_late_night,392,85,0,0,0,0,0,
+Turkana,cluster,D,all,2672,143,0,0,1840,0,0,0
+Turkana,cluster,radius,Open_whole_day,792,116,0,0,595,0,0,
+Turkana,cluster,radius,Open_public_holidays,636,481,0,24,0,0,0,
+Turkana,cluster,radius,Open_weekends,852,116,0,0,683,0,0,
+Turkana,cluster,radius,Open_late_night,392,285,0,8,0,0,0,
+Turkana,cluster,radius,all,2672,998,0,32,1278,0,0,0
+Uasin Gishu,random,3,Open_whole_day,816,234,2,50,0,0,0,
+Uasin Gishu,random,3,Open_public_holidays,488,349,0,37,0,0,0,
+Uasin Gishu,random,3,Open_weekends,875,132,3,33,43,0,0,
+Uasin Gishu,random,3,Open_late_night,429,319,0,0,0,0,0,
+Uasin Gishu,random,3,all,2608,1034,5,120,43,0,0,3
+Uasin Gishu,random,2,Open_whole_day,816,385,0,27,0,0,0,
+Uasin Gishu,random,2,Open_public_holidays,488,410,0,5,0,0,0,
+Uasin Gishu,random,2,Open_weekends,875,418,18,47,0,0,0,
+Uasin Gishu,random,2,Open_late_night,429,381,0,0,0,0,0,
+Uasin Gishu,random,2,all,2608,1594,18,79,0,0,0,3
+Uasin Gishu,random,5,Open_whole_day,816,6,0,0,0,0,0,
+Uasin Gishu,random,5,Open_public_holidays,488,129,0,0,0,0,0,
+Uasin Gishu,random,5,Open_weekends,875,0,0,0,348,0,0,
+Uasin Gishu,random,5,Open_late_night,429,135,0,0,0,0,0,
+Uasin Gishu,random,5,all,2608,270,0,0,348,0,0,0
+Uasin Gishu,random,D,Open_whole_day,816,14,0,0,0,0,0,
+Uasin Gishu,random,D,Open_public_holidays,488,198,0,0,0,0,0,
+Uasin Gishu,random,D,Open_weekends,875,0,0,0,303,0,0,
+Uasin Gishu,random,D,Open_late_night,429,218,0,0,0,0,0,
+Uasin Gishu,random,D,all,2608,430,0,0,303,0,0,0
+Uasin Gishu,random,radius,Open_whole_day,816,810,0,102,0,0,0,
+Uasin Gishu,random,radius,Open_public_holidays,488,488,0,0,0,0,0,
+Uasin Gishu,random,radius,Open_weekends,875,869,0,102,0,0,0,
+Uasin Gishu,random,radius,Open_late_night,429,429,0,0,0,0,0,
+Uasin Gishu,random,radius,all,2608,2596,0,204,0,0,0,0
+Uasin Gishu,cluster,3,Open_whole_day,781,220,3,3,0,0,0,
+Uasin Gishu,cluster,3,Open_public_holidays,430,321,0,0,0,0,0,
+Uasin Gishu,cluster,3,Open_weekends,855,155,3,3,74,0,0,
+Uasin Gishu,cluster,3,Open_late_night,336,230,0,0,0,0,0,
+Uasin Gishu,cluster,3,all,2402,926,6,6,74,0,0,3
+Uasin Gishu,cluster,2,Open_whole_day,781,227,0,0,0,0,0,
+Uasin Gishu,cluster,2,Open_public_holidays,430,321,0,0,0,0,0,
+Uasin Gishu,cluster,2,Open_weekends,855,298,0,0,0,0,0,
+Uasin Gishu,cluster,2,Open_late_night,336,230,0,0,0,0,0,
+Uasin Gishu,cluster,2,all,2402,1076,0,0,0,0,0,0
+Uasin Gishu,cluster,5,Open_whole_day,781,76,0,0,0,0,0,
+Uasin Gishu,cluster,5,Open_public_holidays,430,232,0,0,0,0,0,
+Uasin Gishu,cluster,5,Open_weekends,855,0,0,0,511,0,0,
+Uasin Gishu,cluster,5,Open_late_night,336,167,0,0,0,0,0,
+Uasin Gishu,cluster,5,all,2402,475,0,0,511,0,0,0
+Uasin Gishu,cluster,D,Open_whole_day,781,178,0,0,0,0,0,
+Uasin Gishu,cluster,D,Open_public_holidays,430,246,0,0,0,0,0,
+Uasin Gishu,cluster,D,Open_weekends,855,0,0,0,454,0,0,
+Uasin Gishu,cluster,D,Open_late_night,336,206,0,0,0,0,0,
+Uasin Gishu,cluster,D,all,2402,630,0,0,454,0,0,0
+Uasin Gishu,cluster,radius,Open_whole_day,781,777,0,238,0,0,0,
+Uasin Gishu,cluster,radius,Open_public_holidays,430,430,0,33,0,0,0,
+Uasin Gishu,cluster,radius,Open_weekends,855,851,0,238,0,0,0,
+Uasin Gishu,cluster,radius,Open_late_night,336,336,0,33,0,0,0,
+Uasin Gishu,cluster,radius,all,2402,2394,0,542,0,0,0,0
+Vihiga,random,3,Open_whole_day,890,0,0,0,854,0,0,
+Vihiga,random,3,Open_public_holidays,336,0,0,0,216,0,0,
+Vihiga,random,3,Open_weekends,820,0,0,0,776,0,0,
+Vihiga,random,3,Open_late_night,126,83,0,0,0,0,0,
+Vihiga,random,3,all,2172,83,0,0,1846,0,0,0
+Vihiga,random,2,Open_whole_day,890,0,0,0,781,0,0,
+Vihiga,random,2,Open_public_holidays,336,176,31,38,53,0,0,
+Vihiga,random,2,Open_weekends,820,0,0,0,662,0,0,
+Vihiga,random,2,Open_late_night,126,101,0,0,0,0,0,
+Vihiga,random,2,all,2172,277,31,38,1496,0,0,24
+Vihiga,random,5,Open_whole_day,890,0,0,0,887,0,0,
+Vihiga,random,5,Open_public_holidays,336,0,0,0,276,0,0,
+Vihiga,random,5,Open_weekends,820,0,0,0,817,0,0,
+Vihiga,random,5,Open_late_night,126,23,0,0,0,0,0,
+Vihiga,random,5,all,2172,23,0,0,1980,0,0,0
+Vihiga,random,D,Open_whole_day,890,0,0,0,880,0,0,
+Vihiga,random,D,Open_public_holidays,336,0,0,0,205,0,0,
+Vihiga,random,D,Open_weekends,820,0,0,0,805,0,0,
+Vihiga,random,D,Open_late_night,126,51,0,0,0,0,0,
+Vihiga,random,D,all,2172,51,0,0,1890,0,0,0
+Vihiga,random,radius,Open_whole_day,890,0,0,0,735,0,0,
+Vihiga,random,radius,Open_public_holidays,336,116,0,0,53,0,0,
+Vihiga,random,radius,Open_weekends,820,0,0,0,594,0,0,
+Vihiga,random,radius,Open_late_night,126,93,0,0,0,0,0,
+Vihiga,random,radius,all,2172,209,0,0,1382,0,0,0
+Vihiga,cluster,3,Open_whole_day,884,0,0,0,884,0,0,
+Vihiga,cluster,3,Open_public_holidays,302,0,0,0,233,0,0,
+Vihiga,cluster,3,Open_weekends,813,0,0,0,813,0,0,
+Vihiga,cluster,3,Open_late_night,126,59,0,10,0,0,0,
+Vihiga,cluster,3,all,2125,59,0,10,1930,0,0,0
+Vihiga,cluster,2,Open_whole_day,884,0,0,0,880,0,0,
+Vihiga,cluster,2,Open_public_holidays,302,203,38,58,59,0,0,
+Vihiga,cluster,2,Open_weekends,813,0,0,0,797,0,0,
+Vihiga,cluster,2,Open_late_night,126,109,0,0,0,0,0,
+Vihiga,cluster,2,all,2125,312,38,58,1736,0,0,28
+Vihiga,cluster,5,Open_whole_day,884,0,0,0,884,0,0,
+Vihiga,cluster,5,Open_public_holidays,302,0,0,0,271,0,0,
+Vihiga,cluster,5,Open_weekends,813,0,0,0,813,0,0,
+Vihiga,cluster,5,Open_late_night,126,2,0,0,0,0,0,
+Vihiga,cluster,5,all,2125,2,0,0,1968,0,0,0
+Vihiga,cluster,D,Open_whole_day,884,0,0,0,884,0,0,
+Vihiga,cluster,D,Open_public_holidays,302,0,0,0,227,0,0,
+Vihiga,cluster,D,Open_weekends,813,0,0,0,813,0,0,
+Vihiga,cluster,D,Open_late_night,126,2,0,0,0,0,0,
+Vihiga,cluster,D,all,2125,2,0,0,1924,0,0,0
+Vihiga,cluster,radius,Open_whole_day,884,0,0,0,880,0,0,
+Vihiga,cluster,radius,Open_public_holidays,302,116,0,0,59,0,0,
+Vihiga,cluster,radius,Open_weekends,813,0,0,0,803,0,0,
+Vihiga,cluster,radius,Open_late_night,126,70,0,0,0,0,0,
+Vihiga,cluster,radius,all,2125,186,0,0,1742,0,0,0
+Wajir,random,3,Open_whole_day,915,0,0,0,882,0,0,
+Wajir,random,3,Open_public_holidays,200,31,0,0,81,0,0,
+Wajir,random,3,Open_weekends,709,0,0,0,657,0,0,
+Wajir,random,3,Open_late_night,200,31,0,0,81,0,0,
+Wajir,random,3,all,2024,62,0,0,1701,0,0,0
+Wajir,random,2,Open_whole_day,915,0,0,0,757,0,0,
+Wajir,random,2,Open_public_holidays,200,144,43,43,0,0,0,
+Wajir,random,2,Open_weekends,709,0,0,0,576,0,0,
+Wajir,random,2,Open_late_night,200,144,43,43,0,0,0,
+Wajir,random,2,all,2024,288,86,86,1333,0,0,27
+Wajir,random,5,Open_whole_day,915,0,0,0,913,0,0,
+Wajir,random,5,Open_public_holidays,200,20,0,0,118,0,0,
+Wajir,random,5,Open_weekends,709,0,0,0,708,0,0,
+Wajir,random,5,Open_late_night,200,20,0,0,118,0,0,
+Wajir,random,5,all,2024,40,0,0,1857,0,0,0
+Wajir,random,D,Open_whole_day,915,0,0,0,913,0,0,
+Wajir,random,D,Open_public_holidays,200,24,0,0,81,0,0,
+Wajir,random,D,Open_weekends,709,0,0,0,700,0,0,
+Wajir,random,D,Open_late_night,200,24,0,0,81,0,0,
+Wajir,random,D,all,2024,48,0,0,1775,0,0,0
+Wajir,random,radius,Open_whole_day,915,0,0,0,762,0,0,
+Wajir,random,radius,Open_public_holidays,200,146,0,0,0,0,0,
+Wajir,random,radius,Open_weekends,709,68,0,0,520,0,0,
+Wajir,random,radius,Open_late_night,200,146,0,0,0,0,0,
+Wajir,random,radius,all,2024,360,0,0,1282,0,0,0
+Wajir,cluster,3,Open_whole_day,903,0,0,0,903,0,0,
+Wajir,cluster,3,Open_public_holidays,165,66,0,0,92,0,0,
+Wajir,cluster,3,Open_weekends,688,0,0,0,688,0,0,
+Wajir,cluster,3,Open_late_night,165,66,0,0,92,0,0,
+Wajir,cluster,3,all,1921,132,0,0,1775,0,0,0
+Wajir,cluster,2,Open_whole_day,903,0,0,0,890,0,0,
+Wajir,cluster,2,Open_public_holidays,165,124,0,0,0,0,0,
+Wajir,cluster,2,Open_weekends,688,0,0,0,685,0,0,
+Wajir,cluster,2,Open_late_night,165,124,0,0,0,0,0,
+Wajir,cluster,2,all,1921,248,0,0,1575,0,0,0
+Wajir,cluster,5,Open_whole_day,903,0,0,0,903,0,0,
+Wajir,cluster,5,Open_public_holidays,165,60,0,0,92,0,0,
+Wajir,cluster,5,Open_weekends,688,0,0,0,688,0,0,
+Wajir,cluster,5,Open_late_night,165,60,0,0,92,0,0,
+Wajir,cluster,5,all,1921,120,0,0,1775,0,0,0
+Wajir,cluster,D,Open_whole_day,903,0,0,0,903,0,0,
+Wajir,cluster,D,Open_public_holidays,165,58,0,0,92,0,0,
+Wajir,cluster,D,Open_weekends,688,0,0,0,688,0,0,
+Wajir,cluster,D,Open_late_night,165,58,0,0,92,0,0,
+Wajir,cluster,D,all,1921,116,0,0,1775,0,0,0
+Wajir,cluster,radius,Open_whole_day,903,0,0,0,895,0,0,
+Wajir,cluster,radius,Open_public_holidays,165,138,0,0,0,0,0,
+Wajir,cluster,radius,Open_weekends,688,59,0,0,626,0,0,
+Wajir,cluster,radius,Open_late_night,165,138,0,0,0,0,0,
+Wajir,cluster,radius,all,1921,335,0,0,1521,0,0,0
+West Pokot,random,3,Open_whole_day,295,0,0,0,225,0,0,
+West Pokot,random,3,Open_public_holidays,66,11,1,1,0,0,0,
+West Pokot,random,3,Open_weekends,495,0,0,0,361,0,0,
+West Pokot,random,3,Open_late_night,66,20,0,0,0,0,0,
+West Pokot,random,3,all,922,31,1,1,586,0,0,1
+West Pokot,random,2,Open_whole_day,295,21,1,2,137,0,0,
+West Pokot,random,2,Open_public_holidays,66,11,0,0,0,0,0,
+West Pokot,random,2,Open_weekends,495,21,3,5,282,0,0,
+West Pokot,random,2,Open_late_night,66,20,0,0,0,0,0,
+West Pokot,random,2,all,922,73,4,7,419,0,0,3
+West Pokot,random,5,Open_whole_day,295,0,0,0,275,0,0,
+West Pokot,random,5,Open_public_holidays,66,0,0,0,39,0,0,
+West Pokot,random,5,Open_weekends,495,0,0,0,475,0,0,
+West Pokot,random,5,Open_late_night,66,8,0,0,0,0,0,
+West Pokot,random,5,all,922,8,0,0,789,0,0,0
+West Pokot,random,D,Open_whole_day,295,0,0,0,246,0,0,
+West Pokot,random,D,Open_public_holidays,66,11,0,0,0,0,0,
+West Pokot,random,D,Open_weekends,495,0,0,0,440,0,0,
+West Pokot,random,D,Open_late_night,66,20,0,0,0,0,0,
+West Pokot,random,D,all,922,31,0,0,686,0,0,0
+West Pokot,random,radius,Open_whole_day,295,0,0,0,243,0,0,
+West Pokot,random,radius,Open_public_holidays,66,11,0,0,0,0,0,
+West Pokot,random,radius,Open_weekends,495,200,0,0,267,0,0,
+West Pokot,random,radius,Open_late_night,66,20,0,0,0,0,0,
+West Pokot,random,radius,all,922,231,0,0,510,0,0,0
+West Pokot,cluster,3,Open_whole_day,312,0,0,0,287,0,0,
+West Pokot,cluster,3,Open_public_holidays,66,43,14,14,0,0,0,
+West Pokot,cluster,3,Open_weekends,509,0,0,0,382,0,0,
+West Pokot,cluster,3,Open_late_night,66,43,0,0,0,0,0,
+West Pokot,cluster,3,all,953,86,14,14,669,0,0,14
+West Pokot,cluster,2,Open_whole_day,312,57,13,13,228,0,0,
+West Pokot,cluster,2,Open_public_holidays,66,43,0,0,0,0,0,
+West Pokot,cluster,2,Open_weekends,509,57,17,17,323,0,0,
+West Pokot,cluster,2,Open_late_night,66,43,0,0,0,0,0,
+West Pokot,cluster,2,all,953,200,30,30,551,0,0,17
+West Pokot,cluster,5,Open_whole_day,312,0,0,0,287,0,0,
+West Pokot,cluster,5,Open_public_holidays,66,0,0,0,60,0,0,
+West Pokot,cluster,5,Open_weekends,509,0,0,0,509,0,0,
+West Pokot,cluster,5,Open_late_night,66,39,0,0,0,0,0,
+West Pokot,cluster,5,all,953,39,0,0,856,0,0,0
+West Pokot,cluster,D,Open_whole_day,312,0,0,0,287,0,0,
+West Pokot,cluster,D,Open_public_holidays,66,43,0,0,0,0,0,
+West Pokot,cluster,D,Open_weekends,509,0,0,0,408,0,0,
+West Pokot,cluster,D,Open_late_night,66,43,0,0,0,0,0,
+West Pokot,cluster,D,all,953,86,0,0,695,0,0,0
+West Pokot,cluster,radius,Open_whole_day,312,0,0,0,287,0,0,
+West Pokot,cluster,radius,Open_public_holidays,66,43,0,0,0,0,0,
+West Pokot,cluster,radius,Open_weekends,509,197,0,0,287,0,0,
+West Pokot,cluster,radius,Open_late_night,66,43,0,0,0,0,0,
+West Pokot,cluster,radius,all,953,283,0,0,574,0,0,0

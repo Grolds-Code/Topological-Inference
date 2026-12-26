@@ -1,0 +1,3 @@
+Missing coordinates Nyandarua kiritta
+register matched total 11761 12394 ward coverage 1388 1450 counties 47
+matched mask runs and county-mode rows 9400 94

@@ -1,0 +1,13 @@
+Missing coordinates Nyandarua kiritta
+register matched total 11761 12394 ward coverage 1388 1450 counties 47
+random 3 counties tested/eligible/reversed 47 36 31 totals 150161 13680 1900 2623 86818 0 0 627
+random 2 counties tested/eligible/reversed 47 45 44 totals 150161 31487 3857 5343 59448 0 0 1206
+random 5 counties tested/eligible/reversed 47 28 15 totals 150161 2622 371 450 119271 0 0 142
+random D counties tested/eligible/reversed 47 33 0 totals 150161 3448 0 0 115079 0 0 0
+random radius counties tested/eligible/reversed 47 44 0 totals 150161 73606 0 2425 40666 0 0 0
+cluster 3 counties tested/eligible/reversed 47 36 27 totals 149374 19399 878 1604 112987 0 0 340
+cluster 2 counties tested/eligible/reversed 47 45 31 totals 149374 34603 1616 3150 92615 0 0 562
+cluster 5 counties tested/eligible/reversed 47 27 14 totals 149374 7495 568 900 129590 0 0 176
+cluster D counties tested/eligible/reversed 47 33 0 totals 149374 8238 0 0 127837 0 0 0
+cluster radius counties tested/eligible/reversed 47 44 0 totals 149374 77040 0 4412 55885 0 0 0
+Moran tests, p<=.05, Bonferroni 47 7 0

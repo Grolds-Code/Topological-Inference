@@ -1,0 +1,20 @@
+{
+  "master": {
+    "repo": "MrLoU1s/afya-atlas",
+    "ref": "132e2b76c9a107fd2568fcd06e7b0031087a18b0",
+    "path": "data/raw/kmhfl-facilities-2020.csv",
+    "sha": "85497f2cba2ed7e629d6e3751d20390a72ab507271be78b655a8a57769cdee70"
+  },
+  "ward": {
+    "repo": "open-admin-data/kenya-administrative-divisions",
+    "ref": "60f507697da89f5c0580a177f15d21f14b679aac",
+    "path": "data/all-ward.json",
+    "sha": "6b73a42736e6c7b3390f5713c61f1113f477901cc7467b4253e27493d013d112"
+  },
+  "si": {
+    "repo": "jerryonundo/siaya_hospitals_access",
+    "ref": "ccaecd36e71bbc6fd341c4859a127383c54adecb",
+    "path": "Results/Siaya_Final_Analytical_Table.csv",
+    "sha": "572cf8dc06fa842178a39d4dcfc3b03f50cbd34075e16a0c84125aeb4de0b330"
+  }
+}

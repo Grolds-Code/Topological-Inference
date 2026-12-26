@@ -1,5 +1,7 @@
 # TDA Engine | Python research pilot 0.1
 
+[Phase 3N](phase3n/README.md) examines controlled deletions across 47 county graphs, Nairobi road sensitivity and Siaya transfer. [Working manuscript](phase3n/MANUSCRIPT.md) · [Collaboration proposal](phase3n/PARTNERSHIP.md)
+
 [Phase 3M](phase3m/README.md) examines missing service flags on a Kisumu facility snapshot and tests how rebuilding links changes connectivity. [Methods and limitations](phase3m/METHODS.md).
 
 [Phase 3L](phase3l/README.md) tests nested spatial search and shows how aggregation can hide an opening. See the [working methods manuscript](phase3l/METHODS_DRAFT.md).

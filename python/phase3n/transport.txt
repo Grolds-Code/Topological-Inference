@@ -1,0 +1,15 @@
+Missing coordinates Nyandarua kiritta
+register matched total 11761 12394 ward coverage 1388 1450 counties 47
+Siaya matched 30 of 30 weighted percent 77.921
+whole day 0 wards 6 median percent 93.064
+whole day 1 wards 24 median percent 82.011
+features vertices edges 17925 318654 324791
+components 123 wards 81
+snap 0.5 eligible largest component 79 78
+snap 1.0 eligible largest component 80 79
+snap 2.0 eligible largest component 81 80
+pairs 3081 median direct km, model km, model minutes, slower minutes 8.706 11.574 26.573 51.004
+direct queries connected changed 206 185 0
+roads queries connected changed 206 192 15
+minutes queries connected changed 206 195 12
+slower queries connected changed 206 196 11
