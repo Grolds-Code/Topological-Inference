@@ -1,8 +1,8 @@
 # Phase 3G | Prospective internal protocol
 
-Freeze before simulation. Can representative scouting recover enclosures completely invisible to routine observation? Keep the 3F four-neighbour target (low centre disconnected from edge), high if p > .30. No tuning on results.
+Freeze before simulation. Can representative scouting recover enclosures completely invisible to routine observation? Keep the 3F four-neighbour target (low centre disconnected from edge), high if $`p>0.30`$. No tuning on results.
 
-Primary seed 725031. Generate 10,000 independent 9×9 maps. Grow a connected low interior from centre by uniformly adding distinct adjacent sites inside the central 5×5 square to a uniformly chosen size 5–14. Surround by its entire four-neighbour high frontier. Add independent 10% exterior high clutter. With probability half, open by clearing a straight ray from a randomly chosen extreme interior site in a uniformly chosen cardinal direction to the edge. Verify labels independently by boundary flooding. Rates .125 and .50, routine q=.125 everywhere as in 3F hidden. Draw 200 routine samples per site. All methods have the same ceiling of 1,960 additional draws. Use paired maps and common site prefixes, separate independent confirmation. No retries.
+Primary seed 725031. Generate 10,000 independent 9×9 maps. Grow a connected low interior from centre by uniformly adding distinct adjacent sites inside the central 5×5 square to a uniformly chosen size 5–14. Surround by its entire four-neighbour high frontier. Add independent 10% exterior high clutter. With probability half, open by clearing a straight ray from a randomly chosen extreme interior site in a uniformly chosen cardinal direction to the edge. Verify labels independently by boundary flooding. Rates .125 and .50, routine $`q=0.125`$ everywhere as in 3F hidden. Draw 200 routine samples per site. All methods have the same ceiling of 1,960 additional draws. Use paired maps and common site prefixes, separate independent confirmation. No retries.
 
 - Frozen routine proposal with all 1,960 available for confirmation (3F full rule).
 - Uniform representative scouting, 10 draws per site.

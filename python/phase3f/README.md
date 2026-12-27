@@ -6,9 +6,9 @@ This is a synthetic study of a marked centre on a fixed grid. It does not valida
 
 ## Primary experiment
 
-Each of 20,000 maps samples one of [five 7 × 7 shapes](../phase3d/study.py) and one of three discovery regimes independently and uniformly. At a site the probability p of a missed event is 0.125 or 0.50. A high site has p > 0.30. A centre is enclosed if it is low and no four-neighbour low path reaches the boundary. A solid high centre counts as absence.
+Each of 20,000 maps samples one of [five 7 × 7 shapes](../phase3d/study.py) and one of three discovery regimes independently and uniformly. At a site the probability p of a missed event is 0.125 or 0.50. A high site has $`p>0.30`$. A centre is enclosed if it is low and no four-neighbour low path reaches the boundary. A solid high centre counts as absence.
 
-Discovery samples 200 events per site at observed rate q = rp/(1−p+rp). Relative inclusion r is 1 everywhere, 0.5 everywhere, or 1/7 on high sites and 1 elsewhere. Verification samples independently at p, with at most 1,960 new draws per policy per map.
+Discovery samples 200 events per site at observed rate $`q=\frac{rp}{1-p+rp}`$. When missed events are less likely to enter the sample, the recorded miss rate can be much lower than the true one. Relative inclusion $`r`$ is 1 everywhere, 0.5 everywhere, or 1/7 on high sites and 1 elsewhere. Verification samples independently at p, with at most 1,960 new draws per policy per map.
 
 | Policy | Correct | Wrong | Abstain | Enclosures confirmed / 8,035 | Absences confirmed / 11,965 |
 |---|---:|---:|---:|---:|---:|
@@ -30,20 +30,20 @@ Uniform verification uses 40 draws per site, simultaneous two-sided Clopper–Pe
 2. Otherwise a breadth-first search can exhibit a low path to the edge, ruling out enclosure.
 3. If the search exhausts the low component, verify a low centre and every high site on its outer neighbour frontier. Any path from the centre to the edge must cross that frontier, even if unchecked interior sites change.
 
-For k chosen sites take floor(1960/k) fresh draws each. Require every proposed low count to have lower tail ≤ 0.05 and every proposed high count to have upper tail ≤ 0.05 under Binomial(n, 0.30). Otherwise abstain. Never reverse a rejected proposal or try another path.
+For k chosen sites take $`\lfloor 1960/k\rfloor`$ fresh draws each. Require every proposed low count to have lower tail $`\leq0.05`$ and every proposed high count to have upper tail $`\leq0.05`$ under $`\operatorname{Bin}(n,0.30)`$. Otherwise abstain. Never reverse a rejected proposal or try another path.
 
 Condition on discovery and the true map. A wrong proposal has at least one false site statement. Acceptance requires that particular statement to pass. Monotonicity of the binomial tails bounds this probability by 0.05 under the conditional sampling model. Averaging preserves the bound. This intersection–union argument requires valid conditional site tests, without requiring independence across sites. It controls wrong decisions per map. Error among answered maps can be much higher.
 
 With up to 5% arbitrary iid mixture contamination at each site, a true low can yield rate at most 0.335 and a true high at least 0.285. The robust version tests proposed highs and lows at these respective boundaries. This does not cover unrestricted selection bias.
 
-**Reusing discovery breaks the argument.** On a 3 × 3 grid with known low centre and four high neighbours at 0.3001, choose the neighbour with the smallest count. At n = 200 the low cutoff is 48. Fresh verification falsely accepts with probability 3.57%. Reusing the minimum of four independent counts raises this to 1 − (1 − 0.0357093)⁴ = 13.54%. See [calculation](checks.py).
+**Reusing discovery breaks the argument.** On a 3 × 3 grid with known low centre and four high neighbours at 0.3001, choose the neighbour with the smallest count. At $`n=200`$ the low cutoff is 48. Fresh verification falsely accepts with probability 3.57%. Reusing the minimum of four independent counts raises this to $`1-(1-0.0357093)^4\approx 13.54\%`$. See [calculation](checks.py).
 
 ## Where inference fails
 
-A separate diagnostic uses another 200 draws per channel per site (19,600 extra draws per map). It flags any absolute rate difference at least sqrt(log(98/0.05)/200), by Hoeffding and a union bound under equal rates and independent draws. It never enters a decision. The equal-rate control had 10 warnings in 5,000 maps. Stress scenarios use separate random maps, so comparisons across scenarios are unpaired.
+A separate diagnostic uses another 200 draws per channel per site (19,600 extra draws per map). It flags any absolute rate difference at least $`\sqrt{\log(98/0.05)/200}`$, by Hoeffding and a union bound under equal rates and independent draws. It never enters a decision. The equal-rate control had 10 warnings in 5,000 maps. Stress scenarios use separate random maps, so comparisons across scenarios are unpaired.
 
 - **Hidden discovery, representative checks.** Warnings fired on 3,983/5,000 maps. All 1,993 true enclosures led to abstention. The verifier can reject a bad path but cannot discover a missing ring.
-- **Shared bias.** At p = 0.50 and r = 1/7, q = 0.125, exactly the observed low-site rate. All shapes induce identical observations in both channels. There were zero warnings and 2,032 wrong answers on 5,000 maps. Under the uniform shape prior, two shapes are enclosed and three are not. For any rule using only these observations, P(wrong) = 0.4 P(answer absent) + 0.6 P(answer enclosed) ≥ 0.4 P(answer). A 5% marginal error budget therefore permits at most 12.5% coverage in this model. Even that requires accepting at least 40% conditional error whenever coverage is positive.
+- **Shared bias.** At $`p=0.50`$ and $`r=1/7`$, $`q=0.125`$, exactly the observed low-site rate. All shapes induce identical observations in both channels. There were zero warnings and 2,032 wrong answers on 5,000 maps. Under the uniform shape prior, two shapes are enclosed and three are not. For any rule using only these observations, $`\Pr(\text{wrong})=0.4\Pr(\text{absent})+0.6\Pr(\text{enclosed})\geq0.4\Pr(\text{answer})`$. A 5% marginal error budget therefore permits at most 12.5% coverage in this model. Even that requires accepting at least 40% conditional error whenever coverage is positive.
 - **Near threshold.** At 0.28/0.32 the joint rule answered 443/5,000 maps. Moving each verification rate 5% toward the opposite extreme yielded 212 wrong calls in 502 answers (4.24% per map, 42.23% per answer). The robust rule abstained on all 5,000.
 
 ## Verification cost and replication

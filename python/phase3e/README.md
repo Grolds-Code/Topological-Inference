@@ -20,7 +20,7 @@ Forty layouts per family, 256 possible truths per layout, 30,720 weighted layout
 | Order optimised for skipping | 7.245 | 9.152 | 7.116 |
 | Fully adaptive optimum under original priors | 7.184 | 9.081 | 7.054 |
 
-Costs are arbitrary units. The mean clairvoyant certificate cost was 5.828 under the original priors. All perfect-test policies answered correctly on every positive-weight completion. The shift columns keep policy trees frozen. Reversal replaces each pass probability p by 1−p. The shared shift mixes p+0.12 and p−0.12 with equal probability, retaining marginal rates and inducing positive dependence. Under reversal the route heuristic beats the nominal optimum in aggregate, and the nominal optimum loses to fixed order on 11 layouts. A good ordering under one prior can be expensive under another.
+Costs are arbitrary units. The mean clairvoyant certificate cost was 5.828 under the original priors. All perfect-test policies answered correctly on every positive-weight completion. The shift columns keep policy trees frozen. Reversal replaces each pass probability $`p`$ by $`1-p`$. The shared shift mixes $`p+0.12`$ and $`p-0.12`$ with equal probability, retaining marginal rates and inducing positive dependence. Under reversal the route heuristic beats the nominal optimum in aggregate, and the nominal optimum loses to fixed order on 11 layouts. A good ordering under one prior can be expensive under another.
 
 | Family | Saving vs fixed | Saving vs optimised skipping | Strict wins vs optimised skipping |
 |---|---:|---:|---:|

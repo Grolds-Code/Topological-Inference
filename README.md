@@ -41,12 +41,12 @@ In conflict-affected regions, disease surveillance data is rarely complete. It i
 
 **The Core Issue:** Standard epidemiological tools like Kernel Density Estimation (KDE) and SaTScan rely on **Spatial Scan Statistic Logic**. They assume that a low case count implies low risk. When fed censored data, these tools misclassify "Structural Voids" (silenced zones) as "Low-Risk Clusters." This is a dangerous error that can divert humanitarian aid away from the areas that need it most.
 
-**The Solution:** This framework uses **Topological Data Analysis (TDA)** — specifically **Distance-to-Measure (DTM)** — to distinguish between two fundamentally different types of silence:
+**Research question.** Distance-to-Measure (DTM) highlights gaps in observed reports. Two explanations for a gap are
 
 1.  **Stochastic Voids** — Areas with no cases because no one lives there (true low risk).
 2.  **Structural Voids** — Areas with dense populations but suppressed reporting (high risk, hidden by the data).
 
-**Statistical Validation:** Permutation testing confirmed the topological void's statistical significance ($p = 0.02$), providing rigorous evidence that the detected suppression zone is a real structural feature — not random variation in case reporting.
+**Statistical interpretation.** The original simulation gave $`p=0.02`$ against complete spatial randomness. Distinguishing low incidence from low reporting requires additional information. See the [identification argument](python/research/THEORY.md).
 
 This repository allows full reproduction of all results, figures, and analyses. It also provides a **production-ready Shiny application** (v2.1) that operationalises the framework for real surveillance data.
 
@@ -60,9 +60,9 @@ This research introduces three specific innovations to spatial epidemiology:
 
 While Topological Data Analysis is commonly used for clustering (finding high-density zones), this is the first application of **Distance-to-Measure (DTM)** designed specifically to detect **structural censoring** — suppressed data in conflict zones and inaccessible areas.
 
-**2. Robustness to Imperfect Silencing (**$\epsilon$-Leakage)
+**2. Robustness to imperfect silencing**
 
-Theoretical models often assume perfect censorship. This simulation framework incorporates a **5% Leakage Probability** ($\epsilon = 0.05$) to mimic real-world messiness. Standard topological tools (such as Vietoris-Rips complexes) fail under this noise, necessitating the robust DTM approach developed here.
+Theoretical models often assume perfect censorship. This simulation framework incorporates a **5% Leakage Probability** ($`\epsilon = 0.05`$) to mimic real-world messiness. Standard topological tools (such as Vietoris-Rips complexes) fail under this noise, necessitating the robust DTM approach developed here.
 
 **3. The "Density Fallacy" Proof**
 
@@ -131,27 +131,31 @@ The research reproduction scripts additionally require:
 
 **Objective:** Construct a rigorous "ground truth" dataset that mimics the complexity of real-world surveillance data.
 
-The study population is modelled as an **Inhomogeneous Poisson Point Process (IPPP)**. The intensity function $\lambda(u)$ varies across the study window $W \subset \mathbb{R}^2$:
+The study population is modelled as an **Inhomogeneous Poisson Point Process (IPPP)**. The intensity function $`\lambda(u)`$ varies across the study window $`W \subset \mathbb{R}^2`$:
 
-$$N(A) \sim \text{Poisson}\!\left(\int_A \lambda(u)\, du\right)$$
-
-| Symbol | Meaning |
-|------------------------------------|------------------------------------|
-| $N(A)$ | Number of cases in area $A$ |
-| $\lambda(u)$ | Intensity function (population density) at location $u$ |
-| $\int_A \lambda(u)\, du$ | Total expected cases integrated across area $A$ |
-
-**The Censoring Mechanism:** A void $V$ is defined at location $c$ with radius $r$. Reporting probability is conditional on location:
-
-$$P(\text{report} \mid u) = \begin{cases} \epsilon & \text{if } u \in V \\ p_{\text{base}} & \text{if } u \notin V \end{cases}$$
+```math
+N(A) \sim \text{Poisson}\!\left(\int_A \lambda(u)\, du\right)
+```
 
 | Symbol | Meaning |
 |------------------------------------|------------------------------------|
-| $V$ | The structural void (e.g., conflict-controlled zone) |
-| $\epsilon$ | Leakage probability ($\approx 5\%$) — cases that escape suppression |
-| $p_{\text{base}}$ | Base reporting rate in non-suppressed areas |
+| $`N(A)`$ | Number of cases in area $`A`$ |
+| $`\lambda(u)`$ | Expected events per unit area near location $`u`$ |
+| $`\int_A \lambda(u)\, du`$ | Total expected cases integrated across area $`A`$ |
 
-The leakage probability $\epsilon = 0.05$ ensures the void contains some noise points — making it indistinguishable from background noise to density-based methods, while remaining geometrically anomalous to DTM.
+**The Censoring Mechanism:** A void $`V`$ is defined at location $`c`$ with radius $`r`$. Reporting probability is conditional on location:
+
+```math
+P(\text{report} \mid u) = \begin{cases} \epsilon & \text{if } u \in V \\ p_{\text{base}} & \text{if } u \notin V \end{cases}
+```
+
+| Symbol | Meaning |
+|------------------------------------|------------------------------------|
+| $`V`$ | The structural void (e.g., conflict-controlled zone) |
+| $`\epsilon`$ | Leakage probability ($`\approx 5\%`$) — cases that escape suppression |
+| $`p_{\text{base}}`$ | Base reporting rate in non-suppressed areas |
+
+With $`\epsilon=0.05`$, each event in the void has a one-in-twenty chance of appearing in the records. The realised count can still be zero.
 
 | Component | Description |
 |------------------------------------|------------------------------------|
@@ -162,27 +166,31 @@ The leakage probability $\epsilon = 0.05$ ensures the void contains some noise p
 
 ------------------------------------------------------------------------
 
-### Phase 2 — The Failure Proof
+### Phase 2 — What low report density can tell us
 
-**Objective:** Demonstrate mathematically that current gold-standard methods cannot detect the void.
+**Objective.** Explain why a dip in reports alone cannot distinguish reduced incidence from reduced reporting.
 
 #### Method A — Kernel Density Estimation
 
-$$\hat{f}(x) = \frac{1}{nh} \sum_{i=1}^n K\!\left(\frac{x - X_i}{h}\right)$$
+```math
+\widehat f_h(x)=\frac{1}{nh^2}\sum_{i=1}^n K\!\left(\frac{x-X_i}{h}\right),\qquad x\in\mathbb R^2,\quad h>0.
+```
 
-**Failure:** In the void, $n \to 0 \Rightarrow \hat{f}(x) \to 0$. The map shows the void as a dark cold spot — indistinguishable from an empty forest. The most dangerous zone looks safe.
+Each of the $`n`$ observed locations $`X_i`$ contributes a smooth bump. The planar kernel $`K`$ integrates to one. A common bandwidth $`h`$ stretches both axes, so the area scales by $`h^2`$.
 
-#### Method B — Relative Risk (SaTScan logic)
+Fewer nearby reports usually reduce the sum at $`x`$. The total sample size $`n`$ stays fixed as we move across the map. More distant reports may still contribute.
 
-$$RR(u) = \frac{\text{Density}(\text{Cases at } u)}{\text{Density}(\text{Controls at } u)}$$
+#### Method B — Case-to-control density ratio
 
-**Failure:** In the void, case density → 0 while control density remains high:
+```math
+RR(u)=\frac{f_{\mathrm{case}}(u)}{f_{\mathrm{control}}(u)},\qquad f_{\mathrm{control}}(u)>0.
+```
 
-$$RR_{\text{void}} = \frac{\approx 0}{\text{High}} \to 0$$
+This descriptive ratio compares two densities at the same location. A value of one means equal densities. It does not specify a complete spatial scan test.
 
-The method flags the silenced zone as a **statistically significant low-risk cluster** ($RR \approx 0.40$, $p < 0.05$) — actively certifying the most dangerous area as the safest.
+If the case density approaches zero while the control density approaches a positive number, the ratio also approaches zero.
 
-> Both methods produce false negatives *with statistical confidence*. The void is not missed by accident; it is certified as safe.
+The illustrated result ($`RR\approx0.40`$, $`p<0.05`$) describes a low recorded case density relative to controls. A reporting gap and a genuine decline in incidence can both produce that pattern.
 
 ------------------------------------------------------------------------
 
@@ -190,17 +198,19 @@ The method flags the silenced zone as a **statistically significant low-risk clu
 
 **Objective:** Detect the structural void by measuring the geometry of point absence rather than point presence.
 
-The Distance-to-Measure function is computed for every pixel $x$ in the study grid:
+The Distance-to-Measure function is computed for every pixel $`x`$ in the study grid:
 
-$$d_{m_0}(x) = \sqrt{\frac{1}{k} \sum_{i=1}^k \|x - X_{(i)}\|^2}$$
+```math
+d_{m_0}(x) = \sqrt{\frac{1}{k} \sum_{i=1}^k \Vert x - X_{(i)}\Vert ^2}
+```
 
 | Symbol | Meaning |
 |------------------------------------|------------------------------------|
-| $x$ | Grid location being tested |
-| $X_{(i)}$ | The $i$-th nearest observed case |
-| $k = \lceil m_0 \cdot n \rceil$ | Neighbours needed to satisfy mass parameter $m_0$ |
+| $`x`$ | Grid location being tested |
+| $`X_{(i)}`$ | The $`i`$-th nearest observed case |
+| $`k = \lceil m_0 \cdot n \rceil`$ | Neighbours needed to satisfy mass parameter $`m_0`$ |
 
-**Why** $m_0 = 0.05$? With 5% leakage, a single leaked report inside the void would collapse the signal if $k = 1$. Setting $m_0 = 0.05$ forces the algorithm to accumulate 5% of all observations before reporting — robust to the same leakage rate built into the simulation.
+**Reading the distance.** Square the distances to the $`k`$ nearest reports, average them and take the square root. With $`n=100`$ and $`m_0=0.05`$, five neighbours contribute. A single nearby report then has less influence than when $`k=1`$. The mass fraction is a tuning choice. It need not equal the leakage probability.
 
 **Result:** The void glows as a high-intensity anomaly (maximum DTM value) precisely where both KDE and Relative Risk produced darkness.
 
@@ -208,40 +218,46 @@ $$d_{m_0}(x) = \sqrt{\frac{1}{k} \sum_{i=1}^k \|x - X_{(i)}\|^2}$$
 
 ### Phase 4 — Statistical Inference
 
-**Objective:** Prove the detected void is not a visual artefact or random noise.
+**Objective.** Compare the observed score with scores expected under a specific spatial null model.
 
-**Null hypothesis** $H_0$: The observed cases follow Complete Spatial Randomness (CSR).
+**Null hypothesis** $`H_0`$: The observed cases follow Complete Spatial Randomness (CSR).
 
-**Test statistic — the "Void Score":** The L2 norm of the Persistence Landscape (Dimension 1), quantifying the total magnitude of all topological voids in the dataset:
+**Void score.** For one-dimensional homology, let $`\lambda_j(t)`$ be the height of landscape layer $`j`$ at scale $`t`$. For the layers included in the analysis, the $`L^2`$ norm is
 
-$$T(X) = \|\lambda\|_2 = \sqrt{\int \lambda(t)^2\, dt}$$
+```math
+T(X)=\left(\sum_j\int_{\mathbb R}\lambda_j(t)^2\,dt\right)^{1/2}.
+```
+
+Square the heights, integrate across scales, add across layers and take the square root. For a single layer, keep just its integral. Here $`\lambda_j`$ denotes a landscape, distinct from the earlier spatial intensity.
 
 | Symbol | Meaning |
 |------------------------------------|------------------------------------|
-| $T(X)$ | Void Score for point pattern $X$ |
-| $\lambda(t)$ | Persistence Landscape — lifespan of topological features across scales $t$ |
-| Higher $T(X)$ | Data contains large, persistent holes surviving across many spatial scales |
+| $`T(X)`$ | Void Score for point pattern $`X`$ |
+| $`\lambda_j(t)`$ | The $`j`$th largest tent height at scale $`t`$, using zero for missing layers |
+| Higher $`T(X)`$ | Data contains large, persistent holes surviving across many spatial scales |
 
-**Permutation procedure (**$N = 99$):
+**Monte Carlo procedure** with $`N=99`$ null simulations
 
-1.  Compute $T_{\text{obs}}$ on the real data
-2.  Generate $N = 99$ null datasets from a Homogeneous Poisson Process (CSR) with the same intensity
-3.  Compute $T_{\text{null}}^{(i)}$ for each null dataset
+1. Compute $`T_{\mathrm{obs}}`$ on the observed pattern.
+2.  Generate $`N = 99`$ null datasets from a Homogeneous Poisson Process (CSR) with the same intensity
+3.  Compute $`T_{\text{null}}^{(i)}`$ for each null dataset
 
 **P-value:**
 
-$$\hat{p} = \frac{1 + \sum_{i=1}^{N} \mathbf{1}\!\left(T_{\text{null}}^{(i)} \geq T_{\text{obs}}\right)}{1 + N}$$
-
+```math
+\hat{p} = \frac{1 + \sum_{i=1}^{N} \mathbf{1}\!\left(T_{\text{null}}^{(i)} \geq T_{\text{obs}}\right)}{1 + N}
+```
+Count simulated scores at least as large as the observed one. Add one to the count and to the number of simulations. One such score in 99 simulations gives $`(1+1)/(99+1)=0.02`$. Exact rank calibration requires exchangeability under the null.
 **Results:**
 
 | Statistic                               | Value    |
 |-----------------------------------------|----------|
-| Observed void score $T_{\text{obs}}$    | 4.86     |
-| Mean null score $\bar{T}_{\text{null}}$ | 1.22     |
+| Observed void score $`T_{\text{obs}}`$    | 4.86     |
+| Mean null score $`\bar{T}_{\text{null}}`$ | 1.22     |
 | Effect size (Z-score)                   | \> 3.5   |
 | P-value                                 | **0.02** |
 
-The observed score falls more than 3.5 standard deviations above the null distribution — statistically confirmed as a real structural feature ($\alpha = 0.05$).
+The reported $`p=0.02`$ is below $`\alpha=0.05`$ for this comparison. Variation in baseline intensity can also produce a departure from complete spatial randomness. This test alone cannot establish suppression.
 
 ------------------------------------------------------------------------
 
@@ -249,7 +265,7 @@ The observed score falls more than 3.5 standard deviations above the null distri
 
 **Objective:** Verify that results are not dependent on arbitrary parameter choices.
 
-Tested across filtration scales 1.0 km – 3.0 km with $N = 999$ permutations.
+Tested across filtration scales 1.0 km – 3.0 km with $`N = 999`$ permutations.
 
 **Finding — The Topological Horizon:**
 
@@ -270,7 +286,7 @@ At 1.0 km the detector is too short-sighted to bridge leakage points inside the 
 | Method | Detects void? | Classification in void | Verdict |
 |------------------|------------------|------------------|------------------|
 | KDE | ❌ No | Low density — "safe area" | **FALSE** |
-| Relative Risk | ❌ No | Significant low-risk cluster ($RR \approx 0.40$) | **FALSE** |
+| Relative Risk | ❌ No | Significant low-risk cluster ($`RR \approx 0.40`$) | **FALSE** |
 | **DTM (this work)** | ✅ **Yes** | High-intensity anomaly — "investigate" | **CORRECT** |
 
 **Quantitative validation:**
@@ -336,7 +352,7 @@ The research is operationalized as a production-ready Shiny application (`app.R`
 
 **Alerts** — Prioritised alert cards per sub-county below threshold, sorted by severity. Each card shows O/E ratio, expected vs. reported counts, causal classification badge with action recommendation, and coordinates for field deployment. Exportable as HTML brief → PDF.
 
-**Temporal** — Classification table showing `STRUCTURAL` / `INTERMITTENT` / `STOCHASTIC` labels, $P(\text{structural})$, Fano factor, critical/total period counts, and mean O/E per unit. Exportable as HTML temporal report → PDF.
+**Temporal** — Classification table showing `STRUCTURAL` / `INTERMITTENT` / `STOCHASTIC` labels, $`P(\text{structural})`$, Fano factor, critical/total period counts, and mean O/E per unit. Exportable as HTML temporal report → PDF.
 
 **Guide** — Inline reference covering O/E formula, DTM methodology, temporal classification theory, causal taxonomy, real data source walkthroughs, and citation.
 
@@ -348,7 +364,11 @@ The research is operationalized as a production-ready Shiny application (`app.R`
 
 **Expected case count:**
 
-$$\text{Expected} = \frac{\text{Population} \times \text{Rate per 1,000}}{1,000 \times \text{Period divisor}}$$
+```math
+E=\frac{P\,r}{1000\,d}.
+```
+
+For population $`P`$, annual rate $`r`$ per thousand and $`d`$ equal periods per year, $`E`$ is the expected count per period under a constant rate. For example, 12,000 people at 10 per thousand imply 120 per year or 10 per month.
 
 | Period    | Divisor |
 |-----------|---------|
@@ -359,9 +379,13 @@ $$\text{Expected} = \frac{\text{Population} \times \text{Rate per 1,000}}{1,000 
 
 **O/E ratio:**
 
-$$\frac{O}{E} = \frac{\text{Reported cases}}{\max(\text{Expected},\ 0.1)}$$
+```math
+R=\frac{O}{\max(E,0.1)}.
+```
 
-The 0.1 floor prevents division-by-zero in sparsely populated units.
+Here $`O`$ is the reported count. For example, four reports against ten expected give $`R=0.4`$.
+
+The floor prevents division by zero. Below $`E=0.1`$ the adjusted ratio differs from ordinary $`O/E`$ when the latter exists.
 
 **Completeness classes** (thresholds are disease-specific):
 
@@ -384,7 +408,9 @@ The 0.1 floor prevents division-by-zero in sparsely populated units.
 
 **Step 4 — DTM computation.**
 
-$$d_{m_0}(x) = \sqrt{\frac{1}{k} \sum_{i=1}^k \|x - X_{(i)}\|^2}, \quad k = \left\lceil m_0 \cdot n \right\rceil$$
+```math
+d_{m_0}(x) = \sqrt{\frac{1}{k} \sum_{i=1}^k \Vert x - X_{(i)}\Vert ^2}, \quad k = \left\lceil m_0 \cdot n \right\rceil
+```
 
 Computed via `TDA::dtm()` with automatic fallback to direct k-NN mean for degenerate inputs.
 
@@ -394,7 +420,7 @@ Computed via `TDA::dtm()` with automatic fallback to direct k-NN mean for degene
 
 **Step 7 — Minimum Enclosing Circles.** Welzl's algorithm computes the minimum enclosing circle for each polygon. Circles with radius \> 500 m are added as Ring overlays on the map.
 
-**Stability check:** Automatically re-runs at $m_0 \times \{0.6,\ 1.0,\ 1.4\}$ — results flagged as `stable` (count range ≤ 2) or `variable`.
+**Stability check:** Automatically re-runs at $`m_0 \times \lbrace 0.6,\ 1.0,\ 1.4\rbrace`$ — results flagged as `stable` (count range ≤ 2) or `variable`.
 
 ------------------------------------------------------------------------
 
@@ -434,33 +460,41 @@ Given that a unit is silent — *is that silence persistent and structural, or j
 
 **Method 1 — Fano Factor:**
 
-$$F = \frac{\text{Var}(O/E)}{\text{Mean}(O/E)}$$
+```math
+F=\frac{\operatorname{Var}(R)}{\mathbb E[R]},\qquad \mathbb E[R]>0.
+```
 
-For a Poisson process, $F \approx 1$. Structural silencing produces either a stable low-floor series ($F < 1$, low CV) or an erratic series with deep drops ($F \gg 1$). Stochastic silencing fluctuates around an adequate mean.
+This is a dispersion statistic. In a time series the corresponding sample calculation divides the variance by the mean.
+
+For Poisson counts the population variance equals the mean. Scaling changes that reference value. If $`O\sim\operatorname{Poisson}(E)`$ with fixed $`E\ge0.1`$, then $`\mathbb E[R]=1`$ and $`\operatorname{Var}(R)=1/E`$, so $`F=1/E`$. With ten expected events the reference is 0.1. Varying exposures require separate treatment.
 
 **Method 2 — Two-State HMM with Viterbi Decoding:**
 
-A two-state Hidden Markov Model fitted entirely in base R — no external package. The two latent states are **Silent** ($O/E <$ threshold) and **Reporting** ($O/E$ adequate).
+The two-state hidden Markov model uses lower ratios to represent **Silent** periods and higher ratios for **Reporting** periods. The decoded state also depends on neighbouring periods.
 
 | Parameter | Value |
 |------------------------------------|------------------------------------|
-| Emission | $\mathcal{N}(\mu_k, \sigma_k)$ per state |
-| Transition matrix $A$ | 2×2, initialised with persistence bias ($A_{ii} = 0.80$–$0.85$) |
-| Initial state distribution $\pi_0$ | $[0.3,\ 0.7]$ |
+| Emission | $`\mathcal N(\mu_k,\sigma_k^2)`$ with state mean $`\mu_k`$ and standard deviation $`\sigma_k`$ |
+| Transition matrix $`A`$ | Two states with initial persistence $`0.80\le A_{ii}\le0.85`$ |
+| Initial state distribution $`\pi_0`$ | $`[0.3,\ 0.7]`$ |
 | Fitting | Baum-Welch EM, 3 iterations |
 | Decoding | Viterbi algorithm |
 
-The fraction of periods assigned to the Silent state by Viterbi becomes $P(\text{structural})$.
+```math
+f_{\mathrm{silent}}=\frac{1}{T}\sum_{t=1}^{T}\mathbf{1}_{\lbrace \hat z_t=\mathrm{Silent}\rbrace}.
+```
+
+Count the periods Viterbi labels silent and divide by the number of periods $`T`$. Six out of ten gives 0.60. The application rounds this fraction to three decimals before using the table. This is a fraction of decoded states. It does not give the posterior probability of a structural barrier.
 
 **Final decision rule:**
 
-| $P(\text{structural})$ | Label | Action |
+| $`f_{\mathrm{silent}}`$ | Label | Action |
 |------------------------|------------------------|------------------------|
-| ≥ 0.60 | `STRUCTURAL` | Persistent barrier. Field investigation required. |
-| 0.35 – 0.60 | `INTERMITTENT` | Partial/seasonal suppression. Monitor 2 more periods. |
-| \< 0.35 | `STOCHASTIC` | Poisson noise. No structural barrier evident. |
+| $`f_{\mathrm{silent}}\ge0.60`$ | `STRUCTURAL` | Investigate persistent low reporting. |
+| $`0.35\le f_{\mathrm{silent}}<0.60`$ | `INTERMITTENT` | Monitor two more periods. |
+| $`f_{\mathrm{silent}}<0.35`$ | `STOCHASTIC` | Check for short-term fluctuations. |
 
-**Fano override:** If HMM returns `INTERMITTENT` but CV \< 0.20 and mean O/E \< 1.5× threshold → upgraded to `STRUCTURAL`. If CV \> 0.50 → downgraded to `STOCHASTIC`.
+**Override for intermittent results.** The application applies this check only when the dispersion statistic is available. Write $`\tau`$ for the ratio threshold and $`\mathrm{CV}`$ for the standard deviation divided by the positive mean. If $`\mathrm{CV}<0.20`$ and $`\bar R<1.5\tau`$, the label becomes structural. If $`\mathrm{CV}>0.50`$, the label becomes stochastic.
 
 ------------------------------------------------------------------------
 
@@ -636,9 +670,9 @@ All HTML reports include `@media print` CSS for clean white PDF conversion via t
 
 ### Computational Limitations
 
-**Scale.** DTM requires $O(n^2)$ pairwise distance calculations. The implementation handles sub-county scale data without issue; for larger datasets the fallback k-NN mean is triggered automatically. For national-scale point-level data (\>10,000 observations), pre-aggregation to admin unit level is recommended.
+**Scale.** DTM requires $`O(n^2)`$ pairwise distance calculations. The implementation handles sub-county scale data without issue; for larger datasets the fallback k-NN mean is triggered automatically. For national-scale point-level data (\>10,000 observations), pre-aggregation to admin unit level is recommended.
 
-**Parameter sensitivity.** The $m_0$ parameter assumes domain knowledge about expected leakage rates. The automatic stability check at $m_0 \times \{0.6, 1.0, 1.4\}$ flags sensitive results, but selecting an appropriate baseline for a new context requires epidemiological judgment. Users should test multiple $m_0$ values, consult local reporting estimates, and validate against ground truth where possible.
+**Parameter sensitivity.** The mass fraction $`m_0`$ determines how many reports contribute to each distance. The automatic stability check at $`m_0 \times \lbrace 0.6, 1.0, 1.4\rbrace`$ flags sensitive results, but selecting an appropriate baseline for a new context requires epidemiological judgment. Users should test multiple $`m_0`$ values, consult local reporting estimates, and validate against ground truth where possible.
 
 **Causal classification.** The BORDER / ACCESS / INFRASTRUCTURE / SYSTEM decision tree is a structured approximation. It produces investigative leads, not definitive diagnoses. All classifications must be validated with field knowledge before driving resource allocation decisions.
 

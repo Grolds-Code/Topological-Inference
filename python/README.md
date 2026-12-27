@@ -40,7 +40,7 @@
 
 [VoidBench v0.2](voidbench_v02/README.md) tests persistence against depth on identical candidates across 50,000 paired-world and control maps. See the protocol, negative primary result and calibration stress tests.
 
-[VoidBench v0.1](voidbench/README.md) expands this pilot to 10,000 test maps and compares H₀ and H₁ with spatial baselines.
+[VoidBench v0.1](voidbench/README.md) expands this pilot to 10,000 test maps and compares $`H_0`$ and $`H_1`$ with spatial baselines.
 
 Can two independent audits reach a hidden reporting failure when an equally convincing low-count area has a different cause?
 
@@ -59,7 +59,7 @@ The first script overwrites trials.csv and prints the summary in results.txt. Th
 
 ## What the observations can establish
 
-Let N be Poisson with mean λ. Each event is independently recorded with probability p. Conditional on N, the reported count Y is binomial. Its probability generating function is E[(1−p+pz)^N] = exp(λp(z−1)). Thus Y is Poisson with mean λp. Under independent cells, equal products cell by cell imply identical joint laws. Every statistic computed from those observations alone inherits the equality, including persistence diagrams. Randomisation independent of the world cannot improve discrimination.
+Let $`N`$ be Poisson with mean $`\lambda`$. Each event is independently recorded with probability $`p`$. Conditional on $`N`$, the reported count $`Y`$ is binomial. Its probability generating function is $`\mathbb E[z^Y]=\mathbb E[(1-p+pz)^N]=\exp(\lambda p(z-1))`$. The product is the average number of reports because each true event has the same chance of being recorded. Thus $`Y`$ is Poisson with mean $`\lambda p`$. Under independent cells, equal products cell by cell imply identical joint laws. Every statistic computed from those observations alone inherits the equality, including persistence diagrams. Randomisation independent of the world cannot improve discrimination.
 
 | World | Mean events | Reporting probability | Mean observed |
 |---|---:|---:|---:|
@@ -68,11 +68,11 @@ Let N be Poisson with mean λ. Each event is independently recorded with probabi
 | C, missed reports | 20 | 0.25 | 5 |
 | D, higher incidence | 40 | 0.125 | 5 |
 
-A is a distinct reference. With equal priors on B/C/D, the best possible classification accuracy is 1/3. This is an elementary consequence of thinning, with no claim of novelty. If the observed mean μ is known and reporting is bounded between l and u with l positive, compatible incidence means span [μ/u, μ/l]. For μ=5 and p between 0.125 and 1, that is 5 to 40. Finite data add sampling uncertainty. If reporting can be zero, observed silence alone cannot rule out positive incidence.
+A is a distinct reference. With equal priors on B/C/D, the best possible classification accuracy is 1/3. This is an elementary consequence of thinning, with no claim of novelty. If the observed mean $`\mu`$ is known and reporting is bounded between $`\ell`$ and $`u`$ with $`\ell>0`$, compatible incidence means span $`[\mu/u,\mu/\ell]`$. For $`\mu=5`$ and $`p`$ between 0.125 and 1, that is 5 to 40. Finite data add sampling uncertainty. If reporting can be zero, observed silence alone cannot rule out positive incidence.
 
 ### What independent verification adds
 
-Suppose an independent and representative registry supplies n true events from the same process. We check how many were recorded. Assume perfect linkage, constant p within each world and independent checks. For each possible match count k, take the largest of the three binomial probability masses, sum over k, then divide by three. This is exact optimal average accuracy for these three known alternatives. It is an idealised calculation, separate from selecting two map locations.
+Suppose an independent and representative registry supplies n true events from the same process. We check how many were recorded. Assume perfect linkage, constant $`p`$ within each world and independent checks. For each possible match count k, take the largest of the three binomial probability masses, sum over k, then divide by three. This is exact optimal average accuracy for these three known alternatives. It is an idealised calculation, separate from selecting two map locations.
 
 | Verified events | Accuracy |
 |---:|---:|
@@ -97,7 +97,7 @@ All smoothed methods use a Gaussian filter with standard deviation one cell. The
 | 3 | .75 | 9.0% | 56.4% | 55.8% | 95.4% | 89.0% |
 | Mean | | 6.7% | 59.85% | 66.5% | 93.2% | 90.3% |
 
-Each row uses 500 independent maps shared across methods. H0 minus spaced averaged −2.9 percentage points. The approximate pooled paired normal interval is −3.79 to −2.01 points using the sample standard deviation of map-level differences divided by √2000 and multiplier 1.96. It describes simulation variability only. Perfect observed hit rates do not establish perfect population performance.
+Each row uses 500 independent maps shared across methods. H0 minus spaced averaged −2.9 percentage points. The approximate pooled paired normal interval is −3.79 to −2.01 points using the sample standard deviation of map-level differences divided by $`\sqrt{2000}`$ and multiplier 1.96. It describes simulation variability only. Perfect observed hit rates do not establish perfect population performance.
 
 The design favours separation. Both regions are compact, well separated and equal in size. In a post hoc replay, spacing of 2 cells achieved 87.5%, 3 cells 91.75%, and 4 through 10 at the tested settings 92.95–93.5%. This is sensitivity analysis on the same maps. It cannot select a general-purpose spacing parameter. Raw count ties follow row order. All maps contain a failure, so false alarms cannot be estimated.
 

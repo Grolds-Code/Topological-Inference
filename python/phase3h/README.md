@@ -8,7 +8,7 @@
 
 Each 9×9 map uses the [3G generator](../phase3g/study.py) with independent low probabilities drawn uniformly from .06 to .19 and high probabilities from .46 to .68. No routine observations enter the policies. An enclosure means the centre is low and has no low path to the edge at threshold .30. The target is one marked feature. We do not reconstruct all holes or infer disease incidence.
 
-Each policy can spend 1,960 additional draws, including up to 810 on scouting. Confirmation freezes one claim and tests its directions on fresh data using [Phase 3F](../phase3f/README.md). The original policy leaves unused scouting draws unspent. Recycling increases actual spending under the same cap. Unknown-rate scouting uses a standardized count deviation to stop locally, with no claim of sequential significance. The marked policy tracks the centre's relative H₀ interval over thresholds, choosing a small separating frontier or a minimum-bottleneck path. This varies rate threshold at fixed spatial resolution.
+Each policy can spend 1,960 additional draws, including up to 810 on scouting. Confirmation freezes one claim and tests its directions on fresh data using [Phase 3F](../phase3f/README.md). The original policy leaves unused scouting draws unspent. Recycling increases actual spending under the same cap. Unknown-rate scouting uses a standardized count deviation to stop locally, with no claim of sequential significance. The marked policy tracks the centre's relative $`H_0`$ interval over thresholds, choosing a small separating frontier or a minimum-bottleneck path. This varies rate threshold at fixed spatial resolution.
 
 | Policy | Enclosures / 2,053 | Absences / 1,947 | Abstain | Mean draws |
 |---|---:|---:|---:|---:|
@@ -29,7 +29,7 @@ The spatial baseline minimizes squared error plus a graph Laplacian penalty with
 
 In the primary run the marked policy added eight true enclosure calls over the unknown-rate shortest-path rule but lost 607 correct absences. A low bottleneck can reflect unsampled vertices coded as zero. The [new-seed follow-up](follow.txt) found 1,412 of 1,957 marked escape paths touched unvisited sites, versus 148 shortest paths. This association does not isolate the effect of path length.
 
-A hybrid uses marked frontiers only for enclosure. On 4,000 new maps it made 3,506 correct decisions, versus 3,501 for the simpler rule and 2,875 for full persistence. All other decisions were abstentions. The locked normal interval for the hybrid gain was +0.015 to +0.235 points. Only five maps differed in correctness, all favouring hybrid. An exact two-sided paired sign test gives 2 × (1/2)⁵ = 0.0625. The normal approximation is fragile here. The evidence does not justify preferring the more complex rule yet.
+A hybrid uses marked frontiers only for enclosure. On 4,000 new maps it made 3,506 correct decisions, versus 3,501 for the simpler rule and 2,875 for full persistence. All other decisions were abstentions. The locked normal interval for the hybrid gain was +0.015 to +0.235 points. Only five maps differed in correctness, all favouring hybrid. An exact two-sided paired sign test gives $`2(1/2)^5=0.0625`$. Under equal odds, all five must favour the same method to be this extreme, and either direction counts. The normal approximation is fragile here. The evidence does not justify preferring the more complex rule yet.
 
 ## Stress tests and limitations
 
