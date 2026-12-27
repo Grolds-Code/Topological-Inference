@@ -1,0 +1,89 @@
+county,mask,draws,ambiguous,clean,naive,naive_wrong,robust,robust_wrong
+Baringo,random,10,100,94,93,2,4,0
+Baringo,cluster,7,38,38,33,0,0,0
+Bomet,random,3,7,7,7,2,0,0
+Bomet,cluster,1,3,3,3,1,0,0
+Bungoma,random,10,183,147,146,6,14,0
+Bungoma,cluster,10,43,38,35,0,0,0
+Busia,random,7,92,92,81,4,10,0
+Busia,cluster,7,10,10,10,0,0,0
+Elgeyo-Marakwet,random,10,79,79,79,2,14,0
+Elgeyo-Marakwet,cluster,10,66,66,59,10,11,0
+Embu,random,7,14,14,11,1,2,0
+Embu,cluster,3,13,13,13,0,2,0
+Garissa,random,10,151,151,136,13,0,0
+Garissa,cluster,6,65,65,62,2,0,0
+Homa Bay,random,10,210,208,199,4,19,0
+Homa Bay,cluster,8,56,22,25,3,1,0
+Kajiado,random,9,39,39,35,2,3,0
+Kajiado,cluster,7,20,20,18,0,0,0
+Kakamega,random,10,247,215,213,3,35,0
+Kakamega,cluster,10,53,45,46,1,3,0
+Kericho,random,10,92,92,90,3,20,0
+Kericho,cluster,4,8,8,8,1,0,0
+Kiambu,random,10,361,319,301,17,35,0
+Kiambu,cluster,10,102,63,71,17,1,0
+Kilifi,random,10,118,118,111,1,23,0
+Kilifi,cluster,7,27,27,23,0,0,0
+Kirinyaga,random,6,13,13,13,0,2,0
+Kirinyaga,cluster,6,9,9,9,0,0,0
+Kisii,random,10,88,84,79,8,4,0
+Kisii,cluster,8,38,38,35,1,6,0
+Kisumu,random,9,87,87,75,2,21,0
+Kisumu,cluster,3,33,31,22,0,0,0
+Kitui,random,10,172,145,141,8,6,0
+Kitui,cluster,9,62,52,48,6,3,0
+Kwale,random,1,1,1,1,1,0,0
+Kwale,cluster,6,10,10,10,1,1,0
+Laikipia,random,1,1,1,1,0,0,0
+Lamu,random,1,1,1,1,0,0,0
+Lamu,cluster,3,3,3,3,1,0,0
+Machakos,random,10,210,176,172,11,17,0
+Machakos,cluster,9,90,58,56,5,0,0
+Makueni,random,10,87,87,87,3,8,0
+Makueni,cluster,7,18,18,10,0,0,0
+Mandera,random,5,20,20,15,1,0,0
+Mandera,cluster,1,2,2,2,1,0,0
+Marsabit,random,9,33,33,32,2,5,0
+Meru,random,10,267,251,244,15,15,0
+Meru,cluster,10,91,80,71,8,2,0
+Migori,random,10,196,196,178,1,49,0
+Migori,cluster,7,17,14,11,1,0,0
+Mombasa,random,7,53,53,45,0,0,0
+Mombasa,cluster,3,8,8,7,0,0,0
+Murang'a,random,10,83,79,73,2,18,0
+Murang'a,cluster,10,33,29,29,0,4,0
+Nairobi,random,10,432,367,374,21,53,0
+Nairobi,cluster,8,128,74,78,4,1,0
+Nakuru,random,10,484,474,444,0,43,0
+Nakuru,cluster,7,34,33,31,0,3,0
+Nandi,random,10,149,146,140,6,11,0
+Nandi,cluster,10,94,89,81,5,5,0
+Narok,random,10,85,79,76,3,5,0
+Narok,cluster,10,33,33,29,0,5,0
+Nyamira,random,8,24,24,24,3,2,0
+Nyamira,cluster,6,7,7,6,1,0,0
+Nyandarua,random,8,34,34,34,3,0,0
+Nyandarua,cluster,8,30,30,23,4,0,0
+Nyeri,random,10,67,66,61,1,5,0
+Nyeri,cluster,4,15,15,15,1,1,0
+Samburu,random,6,9,9,8,2,0,0
+Siaya,random,10,93,91,89,8,23,0
+Siaya,cluster,10,21,21,16,0,0,0
+Taita Taveta,random,6,14,14,13,1,0,0
+Taita Taveta,cluster,3,10,10,6,0,1,0
+Tana River,random,10,18,18,17,1,2,0
+Tana River,cluster,4,6,6,6,0,2,0
+Tharaka-Nithi,random,2,5,5,5,1,1,0
+Trans Nzoia,random,10,92,92,86,3,9,0
+Trans Nzoia,cluster,10,54,54,47,0,1,0
+Turkana,random,10,97,97,97,2,4,0
+Turkana,cluster,9,46,43,32,0,0,0
+Uasin Gishu,random,9,118,118,108,4,10,0
+Uasin Gishu,cluster,9,154,138,117,9,6,0
+Vihiga,random,7,27,27,27,4,5,0
+Vihiga,cluster,4,10,10,9,0,1,0
+Wajir,random,9,27,27,27,4,2,0
+Wajir,cluster,3,6,6,3,0,0,0
+West Pokot,random,10,40,40,38,3,3,0
+West Pokot,cluster,7,21,21,19,3,0,0

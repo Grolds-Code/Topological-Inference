@@ -1,0 +1,265 @@
+area,mask,model,rule,ambiguous,isolated,resolved,resolved_isolated,minutes,visits
+Baringo,random,direct,gain,100,6,67,2,2024.27675,24
+Baringo,random,direct,ratio,100,6,68,2,2045.88518,25
+Baringo,random,direct,weighted,100,6,68,2,2045.88518,25
+Baringo,cluster,direct,gain,38,2,28,0,1014.49929,12
+Baringo,cluster,direct,ratio,38,2,28,0,1014.49929,12
+Baringo,cluster,direct,weighted,38,2,28,2,1029.72293,12
+Bomet,random,direct,gain,7,2,7,2,248.41346,4
+Bomet,random,direct,ratio,7,2,7,2,248.41346,4
+Bomet,random,direct,weighted,7,2,7,2,248.41346,4
+Bomet,cluster,direct,gain,3,0,3,0,197.60254,3
+Bomet,cluster,direct,ratio,3,0,3,0,197.60254,3
+Bomet,cluster,direct,weighted,3,0,3,0,197.60254,3
+Bungoma,random,direct,gain,183,25,131,16,2049.08699,38
+Bungoma,random,direct,ratio,183,25,127,15,2145.52086,41
+Bungoma,random,direct,weighted,183,25,127,25,2087.41544,39
+Bungoma,cluster,direct,gain,43,3,36,3,1626.37116,29
+Bungoma,cluster,direct,ratio,43,3,36,3,1619.03543,29
+Bungoma,cluster,direct,weighted,43,3,36,3,1619.03543,29
+Busia,random,direct,gain,92,15,88,14,851.80292,17
+Busia,random,direct,ratio,92,15,92,15,882.93924,18
+Busia,random,direct,weighted,92,15,92,15,882.93924,18
+Busia,cluster,direct,gain,10,5,3,3,1537.02742,22
+Busia,cluster,direct,ratio,10,5,3,3,1537.02742,22
+Busia,cluster,direct,weighted,10,5,3,3,1537.02742,22
+Elgeyo-Marakwet,random,direct,gain,79,5,65,5,1959.32971,24
+Elgeyo-Marakwet,random,direct,ratio,79,5,59,5,2003.69867,25
+Elgeyo-Marakwet,random,direct,weighted,79,5,59,5,2003.69867,25
+Elgeyo-Marakwet,cluster,direct,gain,66,15,25,7,1958.0918,22
+Elgeyo-Marakwet,cluster,direct,ratio,66,15,25,7,1922.14186,22
+Elgeyo-Marakwet,cluster,direct,weighted,66,15,25,7,1922.14186,22
+Embu,random,direct,gain,14,0,14,0,891.55518,11
+Embu,random,direct,ratio,14,0,14,0,940.18243,12
+Embu,random,direct,weighted,14,0,14,0,940.18243,12
+Embu,cluster,direct,gain,13,5,8,3,617.50163,8
+Embu,cluster,direct,ratio,13,5,8,3,617.50163,8
+Embu,cluster,direct,weighted,13,5,8,3,617.50163,8
+Garissa,random,direct,gain,151,12,73,6,1857.73408,12
+Garissa,random,direct,ratio,151,12,69,6,1828.99634,13
+Garissa,random,direct,weighted,151,12,69,6,1828.99634,13
+Garissa,cluster,direct,gain,65,0,18,0,1191.98672,6
+Garissa,cluster,direct,ratio,65,0,18,0,1191.98672,6
+Garissa,cluster,direct,weighted,65,0,18,0,1191.98672,6
+Homa Bay,random,direct,gain,210,24,202,22,1710.33909,31
+Homa Bay,random,direct,ratio,210,24,206,22,1763.25634,33
+Homa Bay,random,direct,weighted,210,24,206,22,1763.25634,33
+Homa Bay,cluster,direct,gain,56,0,10,0,1698.67203,27
+Homa Bay,cluster,direct,ratio,56,0,10,0,1670.89317,27
+Homa Bay,cluster,direct,weighted,56,0,10,0,1670.89317,27
+Kajiado,random,direct,gain,39,10,31,8,1739.61394,19
+Kajiado,random,direct,ratio,39,10,31,6,1595.07762,19
+Kajiado,random,direct,weighted,39,10,32,8,1619.61512,18
+Kajiado,cluster,direct,gain,20,4,18,4,1413.34849,13
+Kajiado,cluster,direct,ratio,20,4,16,4,1281.64849,13
+Kajiado,cluster,direct,weighted,20,4,16,4,1281.64849,13
+Kakamega,random,direct,gain,247,57,196,45,2176.92228,41
+Kakamega,random,direct,ratio,247,57,192,46,2154.38844,41
+Kakamega,random,direct,weighted,247,57,180,47,2155.50247,41
+Kakamega,cluster,direct,gain,53,8,43,5,1849.12287,27
+Kakamega,cluster,direct,ratio,53,8,39,3,1593.10296,27
+Kakamega,cluster,direct,weighted,53,8,41,5,1604.26929,27
+Kericho,random,direct,gain,92,8,86,8,1527.67537,24
+Kericho,random,direct,ratio,92,8,86,8,1668.15457,26
+Kericho,random,direct,weighted,92,8,86,8,1668.15457,26
+Kericho,cluster,direct,gain,8,0,8,0,456.59072,6
+Kericho,cluster,direct,ratio,8,0,8,0,333.32801,5
+Kericho,cluster,direct,weighted,8,0,8,0,333.32801,5
+Kiambu,random,direct,gain,361,63,295,50,2078.81266,41
+Kiambu,random,direct,ratio,361,63,304,53,2131.78629,44
+Kiambu,random,direct,weighted,361,63,302,53,2140.80601,44
+Kiambu,cluster,direct,gain,102,31,52,13,2068.55536,35
+Kiambu,cluster,direct,ratio,102,31,61,17,2043.33611,35
+Kiambu,cluster,direct,weighted,102,31,61,17,2045.31379,35
+Kilifi,random,direct,gain,118,30,106,28,1970.08041,25
+Kilifi,random,direct,ratio,118,30,105,26,1956.99623,28
+Kilifi,random,direct,weighted,118,30,105,28,1915.23202,27
+Kilifi,cluster,direct,gain,27,4,27,4,743.61891,9
+Kilifi,cluster,direct,ratio,27,4,27,4,594.71244,8
+Kilifi,cluster,direct,weighted,27,4,27,4,594.71244,8
+Kirinyaga,random,direct,gain,13,5,13,5,553.59571,11
+Kirinyaga,random,direct,ratio,13,5,13,5,498.92856,10
+Kirinyaga,random,direct,weighted,13,5,13,5,498.92856,10
+Kirinyaga,cluster,direct,gain,9,6,8,5,1181.33879,20
+Kirinyaga,cluster,direct,ratio,9,6,6,3,1147.2672,20
+Kirinyaga,cluster,direct,weighted,9,6,6,3,1147.2672,20
+Kisii,random,direct,gain,88,30,82,29,1696.44638,35
+Kisii,random,direct,ratio,88,30,80,28,1891.49205,40
+Kisii,random,direct,weighted,88,30,80,29,1873.90599,40
+Kisii,cluster,direct,gain,38,14,36,14,1346.40728,23
+Kisii,cluster,direct,ratio,38,14,35,12,1298.92673,25
+Kisii,cluster,direct,weighted,38,14,35,14,1295.70817,23
+Kisumu,random,direct,gain,87,5,87,5,1064.60856,23
+Kisumu,random,direct,ratio,87,5,87,5,926.94431,20
+Kisumu,random,direct,weighted,87,5,87,5,926.94431,20
+Kisumu,cluster,direct,gain,33,2,30,2,487.40964,10
+Kisumu,cluster,direct,ratio,33,2,30,2,487.40964,10
+Kisumu,cluster,direct,weighted,33,2,30,2,487.40964,10
+Kitui,random,direct,gain,172,30,73,14,2188.71664,21
+Kitui,random,direct,ratio,172,30,86,16,2039.48851,22
+Kitui,random,direct,weighted,172,30,83,19,2134.16335,23
+Kitui,cluster,direct,gain,62,13,39,6,1597.32162,16
+Kitui,cluster,direct,ratio,62,13,38,6,1588.06425,16
+Kitui,cluster,direct,weighted,62,13,38,6,1588.06425,16
+Kwale,random,direct,gain,1,0,1,0,74.70072,1
+Kwale,random,direct,ratio,1,0,1,0,74.70072,1
+Kwale,random,direct,weighted,1,0,1,0,74.70072,1
+Kwale,cluster,direct,gain,10,0,10,0,750.62586,9
+Kwale,cluster,direct,ratio,10,0,10,0,750.62586,9
+Kwale,cluster,direct,weighted,10,0,10,0,750.62586,9
+Laikipia,random,direct,gain,1,1,1,1,121.06757,1
+Laikipia,random,direct,ratio,1,1,1,1,121.06757,1
+Laikipia,random,direct,weighted,1,1,1,1,121.06757,1
+Lamu,random,direct,gain,1,0,1,0,116.11187,1
+Lamu,random,direct,ratio,1,0,1,0,116.11187,1
+Lamu,random,direct,weighted,1,0,1,0,116.11187,1
+Lamu,cluster,direct,gain,3,0,3,0,510.7341,3
+Lamu,cluster,direct,ratio,3,0,3,0,510.7341,3
+Lamu,cluster,direct,weighted,3,0,3,0,510.7341,3
+Machakos,random,direct,gain,210,5,84,2,2211.39311,31
+Machakos,random,direct,ratio,210,5,97,4,2179.38109,33
+Machakos,random,direct,weighted,210,5,104,5,2208.99536,34
+Machakos,cluster,direct,gain,90,0,28,0,1709.10485,23
+Machakos,cluster,direct,ratio,90,0,28,0,1672.64594,23
+Machakos,cluster,direct,weighted,90,0,28,0,1672.64594,23
+Makueni,random,direct,gain,87,12,72,11,1875.13499,24
+Makueni,random,direct,ratio,87,12,70,11,1872.56617,24
+Makueni,random,direct,weighted,87,12,70,11,1872.56617,24
+Makueni,cluster,direct,gain,18,2,16,2,1110.17645,10
+Makueni,cluster,direct,ratio,18,2,16,2,1410.64571,14
+Makueni,cluster,direct,weighted,18,2,16,2,1410.64571,14
+Mandera,random,direct,gain,20,4,18,4,792.05261,7
+Mandera,random,direct,ratio,20,4,20,4,786.83177,7
+Mandera,random,direct,weighted,20,4,20,4,786.83177,7
+Mandera,cluster,direct,gain,2,0,2,0,142.60158,1
+Mandera,cluster,direct,ratio,2,0,2,0,142.60158,1
+Mandera,cluster,direct,weighted,2,0,2,0,142.60158,1
+Marsabit,random,direct,gain,33,0,19,0,1353.45186,14
+Marsabit,random,direct,ratio,33,0,20,0,1334.8906,14
+Marsabit,random,direct,weighted,33,0,20,0,1334.8906,14
+Meru,random,direct,gain,267,23,189,15,2221.19526,36
+Meru,random,direct,ratio,267,23,199,17,2197.68713,38
+Meru,random,direct,weighted,267,23,200,18,2193.60886,38
+Meru,cluster,direct,gain,91,15,65,9,1917.61163,24
+Meru,cluster,direct,ratio,91,15,67,9,1646.38266,22
+Meru,cluster,direct,weighted,91,15,67,9,1646.38266,22
+Migori,random,direct,gain,196,35,193,34,1735.73941,29
+Migori,random,direct,ratio,196,35,193,34,1794.31607,30
+Migori,random,direct,weighted,196,35,192,35,1808.37435,31
+Migori,cluster,direct,gain,17,2,13,1,849.22178,14
+Migori,cluster,direct,ratio,17,2,13,1,905.20238,15
+Migori,cluster,direct,weighted,17,2,13,1,905.20238,15
+Mombasa,random,direct,gain,53,0,53,0,494.64624,13
+Mombasa,random,direct,ratio,53,0,53,0,435.30442,12
+Mombasa,random,direct,weighted,53,0,53,0,435.30442,12
+Mombasa,cluster,direct,gain,8,0,8,0,516.82877,13
+Mombasa,cluster,direct,ratio,8,0,8,0,436.59005,11
+Mombasa,cluster,direct,weighted,8,0,8,0,436.59005,11
+Murang'a,random,direct,gain,83,8,66,8,2090.94103,36
+Murang'a,random,direct,ratio,83,8,70,8,2097.35226,39
+Murang'a,random,direct,weighted,83,8,70,8,2097.35226,39
+Murang'a,cluster,direct,gain,33,4,24,3,1790.81482,28
+Murang'a,cluster,direct,ratio,33,4,24,1,1541.35559,25
+Murang'a,cluster,direct,weighted,33,4,26,3,1548.05068,25
+Nairobi,random,direct,gain,432,58,390,51,2183.12795,59
+Nairobi,random,direct,ratio,432,58,386,49,2137.62758,59
+Nairobi,random,direct,weighted,432,58,385,54,2147.14834,59
+Nairobi,cluster,direct,gain,128,31,74,20,1618.62952,42
+Nairobi,cluster,direct,ratio,128,31,72,19,1659.17305,43
+Nairobi,cluster,direct,weighted,128,31,72,19,1659.17305,43
+Nakuru,random,direct,gain,484,97,442,90,2132.06403,36
+Nakuru,random,direct,ratio,484,97,423,88,2081.22576,36
+Nakuru,random,direct,weighted,484,97,421,93,2076.96716,35
+Nakuru,cluster,direct,gain,34,2,23,0,970.05001,15
+Nakuru,cluster,direct,ratio,34,2,23,0,970.05001,15
+Nakuru,cluster,direct,weighted,34,2,23,0,970.05001,15
+Nandi,random,direct,gain,149,22,135,22,1676.234,25
+Nandi,random,direct,ratio,149,22,132,21,1653.84762,25
+Nandi,random,direct,weighted,149,22,135,22,1673.3444,25
+Nandi,cluster,direct,gain,94,10,71,10,1762.82504,24
+Nandi,cluster,direct,ratio,94,10,73,10,1506.8698,21
+Nandi,cluster,direct,weighted,94,10,73,10,1506.8698,21
+Narok,random,direct,gain,85,24,45,11,1983.72492,20
+Narok,random,direct,ratio,85,24,46,8,1968.57454,24
+Narok,random,direct,weighted,85,24,41,9,1907.26451,21
+Narok,cluster,direct,gain,33,10,21,9,1779.69184,14
+Narok,cluster,direct,ratio,33,10,28,9,1690.76554,15
+Narok,cluster,direct,weighted,33,10,28,9,1690.76554,15
+Nyamira,random,direct,gain,24,1,24,1,811.31726,17
+Nyamira,random,direct,ratio,24,1,24,1,761.72775,16
+Nyamira,random,direct,weighted,24,1,24,1,761.72775,16
+Nyamira,cluster,direct,gain,7,1,7,1,533.03767,11
+Nyamira,cluster,direct,ratio,7,1,7,1,510.31922,11
+Nyamira,cluster,direct,weighted,7,1,7,1,510.31922,11
+Nyandarua,random,direct,gain,34,0,34,0,834.3256,13
+Nyandarua,random,direct,ratio,34,0,34,0,932.39614,15
+Nyandarua,random,direct,weighted,34,0,34,0,932.39614,15
+Nyandarua,cluster,direct,gain,30,0,22,0,1141.04933,14
+Nyandarua,cluster,direct,ratio,30,0,22,0,1141.04933,14
+Nyandarua,cluster,direct,weighted,30,0,22,0,1141.04933,14
+Nyeri,random,direct,gain,67,3,64,3,1394.6417,26
+Nyeri,random,direct,ratio,67,3,64,3,1448.58142,27
+Nyeri,random,direct,weighted,67,3,64,3,1448.58142,27
+Nyeri,cluster,direct,gain,15,0,15,0,359.10527,7
+Nyeri,cluster,direct,ratio,15,0,15,0,359.10527,7
+Nyeri,cluster,direct,weighted,15,0,15,0,359.10527,7
+Samburu,random,direct,gain,9,1,5,1,1064.29667,10
+Samburu,random,direct,ratio,9,1,4,0,1079.60376,11
+Samburu,random,direct,weighted,9,1,4,0,1079.60376,11
+Siaya,random,direct,gain,93,19,88,18,1709.30767,28
+Siaya,random,direct,ratio,93,19,88,18,1542.34738,26
+Siaya,random,direct,weighted,93,19,88,19,1497.04597,25
+Siaya,cluster,direct,gain,21,1,19,0,1102.92849,15
+Siaya,cluster,direct,ratio,21,1,20,1,1233.47538,18
+Siaya,cluster,direct,weighted,21,1,20,1,1233.47538,18
+Taita Taveta,random,direct,gain,14,0,12,0,644.95166,7
+Taita Taveta,random,direct,ratio,14,0,12,0,644.20782,7
+Taita Taveta,random,direct,weighted,14,0,12,0,644.20782,7
+Taita Taveta,cluster,direct,gain,10,0,10,0,528.4424,6
+Taita Taveta,cluster,direct,ratio,10,0,10,0,434.38788,5
+Taita Taveta,cluster,direct,weighted,10,0,10,0,434.38788,5
+Tana River,random,direct,gain,18,14,6,3,1628.9261,11
+Tana River,random,direct,ratio,18,14,11,8,1593.27512,11
+Tana River,random,direct,weighted,18,14,11,9,1508.73576,11
+Tana River,cluster,direct,gain,6,4,0,0,614.75989,4
+Tana River,cluster,direct,ratio,6,4,0,0,614.75989,4
+Tana River,cluster,direct,weighted,6,4,0,0,614.75989,4
+Tharaka-Nithi,random,direct,gain,5,2,5,2,207.97443,4
+Tharaka-Nithi,random,direct,ratio,5,2,5,2,207.97443,4
+Tharaka-Nithi,random,direct,weighted,5,2,5,2,207.97443,4
+Trans Nzoia,random,direct,gain,92,17,81,17,1531.0023,26
+Trans Nzoia,random,direct,ratio,92,17,81,17,1582.24136,27
+Trans Nzoia,random,direct,weighted,92,17,81,17,1582.24136,27
+Trans Nzoia,cluster,direct,gain,54,6,37,5,1693.12594,26
+Trans Nzoia,cluster,direct,ratio,54,6,41,6,1611.70617,25
+Trans Nzoia,cluster,direct,weighted,54,6,41,6,1611.70617,25
+Turkana,random,direct,gain,97,7,57,4,1948.53231,12
+Turkana,random,direct,ratio,97,7,60,5,1946.63263,12
+Turkana,random,direct,weighted,97,7,60,5,1946.63263,12
+Turkana,cluster,direct,gain,46,9,1,0,1893.29433,10
+Turkana,cluster,direct,ratio,46,9,1,0,1893.29433,10
+Turkana,cluster,direct,weighted,46,9,1,0,1893.29433,10
+Uasin Gishu,random,direct,gain,118,32,104,30,1202.55838,19
+Uasin Gishu,random,direct,ratio,118,32,104,30,1260.21306,20
+Uasin Gishu,random,direct,weighted,118,32,99,29,1252.43242,20
+Uasin Gishu,cluster,direct,gain,154,42,122,30,1243.51815,16
+Uasin Gishu,cluster,direct,ratio,154,42,122,30,1301.02509,17
+Uasin Gishu,cluster,direct,weighted,154,42,122,30,1243.51815,16
+Vihiga,random,direct,gain,27,11,27,11,774.30257,17
+Vihiga,random,direct,ratio,27,11,27,11,616.48648,14
+Vihiga,random,direct,weighted,27,11,27,11,616.48648,14
+Vihiga,cluster,direct,gain,10,3,10,3,336.43693,7
+Vihiga,cluster,direct,ratio,10,3,10,3,336.43693,7
+Vihiga,cluster,direct,weighted,10,3,10,3,336.43693,7
+Wajir,random,direct,gain,27,1,19,1,1271.60987,10
+Wajir,random,direct,ratio,27,1,19,1,1376.72904,12
+Wajir,random,direct,weighted,27,1,19,1,1376.72904,12
+Wajir,cluster,direct,gain,6,0,6,0,437.70287,3
+Wajir,cluster,direct,ratio,6,0,6,0,437.70287,3
+Wajir,cluster,direct,weighted,6,0,6,0,437.70287,3
+West Pokot,random,direct,gain,40,5,35,5,1399.92974,16
+West Pokot,random,direct,ratio,40,5,35,5,1399.92974,16
+West Pokot,random,direct,weighted,40,5,35,5,1399.92974,16
+West Pokot,cluster,direct,gain,21,6,17,6,912.40054,10
+West Pokot,cluster,direct,ratio,21,6,17,5,869.28079,10
+West Pokot,cluster,direct,weighted,21,6,17,6,912.40054,10

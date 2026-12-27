@@ -1,0 +1,2925 @@
+county,draw,ambiguous,random_sum10,greedy,pair
+Baringo,1,7,63,7,7
+Baringo,2,3,24,3,3
+Baringo,4,7,38,7,7
+Baringo,5,3,19,3,3
+Baringo,6,10,59,10,10
+Baringo,8,5,34,5,5
+Baringo,9,3,26,3,3
+Baringo,10,7,56,7,7
+Baringo,13,4,31,4,4
+Baringo,14,5,34,5,5
+Baringo,16,6,36,6,6
+Baringo,17,10,93,10,10
+Baringo,18,1,8,1,1
+Baringo,19,1,6,1,1
+Baringo,20,5,32,5,5
+Baringo,21,1,7,1,1
+Baringo,22,7,59,7,7
+Baringo,23,1,4,1,1
+Baringo,24,5,30,5,5
+Baringo,25,10,73,10,10
+Baringo,26,1,6,1,1
+Baringo,27,6,32,6,6
+Baringo,28,11,54,6,6
+Baringo,31,7,53,7,7
+Baringo,32,10,26,10,10
+Baringo,33,7,60,7,7
+Baringo,34,1,4,1,1
+Baringo,35,4,25,4,4
+Baringo,36,2,14,2,2
+Baringo,37,11,45,6,6
+Baringo,38,4,20,4,4
+Baringo,39,6,36,6,6
+Baringo,40,4,26,4,4
+Baringo,42,3,15,3,3
+Baringo,43,3,21,3,3
+Baringo,44,1,7,1,1
+Baringo,45,7,46,7,7
+Baringo,46,5,28,5,5
+Baringo,47,7,49,7,7
+Baringo,48,1,4,1,1
+Baringo,49,11,57,6,6
+Baringo,50,7,46,7,7
+Baringo,51,10,64,10,10
+Baringo,52,1,6,1,1
+Baringo,53,5,24,5,5
+Baringo,54,3,20,3,3
+Baringo,58,10,39,10,10
+Baringo,59,4,26,4,4
+Baringo,60,4,26,4,4
+Baringo,61,1,5,1,1
+Baringo,64,10,43,10,10
+Baringo,65,7,36,7,7
+Baringo,66,7,40,7,7
+Baringo,68,6,38,6,6
+Baringo,69,7,52,7,7
+Baringo,70,1,3,1,1
+Baringo,71,7,60,7,7
+Baringo,73,11,42,6,6
+Baringo,74,9,31,9,9
+Baringo,76,5,34,5,5
+Baringo,77,11,49,6,6
+Baringo,79,10,59,10,10
+Baringo,80,4,23,4,4
+Baringo,83,4,18,4,4
+Baringo,84,1,5,1,1
+Baringo,86,7,43,7,7
+Baringo,87,1,2,1,1
+Baringo,88,10,36,10,10
+Baringo,89,6,32,6,6
+Baringo,90,2,15,2,2
+Baringo,92,7,60,7,7
+Baringo,93,1,5,1,1
+Baringo,94,3,21,3,3
+Baringo,95,7,59,7,7
+Baringo,96,1,7,1,1
+Baringo,97,1,7,1,1
+Baringo,99,7,64,7,7
+Bomet,2,3,19,3,3
+Bomet,15,2,8,2,2
+Bomet,17,1,8,1,1
+Bomet,18,3,25,3,3
+Bomet,19,1,8,1,1
+Bomet,20,1,7,1,1
+Bomet,21,3,20,3,3
+Bomet,23,1,5,1,1
+Bomet,32,2,18,2,2
+Bomet,36,2,14,2,2
+Bomet,39,3,19,3,3
+Bomet,40,2,4,2,2
+Bomet,41,3,22,3,3
+Bomet,43,1,5,1,1
+Bomet,44,2,12,2,2
+Bomet,45,2,16,2,2
+Bomet,59,2,12,2,2
+Bomet,61,2,10,2,2
+Bomet,62,1,8,1,1
+Bomet,66,2,10,2,2
+Bomet,67,1,6,1,1
+Bomet,69,2,16,2,2
+Bomet,85,3,19,3,3
+Bomet,88,2,6,2,2
+Bomet,94,2,16,2,2
+Bomet,95,3,15,3,3
+Bungoma,0,4,10,4,4
+Bungoma,1,4,16,4,4
+Bungoma,2,5,25,5,5
+Bungoma,3,2,2,1,1
+Bungoma,4,6,10,4,4
+Bungoma,5,8,20,7,7
+Bungoma,6,4,0,3,1
+Bungoma,7,2,10,2,2
+Bungoma,8,5,25,5,5
+Bungoma,9,3,0,3,3
+Bungoma,10,6,3,0,6
+Bungoma,11,12,43,8,8
+Bungoma,12,4,12,2,2
+Bungoma,13,5,15,5,5
+Bungoma,14,13,53,13,13
+Bungoma,15,5,11,5,5
+Bungoma,16,5,20,5,5
+Bungoma,17,4,6,4,4
+Bungoma,18,2,0,2,2
+Bungoma,19,6,9,0,6
+Bungoma,20,6,12,0,6
+Bungoma,21,14,68,14,14
+Bungoma,22,12,35,8,8
+Bungoma,23,2,10,2,2
+Bungoma,24,6,9,0,6
+Bungoma,25,4,3,3,1
+Bungoma,26,2,4,2,2
+Bungoma,27,5,30,5,5
+Bungoma,28,2,6,2,2
+Bungoma,29,14,46,14,14
+Bungoma,30,14,58,14,14
+Bungoma,31,4,12,0,4
+Bungoma,32,2,8,2,2
+Bungoma,33,2,4,2,2
+Bungoma,34,2,8,2,2
+Bungoma,35,4,16,4,4
+Bungoma,36,8,22,7,7
+Bungoma,37,2,9,2,2
+Bungoma,38,4,5,3,1
+Bungoma,39,11,43,9,9
+Bungoma,40,4,12,4,4
+Bungoma,41,4,8,4,4
+Bungoma,42,11,34,9,9
+Bungoma,43,4,4,3,1
+Bungoma,44,2,4,1,1
+Bungoma,45,15,40,15,15
+Bungoma,46,4,4,0,4
+Bungoma,47,5,21,5,5
+Bungoma,48,5,12,5,5
+Bungoma,49,2,4,2,2
+Bungoma,50,2,12,2,2
+Bungoma,51,4,0,1,1
+Bungoma,52,3,3,3,3
+Bungoma,53,6,3,0,6
+Bungoma,54,2,1,2,2
+Bungoma,55,4,12,4,4
+Bungoma,56,6,12,0,6
+Bungoma,57,4,6,4,4
+Bungoma,59,2,3,2,2
+Bungoma,60,2,9,2,2
+Bungoma,61,6,15,4,4
+Bungoma,62,5,24,5,5
+Bungoma,63,4,2,0,4
+Bungoma,64,8,20,7,7
+Bungoma,65,6,16,6,6
+Bungoma,66,16,84,16,16
+Bungoma,67,2,2,2,2
+Bungoma,68,2,10,2,2
+Bungoma,69,2,10,2,2
+Bungoma,70,4,5,1,1
+Bungoma,71,2,2,2,2
+Bungoma,72,5,23,5,5
+Bungoma,73,4,10,4,4
+Bungoma,74,4,6,4,4
+Bungoma,75,2,8,2,2
+Bungoma,77,4,0,3,1
+Bungoma,78,4,6,3,1
+Bungoma,79,3,0,3,3
+Bungoma,80,2,12,2,2
+Bungoma,81,4,2,3,1
+Bungoma,82,4,5,3,1
+Bungoma,83,4,3,3,1
+Bungoma,84,4,5,4,4
+Bungoma,85,2,6,2,2
+Bungoma,86,4,10,4,4
+Bungoma,87,3,6,3,3
+Bungoma,88,2,10,2,2
+Bungoma,90,4,12,4,4
+Bungoma,91,2,8,2,2
+Bungoma,92,4,2,4,4
+Bungoma,95,2,8,2,2
+Bungoma,96,4,3,4,4
+Bungoma,97,2,6,2,2
+Bungoma,98,12,46,10,8
+Bungoma,99,5,20,5,5
+Busia,1,1,2,1,1
+Busia,3,1,4,1,1
+Busia,4,1,3,1,1
+Busia,6,1,4,1,1
+Busia,7,1,8,1,1
+Busia,8,3,12,3,3
+Busia,9,2,6,2,2
+Busia,10,3,14,3,3
+Busia,12,15,96,15,15
+Busia,13,1,5,1,1
+Busia,14,1,4,1,1
+Busia,15,17,130,17,17
+Busia,16,19,140,19,19
+Busia,18,1,6,1,1
+Busia,19,1,6,1,1
+Busia,21,1,0,1,1
+Busia,24,3,25,3,3
+Busia,25,1,4,1,1
+Busia,26,15,87,15,15
+Busia,27,2,6,1,1
+Busia,29,17,126,17,17
+Busia,30,13,56,13,13
+Busia,31,19,120,19,19
+Busia,32,1,6,1,1
+Busia,34,15,93,15,15
+Busia,35,19,137,19,19
+Busia,36,3,9,3,3
+Busia,38,3,29,3,3
+Busia,39,3,28,3,3
+Busia,40,1,6,1,1
+Busia,41,5,46,5,5
+Busia,42,3,13,3,3
+Busia,43,15,93,15,15
+Busia,47,1,4,1,1
+Busia,49,3,24,3,3
+Busia,51,1,3,1,1
+Busia,52,1,8,1,1
+Busia,53,3,21,3,3
+Busia,54,15,81,15,15
+Busia,55,21,100,21,21
+Busia,56,11,64,11,11
+Busia,57,15,96,15,15
+Busia,58,8,58,8,8
+Busia,59,1,5,1,1
+Busia,60,1,4,1,1
+Busia,61,14,88,14,14
+Busia,63,19,159,19,19
+Busia,64,3,27,3,3
+Busia,65,3,24,3,3
+Busia,66,1,5,1,1
+Busia,67,21,153,21,21
+Busia,68,2,12,2,2
+Busia,69,13,61,13,13
+Busia,71,6,50,6,6
+Busia,72,5,33,5,5
+Busia,73,8,69,8,8
+Busia,74,8,63,8,8
+Busia,76,3,16,3,3
+Busia,77,13,71,13,13
+Busia,80,14,88,14,14
+Busia,82,1,7,1,1
+Busia,83,3,24,3,3
+Busia,84,21,143,21,21
+Busia,85,2,5,1,1
+Busia,86,8,50,8,8
+Busia,89,2,8,2,2
+Busia,90,17,130,17,17
+Busia,91,13,52,13,13
+Busia,92,3,12,3,3
+Busia,93,6,34,6,6
+Busia,94,1,5,1,1
+Busia,95,3,26,3,3
+Busia,97,19,98,19,19
+Busia,98,19,141,19,19
+Busia,99,17,130,17,17
+Elgeyo-Marakwet,0,2,20,2,2
+Elgeyo-Marakwet,1,5,50,5,5
+Elgeyo-Marakwet,2,5,50,5,5
+Elgeyo-Marakwet,3,2,20,2,2
+Elgeyo-Marakwet,4,9,90,9,9
+Elgeyo-Marakwet,5,5,50,5,5
+Elgeyo-Marakwet,6,13,130,13,13
+Elgeyo-Marakwet,7,8,80,8,8
+Elgeyo-Marakwet,8,8,80,8,8
+Elgeyo-Marakwet,9,9,90,9,9
+Elgeyo-Marakwet,10,9,90,9,9
+Elgeyo-Marakwet,11,1,10,1,1
+Elgeyo-Marakwet,13,8,80,8,8
+Elgeyo-Marakwet,14,8,80,8,8
+Elgeyo-Marakwet,15,5,50,5,5
+Elgeyo-Marakwet,16,8,80,8,8
+Elgeyo-Marakwet,17,1,10,1,1
+Elgeyo-Marakwet,19,8,80,8,8
+Elgeyo-Marakwet,20,2,20,2,2
+Elgeyo-Marakwet,21,2,20,2,2
+Elgeyo-Marakwet,22,9,90,9,9
+Elgeyo-Marakwet,23,13,130,13,13
+Elgeyo-Marakwet,24,2,20,2,2
+Elgeyo-Marakwet,25,2,20,2,2
+Elgeyo-Marakwet,26,8,80,8,8
+Elgeyo-Marakwet,27,1,10,1,1
+Elgeyo-Marakwet,28,9,90,9,9
+Elgeyo-Marakwet,29,9,90,9,9
+Elgeyo-Marakwet,30,8,80,8,8
+Elgeyo-Marakwet,31,2,20,2,2
+Elgeyo-Marakwet,32,1,10,1,1
+Elgeyo-Marakwet,33,8,80,8,8
+Elgeyo-Marakwet,34,1,10,1,1
+Elgeyo-Marakwet,35,9,90,9,9
+Elgeyo-Marakwet,36,8,80,8,8
+Elgeyo-Marakwet,37,8,80,8,8
+Elgeyo-Marakwet,38,9,90,9,9
+Elgeyo-Marakwet,39,8,80,8,8
+Elgeyo-Marakwet,40,5,50,5,5
+Elgeyo-Marakwet,41,8,80,8,8
+Elgeyo-Marakwet,42,8,80,8,8
+Elgeyo-Marakwet,43,8,80,8,8
+Elgeyo-Marakwet,44,8,80,8,8
+Elgeyo-Marakwet,45,5,50,5,5
+Elgeyo-Marakwet,46,13,130,13,13
+Elgeyo-Marakwet,47,2,20,2,2
+Elgeyo-Marakwet,48,9,90,9,9
+Elgeyo-Marakwet,49,5,50,5,5
+Elgeyo-Marakwet,50,8,80,8,8
+Elgeyo-Marakwet,51,5,50,5,5
+Elgeyo-Marakwet,52,9,90,9,9
+Elgeyo-Marakwet,53,13,130,13,13
+Elgeyo-Marakwet,54,8,80,8,8
+Elgeyo-Marakwet,55,5,50,5,5
+Elgeyo-Marakwet,56,2,20,2,2
+Elgeyo-Marakwet,57,1,10,1,1
+Elgeyo-Marakwet,58,9,90,9,9
+Elgeyo-Marakwet,59,2,20,2,2
+Elgeyo-Marakwet,60,2,20,2,2
+Elgeyo-Marakwet,61,1,10,1,1
+Elgeyo-Marakwet,62,8,80,8,8
+Elgeyo-Marakwet,63,1,10,1,1
+Elgeyo-Marakwet,64,2,20,2,2
+Elgeyo-Marakwet,65,8,80,8,8
+Elgeyo-Marakwet,66,8,80,8,8
+Elgeyo-Marakwet,67,8,80,8,8
+Elgeyo-Marakwet,68,5,50,5,5
+Elgeyo-Marakwet,69,2,20,2,2
+Elgeyo-Marakwet,71,9,90,9,9
+Elgeyo-Marakwet,72,9,90,9,9
+Elgeyo-Marakwet,73,8,80,8,8
+Elgeyo-Marakwet,74,1,10,1,1
+Elgeyo-Marakwet,75,1,10,1,1
+Elgeyo-Marakwet,76,2,20,2,2
+Elgeyo-Marakwet,77,8,80,8,8
+Elgeyo-Marakwet,78,5,50,5,5
+Elgeyo-Marakwet,79,1,10,1,1
+Elgeyo-Marakwet,80,2,20,2,2
+Elgeyo-Marakwet,81,5,50,5,5
+Elgeyo-Marakwet,83,13,130,13,13
+Elgeyo-Marakwet,84,1,10,1,1
+Elgeyo-Marakwet,85,8,80,8,8
+Elgeyo-Marakwet,86,8,80,8,8
+Elgeyo-Marakwet,87,1,10,1,1
+Elgeyo-Marakwet,89,1,10,1,1
+Elgeyo-Marakwet,90,1,10,1,1
+Elgeyo-Marakwet,91,8,80,8,8
+Elgeyo-Marakwet,92,8,80,8,8
+Elgeyo-Marakwet,93,8,80,8,8
+Elgeyo-Marakwet,94,13,130,13,13
+Elgeyo-Marakwet,95,8,80,8,8
+Elgeyo-Marakwet,96,8,80,8,8
+Elgeyo-Marakwet,97,1,10,1,1
+Elgeyo-Marakwet,98,8,80,8,8
+Elgeyo-Marakwet,99,2,20,2,2
+Embu,2,6,60,6,6
+Embu,3,4,40,4,4
+Embu,6,3,30,3,3
+Embu,10,4,40,4,4
+Embu,11,3,30,3,3
+Embu,13,4,40,4,4
+Embu,14,6,60,6,6
+Embu,15,4,40,4,4
+Embu,16,2,20,2,2
+Embu,17,6,60,6,6
+Embu,18,6,60,6,6
+Embu,19,3,30,3,3
+Embu,21,4,40,4,4
+Embu,22,4,40,4,4
+Embu,25,3,30,3,3
+Embu,26,2,20,2,2
+Embu,27,3,30,3,3
+Embu,29,4,40,4,4
+Embu,30,6,60,6,6
+Embu,32,4,40,4,4
+Embu,33,3,30,3,3
+Embu,35,3,30,3,3
+Embu,38,2,20,2,2
+Embu,39,4,40,4,4
+Embu,41,4,40,4,4
+Embu,44,2,20,2,2
+Embu,46,2,20,2,2
+Embu,47,4,40,4,4
+Embu,48,3,30,3,3
+Embu,52,2,20,2,2
+Embu,53,3,30,3,3
+Embu,54,4,40,4,4
+Embu,55,2,20,2,2
+Embu,56,4,40,4,4
+Embu,58,3,30,3,3
+Embu,59,2,20,2,2
+Embu,60,2,20,2,2
+Embu,61,2,20,2,2
+Embu,63,4,40,4,4
+Embu,64,4,40,4,4
+Embu,65,2,20,2,2
+Embu,66,2,20,2,2
+Embu,67,1,10,1,1
+Embu,68,1,10,1,1
+Embu,69,2,20,2,2
+Embu,70,3,30,3,3
+Embu,71,4,40,4,4
+Embu,72,3,30,3,3
+Embu,73,4,40,4,4
+Embu,75,1,10,1,1
+Embu,77,6,60,6,6
+Embu,78,2,20,2,2
+Embu,80,3,30,3,3
+Embu,83,4,40,4,4
+Embu,84,3,30,3,3
+Embu,85,2,20,2,2
+Embu,87,3,30,3,3
+Embu,89,3,30,3,3
+Embu,90,2,20,2,2
+Embu,91,3,30,3,3
+Embu,94,1,10,1,1
+Embu,95,1,10,1,1
+Embu,96,4,40,4,4
+Embu,97,3,30,3,3
+Embu,98,3,30,3,3
+Embu,99,3,30,3,3
+Garissa,1,17,98,17,17
+Garissa,2,8,24,8,8
+Garissa,4,17,35,17,17
+Garissa,5,2,20,2,2
+Garissa,7,8,56,8,8
+Garissa,9,13,35,13,13
+Garissa,13,13,45,13,13
+Garissa,15,2,20,2,2
+Garissa,16,6,0,6,6
+Garissa,17,8,32,8,8
+Garissa,20,2,20,2,2
+Garissa,21,8,56,8,8
+Garissa,23,8,48,8,8
+Garissa,25,2,20,2,2
+Garissa,26,2,20,2,2
+Garissa,30,10,30,10,10
+Garissa,31,17,21,17,17
+Garissa,32,2,20,2,2
+Garissa,34,4,40,4,4
+Garissa,37,8,40,8,8
+Garissa,39,2,20,2,2
+Garissa,40,2,20,2,2
+Garissa,41,17,51,17,17
+Garissa,42,13,36,13,13
+Garissa,44,17,67,17,17
+Garissa,45,6,10,6,6
+Garissa,47,2,20,2,2
+Garissa,48,6,4,6,6
+Garissa,50,2,20,2,2
+Garissa,53,8,24,8,8
+Garissa,54,17,50,17,17
+Garissa,55,17,114,17,17
+Garissa,56,10,50,10,10
+Garissa,57,2,20,2,2
+Garissa,58,17,63,17,17
+Garissa,61,6,60,6,6
+Garissa,62,17,29,17,17
+Garissa,63,6,4,6,6
+Garissa,64,2,20,2,2
+Garissa,69,10,50,10,10
+Garissa,70,8,26,8,8
+Garissa,71,13,38,13,13
+Garissa,74,4,40,4,4
+Garissa,75,8,32,8,8
+Garissa,76,21,55,21,21
+Garissa,78,4,40,4,4
+Garissa,80,8,56,8,8
+Garissa,82,17,119,17,17
+Garissa,84,4,38,4,4
+Garissa,85,4,40,4,4
+Garissa,86,4,40,4,4
+Garissa,87,2,20,2,2
+Garissa,89,6,60,6,6
+Garissa,90,8,24,8,8
+Garissa,92,13,35,13,13
+Garissa,94,6,12,6,6
+Garissa,95,13,26,13,13
+Garissa,96,8,48,8,8
+Garissa,97,13,41,13,13
+Garissa,99,17,72,17,17
+Homa Bay,0,6,16,2,2
+Homa Bay,1,6,0,0,6
+Homa Bay,2,4,8,4,4
+Homa Bay,3,8,16,8,8
+Homa Bay,5,6,0,0,0
+Homa Bay,6,12,0,0,0
+Homa Bay,7,6,0,0,6
+Homa Bay,9,8,20,8,8
+Homa Bay,11,6,0,0,0
+Homa Bay,12,22,12,16,16
+Homa Bay,13,22,52,16,16
+Homa Bay,14,4,16,4,4
+Homa Bay,15,4,16,4,4
+Homa Bay,16,4,16,4,4
+Homa Bay,17,8,24,8,8
+Homa Bay,19,14,50,14,14
+Homa Bay,20,6,36,6,6
+Homa Bay,21,4,28,4,4
+Homa Bay,22,6,2,6,6
+Homa Bay,23,8,20,8,8
+Homa Bay,24,16,100,16,16
+Homa Bay,25,4,16,4,4
+Homa Bay,26,22,6,16,16
+Homa Bay,27,4,12,4,4
+Homa Bay,28,6,0,0,6
+Homa Bay,29,8,36,8,8
+Homa Bay,30,10,26,10,10
+Homa Bay,31,14,58,14,14
+Homa Bay,32,22,34,16,2
+Homa Bay,33,8,30,8,8
+Homa Bay,34,10,60,10,10
+Homa Bay,35,22,18,16,22
+Homa Bay,36,6,0,0,0
+Homa Bay,38,8,26,8,8
+Homa Bay,39,2,2,0,2
+Homa Bay,40,4,12,4,4
+Homa Bay,41,6,30,6,6
+Homa Bay,42,2,0,0,2
+Homa Bay,43,2,6,0,2
+Homa Bay,45,22,16,16,22
+Homa Bay,46,16,76,16,16
+Homa Bay,47,22,18,16,22
+Homa Bay,48,6,0,0,0
+Homa Bay,49,16,100,16,16
+Homa Bay,50,6,42,6,6
+Homa Bay,51,22,34,16,22
+Homa Bay,52,18,24,18,18
+Homa Bay,54,2,6,0,2
+Homa Bay,55,12,0,0,0
+Homa Bay,56,14,60,14,14
+Homa Bay,57,4,12,4,4
+Homa Bay,58,4,16,4,4
+Homa Bay,59,22,26,16,2
+Homa Bay,60,14,56,14,14
+Homa Bay,61,6,16,6,6
+Homa Bay,62,4,16,4,4
+Homa Bay,63,18,24,18,18
+Homa Bay,64,2,2,2,2
+Homa Bay,65,22,12,16,16
+Homa Bay,66,6,22,2,2
+Homa Bay,67,2,10,2,2
+Homa Bay,68,8,32,8,8
+Homa Bay,69,4,0,4,4
+Homa Bay,70,6,30,6,6
+Homa Bay,71,4,12,4,4
+Homa Bay,72,22,34,16,16
+Homa Bay,74,2,8,2,2
+Homa Bay,76,8,28,8,8
+Homa Bay,77,22,6,16,16
+Homa Bay,78,6,24,6,6
+Homa Bay,79,6,14,2,2
+Homa Bay,80,2,2,2,2
+Homa Bay,81,4,24,4,4
+Homa Bay,82,6,20,6,6
+Homa Bay,84,2,4,0,2
+Homa Bay,85,10,50,10,10
+Homa Bay,86,6,36,4,4
+Homa Bay,87,4,24,4,4
+Homa Bay,88,18,42,18,18
+Homa Bay,89,22,34,16,16
+Homa Bay,90,14,78,14,14
+Homa Bay,91,6,2,6,6
+Homa Bay,92,2,2,0,2
+Homa Bay,93,22,22,16,22
+Homa Bay,94,4,8,4,4
+Homa Bay,95,6,0,0,0
+Homa Bay,96,10,60,10,10
+Homa Bay,97,4,12,4,4
+Homa Bay,98,26,58,26,26
+Homa Bay,99,4,20,4,4
+Kajiado,0,2,16,2,2
+Kajiado,1,5,40,5,5
+Kajiado,3,3,22,3,3
+Kajiado,6,1,7,1,1
+Kajiado,7,5,37,5,5
+Kajiado,8,3,22,3,3
+Kajiado,9,1,6,1,1
+Kajiado,12,1,5,1,1
+Kajiado,15,1,5,1,1
+Kajiado,16,3,25,3,3
+Kajiado,20,5,43,5,5
+Kajiado,23,1,10,1,1
+Kajiado,25,3,28,3,3
+Kajiado,26,3,22,3,3
+Kajiado,27,1,10,1,1
+Kajiado,29,1,7,1,1
+Kajiado,31,1,5,1,1
+Kajiado,32,1,6,1,1
+Kajiado,34,2,18,2,2
+Kajiado,36,1,10,1,1
+Kajiado,37,2,18,2,2
+Kajiado,38,2,18,2,2
+Kajiado,39,2,20,2,2
+Kajiado,40,2,18,2,2
+Kajiado,41,2,12,2,2
+Kajiado,43,1,6,1,1
+Kajiado,45,1,5,1,1
+Kajiado,46,1,8,1,1
+Kajiado,50,2,16,2,2
+Kajiado,51,1,9,1,1
+Kajiado,52,2,12,2,2
+Kajiado,53,2,20,2,2
+Kajiado,54,1,6,1,1
+Kajiado,57,1,6,1,1
+Kajiado,63,1,10,1,1
+Kajiado,64,2,12,2,2
+Kajiado,66,2,16,2,2
+Kajiado,69,1,8,1,1
+Kajiado,70,2,18,2,2
+Kajiado,74,2,20,2,2
+Kajiado,75,2,14,2,2
+Kajiado,76,2,14,2,2
+Kajiado,79,1,5,1,1
+Kajiado,80,2,8,2,2
+Kajiado,81,1,6,1,1
+Kajiado,82,2,18,2,2
+Kajiado,83,2,8,2,2
+Kajiado,85,1,4,1,1
+Kajiado,86,2,16,2,2
+Kajiado,87,1,6,1,1
+Kajiado,89,3,28,3,3
+Kajiado,92,1,7,1,1
+Kajiado,93,2,20,2,2
+Kajiado,94,1,4,1,1
+Kajiado,95,1,9,1,1
+Kajiado,96,1,5,1,1
+Kajiado,97,3,23,3,3
+Kajiado,98,5,45,5,5
+Kakamega,0,6,1,4,4
+Kakamega,1,9,7,8,8
+Kakamega,2,9,26,9,9
+Kakamega,3,6,4,4,4
+Kakamega,4,5,2,2,2
+Kakamega,5,5,45,5,5
+Kakamega,6,6,29,6,6
+Kakamega,7,2,20,2,2
+Kakamega,8,3,4,3,3
+Kakamega,9,2,18,2,2
+Kakamega,10,4,10,4,4
+Kakamega,11,2,2,2,2
+Kakamega,12,9,35,9,9
+Kakamega,13,7,20,7,7
+Kakamega,14,4,8,4,4
+Kakamega,15,5,7,2,2
+Kakamega,16,4,16,4,4
+Kakamega,17,11,38,9,9
+Kakamega,18,4,4,4,4
+Kakamega,19,9,44,8,8
+Kakamega,20,5,50,5,5
+Kakamega,21,9,9,8,8
+Kakamega,22,4,8,3,3
+Kakamega,23,2,5,2,2
+Kakamega,24,2,18,2,2
+Kakamega,25,7,19,7,7
+Kakamega,26,2,8,2,2
+Kakamega,27,13,56,12,12
+Kakamega,28,4,18,4,4
+Kakamega,29,10,27,9,9
+Kakamega,30,2,11,2,2
+Kakamega,31,10,47,10,10
+Kakamega,32,2,14,2,2
+Kakamega,33,2,16,2,2
+Kakamega,34,2,10,2,2
+Kakamega,35,2,0,2,2
+Kakamega,36,8,20,7,8
+Kakamega,37,11,38,10,10
+Kakamega,38,10,43,10,10
+Kakamega,39,5,45,5,5
+Kakamega,40,6,18,6,6
+Kakamega,41,9,35,9,9
+Kakamega,42,5,6,2,2
+Kakamega,43,6,10,4,4
+Kakamega,44,3,4,2,2
+Kakamega,45,10,41,9,9
+Kakamega,46,4,14,4,4
+Kakamega,47,2,17,2,2
+Kakamega,48,2,10,2,2
+Kakamega,49,6,18,6,6
+Kakamega,50,4,5,4,4
+Kakamega,51,12,45,10,10
+Kakamega,52,3,5,2,2
+Kakamega,53,2,10,2,2
+Kakamega,54,12,53,10,10
+Kakamega,55,8,14,7,8
+Kakamega,56,2,16,2,2
+Kakamega,57,12,31,10,10
+Kakamega,58,5,45,5,5
+Kakamega,59,2,6,2,2
+Kakamega,60,2,14,2,2
+Kakamega,61,2,0,2,2
+Kakamega,62,5,13,5,5
+Kakamega,63,8,17,7,8
+Kakamega,64,1,3,1,1
+Kakamega,65,11,50,10,10
+Kakamega,66,4,4,4,4
+Kakamega,67,6,4,4,4
+Kakamega,68,4,4,4,4
+Kakamega,69,2,16,2,2
+Kakamega,70,4,16,4,4
+Kakamega,71,2,15,2,2
+Kakamega,72,9,26,8,8
+Kakamega,73,6,20,6,6
+Kakamega,74,11,36,10,10
+Kakamega,75,5,1,2,3
+Kakamega,76,4,8,4,4
+Kakamega,77,6,12,4,4
+Kakamega,78,4,14,4,4
+Kakamega,79,4,2,3,3
+Kakamega,80,6,16,4,4
+Kakamega,81,5,40,5,5
+Kakamega,82,2,16,2,2
+Kakamega,83,12,53,10,10
+Kakamega,84,12,72,10,10
+Kakamega,85,4,0,3,3
+Kakamega,86,10,49,10,10
+Kakamega,87,10,46,9,9
+Kakamega,88,2,6,2,2
+Kakamega,89,11,44,10,10
+Kakamega,90,4,3,4,4
+Kakamega,91,9,36,8,8
+Kakamega,92,2,5,2,2
+Kakamega,93,11,50,11,11
+Kakamega,94,2,15,2,2
+Kakamega,95,6,29,6,6
+Kakamega,96,2,14,2,2
+Kakamega,98,2,18,2,2
+Kakamega,99,4,8,4,4
+Kericho,3,1,8,1,1
+Kericho,4,5,22,5,5
+Kericho,7,1,6,1,1
+Kericho,8,1,10,1,1
+Kericho,11,5,40,5,5
+Kericho,12,1,8,1,1
+Kericho,13,3,17,3,3
+Kericho,15,5,35,5,5
+Kericho,18,2,10,2,2
+Kericho,19,1,10,1,1
+Kericho,21,3,10,3,3
+Kericho,24,3,18,3,3
+Kericho,25,3,18,3,3
+Kericho,26,5,31,5,5
+Kericho,30,5,20,5,5
+Kericho,37,5,37,5,5
+Kericho,40,1,10,1,1
+Kericho,43,3,9,3,3
+Kericho,44,1,7,1,1
+Kericho,45,1,6,1,1
+Kericho,46,5,35,5,5
+Kericho,47,5,40,5,5
+Kericho,48,1,6,1,1
+Kericho,49,1,3,1,1
+Kericho,51,5,35,5,5
+Kericho,53,1,10,1,1
+Kericho,56,1,3,1,1
+Kericho,57,1,6,1,1
+Kericho,58,1,10,1,1
+Kericho,59,1,6,1,1
+Kericho,60,3,14,3,3
+Kericho,64,5,20,5,5
+Kericho,65,1,8,1,1
+Kericho,66,1,10,1,1
+Kericho,68,6,38,6,6
+Kericho,71,1,9,1,1
+Kericho,72,5,38,5,5
+Kericho,73,1,5,1,1
+Kericho,74,3,12,3,3
+Kericho,75,1,4,1,1
+Kericho,76,2,10,2,2
+Kericho,81,5,29,5,5
+Kericho,82,1,9,1,1
+Kericho,83,1,9,1,1
+Kericho,85,2,11,2,2
+Kericho,87,5,36,5,5
+Kericho,89,5,40,5,5
+Kericho,95,3,9,3,3
+Kiambu,0,20,6,17,17
+Kiambu,1,4,2,4,4
+Kiambu,2,15,15,6,8
+Kiambu,3,2,0,0,1
+Kiambu,4,12,16,4,4
+Kiambu,5,14,16,7,7
+Kiambu,6,7,15,5,5
+Kiambu,7,8,11,6,6
+Kiambu,8,11,14,5,5
+Kiambu,9,9,36,9,9
+Kiambu,10,6,0,6,6
+Kiambu,12,10,44,10,10
+Kiambu,13,16,51,16,16
+Kiambu,14,18,25,8,9
+Kiambu,15,11,4,9,11
+Kiambu,16,20,18,17,17
+Kiambu,17,16,41,14,14
+Kiambu,18,11,7,5,5
+Kiambu,20,13,18,9,13
+Kiambu,21,10,36,10,10
+Kiambu,23,8,0,8,8
+Kiambu,24,8,7,6,6
+Kiambu,25,8,19,5,6
+Kiambu,26,16,2,16,16
+Kiambu,27,11,9,9,11
+Kiambu,28,2,0,0,1
+Kiambu,29,4,0,4,4
+Kiambu,30,9,36,9,9
+Kiambu,31,16,45,16,16
+Kiambu,32,19,52,15,19
+Kiambu,33,16,49,16,16
+Kiambu,34,15,9,6,8
+Kiambu,35,8,40,8,8
+Kiambu,36,20,8,17,17
+Kiambu,38,7,0,0,7
+Kiambu,39,22,30,12,15
+Kiambu,40,8,16,8,8
+Kiambu,41,12,11,4,4
+Kiambu,44,6,4,4,6
+Kiambu,45,4,0,4,4
+Kiambu,46,6,10,6,6
+Kiambu,47,13,24,13,13
+Kiambu,48,1,3,1,1
+Kiambu,49,9,45,9,9
+Kiambu,51,16,14,16,16
+Kiambu,52,19,28,19,19
+Kiambu,53,20,29,17,17
+Kiambu,54,22,31,12,22
+Kiambu,55,22,46,12,15
+Kiambu,56,16,65,14,14
+Kiambu,57,19,5,5,19
+Kiambu,58,14,7,7,7
+Kiambu,59,16,39,14,14
+Kiambu,60,6,16,4,6
+Kiambu,61,8,7,5,6
+Kiambu,62,14,8,7,7
+Kiambu,64,22,34,22,22
+Kiambu,65,5,10,4,4
+Kiambu,66,22,52,12,22
+Kiambu,67,2,0,0,1
+Kiambu,69,19,23,5,19
+Kiambu,70,13,6,13,13
+Kiambu,72,13,12,6,13
+Kiambu,73,11,7,5,5
+Kiambu,74,16,24,16,16
+Kiambu,75,6,12,6,6
+Kiambu,76,22,69,22,22
+Kiambu,77,22,63,12,15
+Kiambu,78,4,2,4,4
+Kiambu,79,20,18,17,17
+Kiambu,80,16,53,14,14
+Kiambu,81,7,0,0,7
+Kiambu,82,16,10,16,16
+Kiambu,83,19,0,5,19
+Kiambu,84,6,18,6,6
+Kiambu,85,18,12,8,9
+Kiambu,86,1,1,1,1
+Kiambu,88,1,6,1,1
+Kiambu,89,16,39,14,14
+Kiambu,90,13,6,13,13
+Kiambu,91,14,4,14,14
+Kiambu,92,14,21,7,7
+Kiambu,93,2,0,0,1
+Kiambu,94,19,5,4,15
+Kiambu,95,19,20,4,15
+Kiambu,96,13,30,13,13
+Kiambu,97,11,2,9,11
+Kiambu,99,22,57,22,22
+Kilifi,0,6,35,6,6
+Kilifi,1,5,39,5,5
+Kilifi,5,3,27,3,3
+Kilifi,6,2,14,2,2
+Kilifi,7,4,8,4,4
+Kilifi,8,5,15,5,5
+Kilifi,9,2,12,2,2
+Kilifi,11,2,11,2,2
+Kilifi,13,7,37,7,7
+Kilifi,14,5,15,5,5
+Kilifi,15,2,14,2,2
+Kilifi,16,2,11,2,2
+Kilifi,17,2,16,2,2
+Kilifi,18,5,22,5,5
+Kilifi,19,3,26,3,3
+Kilifi,20,2,6,2,2
+Kilifi,22,1,10,1,1
+Kilifi,23,3,12,3,3
+Kilifi,24,2,14,2,2
+Kilifi,25,5,35,5,5
+Kilifi,26,5,30,5,5
+Kilifi,27,3,25,3,3
+Kilifi,29,5,30,5,5
+Kilifi,30,3,28,3,3
+Kilifi,34,3,23,3,3
+Kilifi,36,1,4,1,1
+Kilifi,37,2,14,2,2
+Kilifi,38,1,4,1,1
+Kilifi,39,7,29,7,7
+Kilifi,40,2,12,2,2
+Kilifi,41,3,25,3,3
+Kilifi,42,1,10,1,1
+Kilifi,45,4,12,4,4
+Kilifi,46,5,50,5,5
+Kilifi,48,5,20,5,5
+Kilifi,49,5,35,5,5
+Kilifi,50,3,27,3,3
+Kilifi,51,6,42,6,6
+Kilifi,53,3,22,3,3
+Kilifi,55,2,14,2,2
+Kilifi,56,3,27,3,3
+Kilifi,57,5,32,5,5
+Kilifi,59,3,22,3,3
+Kilifi,60,7,21,7,7
+Kilifi,61,1,8,1,1
+Kilifi,62,1,10,1,1
+Kilifi,64,3,26,3,3
+Kilifi,65,1,2,1,1
+Kilifi,67,4,20,4,4
+Kilifi,69,3,24,3,3
+Kilifi,70,3,26,3,3
+Kilifi,72,5,50,5,5
+Kilifi,73,5,35,5,5
+Kilifi,74,3,24,3,3
+Kilifi,76,4,28,4,4
+Kilifi,77,2,12,2,2
+Kilifi,79,4,20,4,4
+Kilifi,83,5,25,5,5
+Kilifi,85,2,10,2,2
+Kilifi,86,5,10,5,5
+Kilifi,87,5,42,5,5
+Kilifi,88,5,30,5,5
+Kilifi,90,4,8,4,4
+Kilifi,92,2,16,2,2
+Kilifi,93,2,1,2,2
+Kilifi,96,1,6,1,1
+Kilifi,97,4,28,4,4
+Kilifi,98,4,24,4,4
+Kilifi,99,5,25,5,5
+Kirinyaga,0,2,16,2,2
+Kirinyaga,1,1,6,1,1
+Kirinyaga,2,1,5,1,1
+Kirinyaga,3,2,10,2,2
+Kirinyaga,5,1,4,1,1
+Kirinyaga,7,2,20,2,2
+Kirinyaga,11,1,4,1,1
+Kirinyaga,13,2,16,2,2
+Kirinyaga,16,1,5,1,1
+Kirinyaga,17,1,1,1,1
+Kirinyaga,18,2,14,2,2
+Kirinyaga,19,2,16,2,2
+Kirinyaga,20,1,4,1,1
+Kirinyaga,22,4,38,4,4
+Kirinyaga,25,1,7,1,1
+Kirinyaga,26,1,3,1,1
+Kirinyaga,27,2,12,2,2
+Kirinyaga,28,2,12,2,2
+Kirinyaga,30,2,14,2,2
+Kirinyaga,31,4,34,4,4
+Kirinyaga,32,1,6,1,1
+Kirinyaga,34,1,3,1,1
+Kirinyaga,35,1,6,1,1
+Kirinyaga,36,4,32,4,4
+Kirinyaga,39,3,21,3,3
+Kirinyaga,40,4,38,4,4
+Kirinyaga,41,3,30,3,3
+Kirinyaga,42,1,6,1,1
+Kirinyaga,43,1,5,1,1
+Kirinyaga,46,1,7,1,1
+Kirinyaga,48,1,5,1,1
+Kirinyaga,49,1,3,1,1
+Kirinyaga,50,1,6,1,1
+Kirinyaga,52,2,16,2,2
+Kirinyaga,55,1,6,1,1
+Kirinyaga,56,1,6,1,1
+Kirinyaga,58,1,7,1,1
+Kirinyaga,59,2,16,2,2
+Kirinyaga,63,2,14,2,2
+Kirinyaga,68,1,4,1,1
+Kirinyaga,71,2,12,2,2
+Kirinyaga,72,2,10,2,2
+Kirinyaga,73,1,6,1,1
+Kirinyaga,76,1,8,1,1
+Kirinyaga,77,1,4,1,1
+Kirinyaga,79,1,3,1,1
+Kirinyaga,80,3,24,3,3
+Kirinyaga,82,1,7,1,1
+Kirinyaga,84,3,27,3,3
+Kirinyaga,87,2,8,2,2
+Kirinyaga,90,1,5,1,1
+Kirinyaga,91,1,4,1,1
+Kirinyaga,92,4,34,4,4
+Kirinyaga,93,1,6,1,1
+Kirinyaga,98,2,14,2,2
+Kirinyaga,99,1,6,1,1
+Kisii,0,7,29,7,7
+Kisii,2,2,10,2,2
+Kisii,3,9,45,9,9
+Kisii,4,4,27,4,4
+Kisii,5,2,5,2,2
+Kisii,6,2,9,2,2
+Kisii,7,10,73,10,10
+Kisii,8,2,14,2,2
+Kisii,10,10,85,10,10
+Kisii,11,6,34,6,6
+Kisii,12,9,43,9,9
+Kisii,13,6,27,6,6
+Kisii,14,4,24,4,4
+Kisii,15,3,7,3,3
+Kisii,17,2,7,2,2
+Kisii,18,6,45,6,6
+Kisii,19,2,7,2,2
+Kisii,20,6,34,6,6
+Kisii,21,7,41,7,7
+Kisii,22,1,5,1,1
+Kisii,24,6,7,5,5
+Kisii,25,6,12,6,6
+Kisii,26,2,12,2,2
+Kisii,27,6,33,6,6
+Kisii,28,6,21,6,6
+Kisii,29,7,30,7,7
+Kisii,30,6,24,6,6
+Kisii,31,3,3,3,3
+Kisii,32,12,46,12,12
+Kisii,33,1,1,1,1
+Kisii,34,4,27,4,4
+Kisii,35,6,36,6,6
+Kisii,36,7,40,7,7
+Kisii,37,4,26,4,4
+Kisii,38,6,8,5,5
+Kisii,39,1,1,1,1
+Kisii,40,7,35,7,7
+Kisii,41,7,31,7,7
+Kisii,44,7,42,7,7
+Kisii,45,12,47,12,12
+Kisii,46,7,47,7,7
+Kisii,47,10,74,10,10
+Kisii,48,6,27,6,6
+Kisii,49,10,78,10,10
+Kisii,50,7,31,7,7
+Kisii,51,1,2,1,1
+Kisii,52,7,32,7,7
+Kisii,53,6,22,6,6
+Kisii,54,6,42,6,6
+Kisii,55,6,21,6,6
+Kisii,56,10,36,9,9
+Kisii,57,5,26,5,5
+Kisii,58,9,63,9,9
+Kisii,59,2,6,2,2
+Kisii,60,6,21,6,6
+Kisii,61,6,24,6,6
+Kisii,62,6,9,6,6
+Kisii,63,3,5,3,3
+Kisii,64,4,22,4,4
+Kisii,65,6,12,5,5
+Kisii,66,4,21,3,3
+Kisii,67,2,12,2,2
+Kisii,68,1,0,1,1
+Kisii,69,9,45,9,9
+Kisii,71,6,42,6,6
+Kisii,72,6,30,6,6
+Kisii,73,7,19,7,7
+Kisii,74,8,56,8,8
+Kisii,75,4,23,4,4
+Kisii,76,2,10,2,2
+Kisii,77,1,2,1,1
+Kisii,79,8,54,8,8
+Kisii,80,12,48,12,12
+Kisii,81,2,16,2,2
+Kisii,82,5,8,5,5
+Kisii,83,12,50,12,12
+Kisii,84,1,2,1,1
+Kisii,86,10,75,10,10
+Kisii,87,1,0,1,1
+Kisii,88,6,24,6,6
+Kisii,89,9,42,9,9
+Kisii,90,4,26,4,4
+Kisii,91,9,63,9,9
+Kisii,92,3,6,3,3
+Kisii,93,6,30,6,6
+Kisii,94,7,29,7,7
+Kisii,95,5,18,5,5
+Kisii,96,2,18,2,2
+Kisii,97,5,11,5,5
+Kisii,98,9,54,9,9
+Kisii,99,6,23,6,6
+Kisumu,0,8,32,6,6
+Kisumu,5,22,139,22,22
+Kisumu,9,3,15,3,3
+Kisumu,14,22,146,22,22
+Kisumu,16,4,23,4,4
+Kisumu,19,4,32,4,4
+Kisumu,20,12,65,12,12
+Kisumu,24,12,65,12,12
+Kisumu,25,3,13,3,3
+Kisumu,27,3,11,3,3
+Kisumu,28,8,39,7,7
+Kisumu,30,8,38,7,7
+Kisumu,33,12,55,12,12
+Kisumu,34,8,49,7,7
+Kisumu,39,3,13,3,3
+Kisumu,40,3,12,3,3
+Kisumu,41,8,45,7,7
+Kisumu,42,9,34,9,9
+Kisumu,43,22,117,22,22
+Kisumu,48,8,47,7,7
+Kisumu,49,3,9,3,3
+Kisumu,50,8,46,7,7
+Kisumu,51,12,57,12,12
+Kisumu,52,8,42,7,7
+Kisumu,53,8,43,7,7
+Kisumu,54,12,77,12,12
+Kisumu,55,4,39,4,4
+Kisumu,57,8,44,7,7
+Kisumu,58,12,36,12,12
+Kisumu,59,22,153,22,22
+Kisumu,60,8,39,7,7
+Kisumu,61,9,56,9,9
+Kisumu,63,8,43,7,7
+Kisumu,65,8,52,7,7
+Kisumu,67,3,6,3,3
+Kisumu,68,8,36,7,7
+Kisumu,69,8,41,7,7
+Kisumu,70,8,48,6,6
+Kisumu,72,4,29,4,4
+Kisumu,75,8,48,6,6
+Kisumu,79,12,34,12,12
+Kisumu,80,12,54,12,12
+Kisumu,81,3,8,3,3
+Kisumu,82,12,72,12,12
+Kisumu,85,12,44,12,12
+Kisumu,87,8,45,7,7
+Kisumu,91,3,6,3,3
+Kisumu,95,22,124,22,22
+Kisumu,96,3,12,3,3
+Kisumu,98,3,12,3,3
+Kitui,0,12,106,12,12
+Kitui,1,12,89,11,11
+Kitui,2,5,22,5,5
+Kitui,3,1,6,1,1
+Kitui,4,5,19,5,5
+Kitui,6,7,20,3,6
+Kitui,7,7,31,3,6
+Kitui,8,4,32,4,4
+Kitui,9,9,44,8,8
+Kitui,10,1,0,1,1
+Kitui,11,6,8,6,6
+Kitui,12,8,42,6,6
+Kitui,13,5,15,1,4
+Kitui,14,7,25,3,6
+Kitui,15,4,26,4,4
+Kitui,16,3,9,0,3
+Kitui,17,4,20,4,4
+Kitui,18,12,63,11,11
+Kitui,19,9,31,8,8
+Kitui,20,12,106,12,12
+Kitui,21,3,0,3,3
+Kitui,22,3,3,0,3
+Kitui,23,6,21,1,5
+Kitui,24,1,1,1,1
+Kitui,25,8,36,8,8
+Kitui,26,2,10,2,2
+Kitui,27,3,6,3,3
+Kitui,28,5,20,5,5
+Kitui,30,5,20,4,4
+Kitui,31,12,75,11,11
+Kitui,33,1,1,1,1
+Kitui,34,3,3,0,3
+Kitui,35,1,3,1,1
+Kitui,36,8,22,6,6
+Kitui,37,7,33,7,7
+Kitui,38,12,89,11,11
+Kitui,39,5,25,5,5
+Kitui,40,1,2,1,1
+Kitui,41,2,3,2,2
+Kitui,42,9,39,9,9
+Kitui,43,3,8,2,2
+Kitui,45,8,33,6,6
+Kitui,47,5,19,4,4
+Kitui,48,6,18,6,6
+Kitui,49,8,52,8,8
+Kitui,50,4,28,4,4
+Kitui,51,5,8,1,4
+Kitui,52,12,65,11,11
+Kitui,53,7,44,7,7
+Kitui,54,5,11,5,5
+Kitui,55,3,6,3,3
+Kitui,56,12,74,11,11
+Kitui,57,5,13,1,4
+Kitui,58,8,41,8,8
+Kitui,59,8,32,8,8
+Kitui,60,1,4,1,1
+Kitui,61,8,40,8,8
+Kitui,63,1,2,1,1
+Kitui,64,5,20,5,5
+Kitui,65,8,27,6,6
+Kitui,66,1,2,1,1
+Kitui,67,1,3,1,1
+Kitui,68,5,12,4,4
+Kitui,69,9,25,9,9
+Kitui,70,6,36,6,6
+Kitui,72,6,18,1,5
+Kitui,73,8,26,6,6
+Kitui,74,5,10,1,4
+Kitui,75,6,15,1,5
+Kitui,76,5,6,1,4
+Kitui,78,3,6,3,3
+Kitui,80,3,0,3,3
+Kitui,81,3,9,0,3
+Kitui,82,6,22,1,5
+Kitui,83,6,27,1,5
+Kitui,84,9,43,8,8
+Kitui,85,5,14,1,4
+Kitui,86,8,44,8,8
+Kitui,87,2,8,2,2
+Kitui,89,8,30,6,6
+Kitui,90,3,9,3,3
+Kitui,91,8,18,6,6
+Kitui,92,1,1,1,1
+Kitui,93,3,9,0,3
+Kitui,94,1,0,1,1
+Kitui,95,5,16,5,5
+Kitui,96,6,8,6,6
+Kitui,97,2,13,2,2
+Kitui,98,12,63,11,11
+Kwale,0,1,10,1,1
+Kwale,2,1,10,1,1
+Kwale,3,1,10,1,1
+Kwale,4,1,10,1,1
+Kwale,6,5,50,5,5
+Kwale,7,1,10,1,1
+Kwale,10,1,10,1,1
+Kwale,14,1,10,1,1
+Kwale,18,1,10,1,1
+Kwale,19,1,10,1,1
+Kwale,20,5,50,5,5
+Kwale,23,1,10,1,1
+Kwale,24,1,10,1,1
+Kwale,29,1,10,1,1
+Kwale,30,1,10,1,1
+Kwale,31,1,10,1,1
+Kwale,37,1,10,1,1
+Kwale,39,1,10,1,1
+Kwale,41,5,50,5,5
+Kwale,42,1,10,1,1
+Kwale,46,1,10,1,1
+Kwale,49,5,50,5,5
+Kwale,50,1,10,1,1
+Kwale,52,5,50,5,5
+Kwale,55,5,50,5,5
+Kwale,62,1,10,1,1
+Kwale,63,1,10,1,1
+Kwale,66,1,10,1,1
+Kwale,70,1,10,1,1
+Kwale,80,5,50,5,5
+Kwale,81,5,50,5,5
+Kwale,83,1,10,1,1
+Kwale,89,5,50,5,5
+Kwale,90,1,10,1,1
+Kwale,92,1,10,1,1
+Kwale,96,1,10,1,1
+Kwale,97,5,50,5,5
+Kwale,98,1,10,1,1
+Lamu,4,1,10,1,1
+Lamu,5,1,10,1,1
+Lamu,6,1,10,1,1
+Lamu,16,1,10,1,1
+Lamu,17,1,10,1,1
+Lamu,28,1,10,1,1
+Lamu,34,1,10,1,1
+Lamu,37,1,10,1,1
+Lamu,49,1,10,1,1
+Lamu,51,1,10,1,1
+Lamu,58,1,10,1,1
+Lamu,94,1,10,1,1
+Machakos,0,5,30,5,5
+Machakos,1,13,20,0,9
+Machakos,2,14,13,11,11
+Machakos,3,5,21,5,5
+Machakos,4,5,30,5,5
+Machakos,5,14,21,11,11
+Machakos,6,16,40,16,16
+Machakos,8,13,5,0,0
+Machakos,9,5,16,5,5
+Machakos,10,21,132,21,21
+Machakos,11,5,4,5,5
+Machakos,12,5,10,5,5
+Machakos,13,5,35,5,5
+Machakos,14,13,15,0,0
+Machakos,16,5,19,5,5
+Machakos,17,16,25,16,16
+Machakos,19,14,33,11,11
+Machakos,20,2,5,2,2
+Machakos,21,2,10,2,2
+Machakos,22,5,30,5,5
+Machakos,23,5,25,5,5
+Machakos,24,3,9,3,3
+Machakos,25,14,38,5,5
+Machakos,26,9,46,9,9
+Machakos,27,15,14,10,10
+Machakos,28,13,10,0,0
+Machakos,29,4,8,4,4
+Machakos,30,15,29,15,15
+Machakos,31,2,6,2,2
+Machakos,32,14,31,8,8
+Machakos,33,2,12,2,2
+Machakos,34,14,29,8,8
+Machakos,36,5,30,5,5
+Machakos,37,21,73,21,21
+Machakos,38,9,7,9,9
+Machakos,39,5,45,5,5
+Machakos,40,15,18,10,10
+Machakos,41,17,22,11,11
+Machakos,42,16,21,16,16
+Machakos,43,15,30,15,15
+Machakos,44,14,19,8,8
+Machakos,45,2,9,2,2
+Machakos,46,13,5,0,0
+Machakos,47,12,60,12,12
+Machakos,48,14,10,11,11
+Machakos,49,16,48,16,16
+Machakos,50,12,60,12,12
+Machakos,53,13,22,0,9
+Machakos,55,5,15,5,5
+Machakos,56,16,19,1,8
+Machakos,57,15,12,10,10
+Machakos,58,4,0,0,4
+Machakos,59,15,46,15,15
+Machakos,60,5,20,5,5
+Machakos,61,14,18,11,11
+Machakos,62,17,48,11,11
+Machakos,63,5,9,5,5
+Machakos,64,5,30,5,5
+Machakos,65,5,45,5,5
+Machakos,66,5,25,5,5
+Machakos,67,5,30,5,5
+Machakos,68,2,2,2,2
+Machakos,69,2,10,2,2
+Machakos,70,16,96,16,16
+Machakos,71,15,13,10,10
+Machakos,72,5,25,5,5
+Machakos,73,5,25,5,5
+Machakos,74,5,25,5,5
+Machakos,75,5,30,5,5
+Machakos,76,14,28,11,11
+Machakos,77,4,0,0,4
+Machakos,78,13,10,0,0
+Machakos,79,15,26,15,15
+Machakos,80,4,4,0,4
+Machakos,81,14,29,11,11
+Machakos,82,2,3,2,2
+Machakos,83,15,32,10,10
+Machakos,84,3,18,3,3
+Machakos,85,15,54,15,15
+Machakos,86,2,10,2,2
+Machakos,87,2,14,2,2
+Machakos,88,7,0,7,7
+Machakos,89,4,8,0,4
+Machakos,90,2,9,2,2
+Machakos,91,5,9,5,5
+Machakos,92,3,18,3,3
+Machakos,93,17,48,8,8
+Machakos,94,5,30,5,5
+Machakos,95,16,20,16,16
+Machakos,96,16,23,1,8
+Machakos,98,5,17,5,5
+Machakos,99,4,18,4,4
+Makueni,0,1,6,1,1
+Makueni,1,4,32,4,4
+Makueni,2,2,12,2,2
+Makueni,3,4,26,4,4
+Makueni,4,4,36,4,4
+Makueni,5,1,9,1,1
+Makueni,7,2,14,2,2
+Makueni,11,1,5,1,1
+Makueni,12,2,14,2,2
+Makueni,13,2,18,2,2
+Makueni,14,2,10,2,2
+Makueni,16,2,14,2,2
+Makueni,17,4,20,4,4
+Makueni,18,3,17,3,3
+Makueni,19,4,18,4,4
+Makueni,22,2,14,2,2
+Makueni,23,2,16,2,2
+Makueni,25,2,12,2,2
+Makueni,26,4,30,4,4
+Makueni,27,3,20,3,3
+Makueni,28,4,14,4,4
+Makueni,29,8,43,6,8
+Makueni,30,1,4,1,1
+Makueni,31,2,8,2,2
+Makueni,32,4,30,4,4
+Makueni,33,4,22,4,4
+Makueni,34,2,14,2,2
+Makueni,35,4,18,4,4
+Makueni,36,4,30,4,4
+Makueni,38,6,43,6,6
+Makueni,40,8,33,6,8
+Makueni,41,4,28,4,4
+Makueni,42,1,6,1,1
+Makueni,43,6,36,6,6
+Makueni,44,2,12,2,2
+Makueni,45,4,18,4,4
+Makueni,47,4,26,4,4
+Makueni,48,4,36,4,4
+Makueni,49,2,14,2,2
+Makueni,50,4,32,4,4
+Makueni,52,1,8,1,1
+Makueni,53,6,34,6,6
+Makueni,55,4,24,4,4
+Makueni,56,2,16,2,2
+Makueni,57,3,20,3,3
+Makueni,58,2,16,2,2
+Makueni,59,6,39,6,6
+Makueni,60,4,28,4,4
+Makueni,61,8,43,6,8
+Makueni,62,2,14,2,2
+Makueni,64,3,21,3,3
+Makueni,65,4,28,4,4
+Makueni,66,4,14,4,4
+Makueni,67,2,10,2,2
+Makueni,68,4,24,4,4
+Makueni,70,2,12,2,2
+Makueni,71,4,40,4,4
+Makueni,72,4,24,4,4
+Makueni,73,8,43,6,8
+Makueni,74,4,32,4,4
+Makueni,75,2,14,2,2
+Makueni,76,2,18,2,2
+Makueni,78,4,20,4,4
+Makueni,79,2,14,2,2
+Makueni,80,2,16,2,2
+Makueni,81,4,22,4,4
+Makueni,82,2,12,2,2
+Makueni,83,4,18,4,4
+Makueni,85,8,40,6,8
+Makueni,86,4,24,4,4
+Makueni,87,4,23,4,4
+Makueni,88,6,44,6,6
+Makueni,89,1,8,1,1
+Makueni,90,6,44,6,6
+Makueni,91,2,12,2,2
+Makueni,92,4,24,4,4
+Makueni,93,2,10,2,2
+Makueni,94,2,10,2,2
+Makueni,95,2,12,2,2
+Makueni,96,4,32,4,4
+Makueni,98,4,18,4,4
+Makueni,99,2,18,2,2
+Mandera,9,2,18,2,2
+Mandera,19,2,16,2,2
+Mandera,21,2,14,2,2
+Mandera,32,2,14,2,2
+Mandera,34,2,20,2,2
+Mandera,52,2,18,2,2
+Mandera,63,2,20,2,2
+Mandera,75,2,12,2,2
+Marsabit,12,2,20,2,2
+Marsabit,14,1,10,1,1
+Marsabit,16,2,20,2,2
+Marsabit,18,1,10,1,1
+Marsabit,19,2,20,2,2
+Marsabit,21,2,20,2,2
+Marsabit,24,2,20,2,2
+Marsabit,26,1,10,1,1
+Marsabit,27,2,20,2,2
+Marsabit,28,2,20,2,2
+Marsabit,31,2,20,2,2
+Marsabit,34,2,20,2,2
+Marsabit,35,2,20,2,2
+Marsabit,37,2,20,2,2
+Marsabit,40,2,20,2,2
+Marsabit,41,2,20,2,2
+Marsabit,43,2,20,2,2
+Marsabit,45,1,10,1,1
+Marsabit,46,1,10,1,1
+Marsabit,48,1,10,1,1
+Marsabit,49,1,10,1,1
+Marsabit,55,2,20,2,2
+Marsabit,57,1,10,1,1
+Marsabit,60,2,20,2,2
+Marsabit,62,1,10,1,1
+Marsabit,63,1,10,1,1
+Marsabit,64,1,10,1,1
+Marsabit,65,2,20,2,2
+Marsabit,66,1,10,1,1
+Marsabit,68,2,20,2,2
+Marsabit,70,1,10,1,1
+Marsabit,71,2,20,2,2
+Marsabit,72,2,20,2,2
+Marsabit,74,1,10,1,1
+Marsabit,75,1,10,1,1
+Marsabit,77,2,20,2,2
+Marsabit,90,2,20,2,2
+Marsabit,92,1,10,1,1
+Marsabit,97,2,20,2,2
+Marsabit,98,2,20,2,2
+Marsabit,99,2,20,2,2
+Meru,0,12,86,12,12
+Meru,1,3,5,3,3
+Meru,2,14,48,8,13
+Meru,3,11,36,7,9
+Meru,4,7,0,7,7
+Meru,5,6,24,6,6
+Meru,6,6,48,6,6
+Meru,7,20,143,20,20
+Meru,8,7,9,6,6
+Meru,9,5,31,5,5
+Meru,10,6,10,6,6
+Meru,11,15,52,9,11
+Meru,12,6,10,6,6
+Meru,13,5,31,5,5
+Meru,14,11,45,7,9
+Meru,15,2,3,2,2
+Meru,16,17,50,13,13
+Meru,17,7,6,5,5
+Meru,18,22,125,22,22
+Meru,19,5,21,5,5
+Meru,20,14,13,8,13
+Meru,21,13,56,13,13
+Meru,22,5,25,5,5
+Meru,23,7,15,7,7
+Meru,24,5,25,5,5
+Meru,25,3,6,3,3
+Meru,26,7,15,7,7
+Meru,27,11,50,7,9
+Meru,28,9,30,6,6
+Meru,29,9,27,9,9
+Meru,30,6,24,6,6
+Meru,31,11,29,7,9
+Meru,32,20,92,20,20
+Meru,33,14,27,8,13
+Meru,34,17,46,17,17
+Meru,35,12,60,12,12
+Meru,36,7,11,7,7
+Meru,37,5,30,5,5
+Meru,38,3,8,3,3
+Meru,39,3,6,0,3
+Meru,40,8,34,8,8
+Meru,41,11,35,7,9
+Meru,42,6,36,6,6
+Meru,43,5,15,5,5
+Meru,44,6,30,6,6
+Meru,45,14,26,8,13
+Meru,46,20,87,18,18
+Meru,47,5,35,5,5
+Meru,48,6,22,6,6
+Meru,49,8,26,5,6
+Meru,50,3,2,1,3
+Meru,51,7,0,7,7
+Meru,52,9,41,9,9
+Meru,53,22,118,22,22
+Meru,54,6,30,6,6
+Meru,55,7,0,7,7
+Meru,56,6,8,6,6
+Meru,57,12,31,8,8
+Meru,58,22,130,22,22
+Meru,59,20,120,20,20
+Meru,60,11,28,7,9
+Meru,61,8,29,5,6
+Meru,62,9,33,6,6
+Meru,63,14,38,8,13
+Meru,64,5,22,5,5
+Meru,65,7,0,7,7
+Meru,66,3,17,3,3
+Meru,67,20,112,20,20
+Meru,68,20,110,20,20
+Meru,69,15,38,9,11
+Meru,70,13,56,13,13
+Meru,71,20,153,20,20
+Meru,72,20,118,18,18
+Meru,73,13,54,13,13
+Meru,74,20,90,20,20
+Meru,75,9,37,9,9
+Meru,76,3,7,1,3
+Meru,77,3,9,0,3
+Meru,78,3,5,1,3
+Meru,79,6,7,6,6
+Meru,80,7,3,5,5
+Meru,81,12,20,8,8
+Meru,82,3,11,0,3
+Meru,83,1,4,1,1
+Meru,84,11,31,9,9
+Meru,85,5,10,5,5
+Meru,86,17,26,13,13
+Meru,87,3,6,1,3
+Meru,88,11,36,7,9
+Meru,89,7,13,7,7
+Meru,90,8,34,8,8
+Meru,91,6,41,6,6
+Meru,92,20,109,20,20
+Meru,93,2,1,2,2
+Meru,94,7,3,5,5
+Meru,95,20,100,18,18
+Meru,96,7,6,5,5
+Meru,97,9,57,9,9
+Meru,98,5,20,5,5
+Meru,99,6,0,6,6
+Migori,0,3,3,3,3
+Migori,1,6,50,6,6
+Migori,2,1,7,1,1
+Migori,3,3,8,1,3
+Migori,4,1,7,1,1
+Migori,5,2,16,2,2
+Migori,9,1,0,0,1
+Migori,10,3,0,0,0
+Migori,11,14,31,14,14
+Migori,12,3,12,3,3
+Migori,13,6,6,1,6
+Migori,14,5,5,0,0
+Migori,15,6,5,1,6
+Migori,16,2,12,2,2
+Migori,17,3,15,3,3
+Migori,19,5,0,5,5
+Migori,21,5,0,0,0
+Migori,22,6,2,1,6
+Migori,23,1,6,1,1
+Migori,24,3,3,0,0
+Migori,25,3,3,3,3
+Migori,27,3,3,3,3
+Migori,28,10,22,10,10
+Migori,29,5,5,0,0
+Migori,30,3,12,3,3
+Migori,31,1,8,1,1
+Migori,32,2,7,2,2
+Migori,33,6,5,1,6
+Migori,34,6,38,6,6
+Migori,35,4,10,4,4
+Migori,36,13,81,10,13
+Migori,37,1,2,0,1
+Migori,38,3,3,0,0
+Migori,39,11,65,10,10
+Migori,40,10,26,10,10
+Migori,41,3,12,1,3
+Migori,42,5,0,0,0
+Migori,43,6,10,1,6
+Migori,44,4,7,4,4
+Migori,45,3,12,1,3
+Migori,46,4,25,4,4
+Migori,47,2,18,2,2
+Migori,48,1,2,0,1
+Migori,49,3,3,0,0
+Migori,50,12,38,9,9
+Migori,51,3,9,3,3
+Migori,52,5,5,0,0
+Migori,53,1,6,1,1
+Migori,54,3,3,3,3
+Migori,57,1,1,1,1
+Migori,58,4,11,2,2
+Migori,60,4,20,4,4
+Migori,62,1,2,0,1
+Migori,63,14,26,11,11
+Migori,64,3,3,0,0
+Migori,65,14,35,11,11
+Migori,66,5,5,0,0
+Migori,68,6,4,1,6
+Migori,69,3,10,1,3
+Migori,70,5,5,0,0
+Migori,71,1,1,0,1
+Migori,72,4,25,4,4
+Migori,73,1,4,1,1
+Migori,74,1,5,1,1
+Migori,75,5,0,5,5
+Migori,76,3,6,0,0
+Migori,77,1,7,1,1
+Migori,78,12,40,9,9
+Migori,79,14,36,11,11
+Migori,80,5,0,0,0
+Migori,82,3,15,1,3
+Migori,83,3,3,3,3
+Migori,84,2,13,2,2
+Migori,85,4,17,4,4
+Migori,87,4,11,2,2
+Migori,88,4,29,4,4
+Migori,89,1,0,1,1
+Migori,90,6,5,1,6
+Migori,91,6,32,6,6
+Migori,92,5,5,0,0
+Migori,93,6,10,1,6
+Migori,94,6,5,1,6
+Migori,96,2,12,2,2
+Migori,97,3,3,3,3
+Migori,98,10,25,10,10
+Migori,99,5,0,0,0
+Mombasa,1,4,20,4,4
+Mombasa,2,2,10,2,2
+Mombasa,8,2,7,2,2
+Mombasa,10,2,7,2,2
+Mombasa,12,2,8,2,2
+Mombasa,13,6,38,6,6
+Mombasa,14,8,57,8,8
+Mombasa,15,8,51,8,8
+Mombasa,17,6,46,6,6
+Mombasa,18,2,8,2,2
+Mombasa,19,2,12,2,2
+Mombasa,20,4,20,4,4
+Mombasa,24,2,8,2,2
+Mombasa,27,2,6,2,2
+Mombasa,28,4,20,4,4
+Mombasa,29,6,44,6,6
+Mombasa,33,4,30,4,4
+Mombasa,36,2,6,2,2
+Mombasa,38,2,8,2,2
+Mombasa,42,4,22,4,4
+Mombasa,44,2,2,2,2
+Mombasa,46,6,45,6,6
+Mombasa,48,3,18,3,3
+Mombasa,51,2,13,2,2
+Mombasa,55,4,26,4,4
+Mombasa,56,3,24,3,3
+Mombasa,57,6,36,6,6
+Mombasa,59,2,2,2,2
+Mombasa,61,4,35,4,4
+Mombasa,62,3,9,3,3
+Mombasa,63,8,49,8,8
+Mombasa,64,8,58,8,8
+Mombasa,68,2,6,2,2
+Mombasa,74,4,37,4,4
+Mombasa,76,4,37,4,4
+Mombasa,77,4,22,4,4
+Mombasa,78,8,56,8,8
+Mombasa,81,2,6,2,2
+Mombasa,82,8,48,8,8
+Mombasa,87,3,21,3,3
+Mombasa,91,3,15,3,3
+Mombasa,95,4,22,4,4
+Mombasa,98,8,57,8,8
+Murang'a,0,4,26,3,4
+Murang'a,1,4,36,4,4
+Murang'a,2,2,14,2,2
+Murang'a,3,4,20,2,4
+Murang'a,4,5,39,5,5
+Murang'a,5,6,48,6,6
+Murang'a,6,1,7,1,1
+Murang'a,7,1,8,1,1
+Murang'a,8,2,14,2,2
+Murang'a,9,4,22,3,4
+Murang'a,10,4,22,4,4
+Murang'a,11,2,4,1,1
+Murang'a,12,2,16,2,2
+Murang'a,13,2,12,2,2
+Murang'a,14,3,21,3,3
+Murang'a,15,2,15,1,2
+Murang'a,16,3,17,3,3
+Murang'a,19,2,12,2,2
+Murang'a,21,5,32,5,5
+Murang'a,22,2,17,1,2
+Murang'a,23,4,24,3,4
+Murang'a,24,1,7,1,1
+Murang'a,25,3,15,3,3
+Murang'a,26,5,32,5,5
+Murang'a,27,3,14,3,3
+Murang'a,28,5,26,5,5
+Murang'a,30,3,22,3,3
+Murang'a,33,2,8,1,1
+Murang'a,34,4,34,4,4
+Murang'a,35,2,12,2,2
+Murang'a,36,3,19,3,3
+Murang'a,37,2,4,1,1
+Murang'a,38,3,14,3,3
+Murang'a,39,4,31,4,4
+Murang'a,40,1,10,1,1
+Murang'a,41,2,16,2,2
+Murang'a,42,3,10,3,3
+Murang'a,43,4,24,3,4
+Murang'a,44,3,20,3,3
+Murang'a,45,4,22,4,4
+Murang'a,46,4,28,4,4
+Murang'a,47,5,33,5,5
+Murang'a,48,2,13,2,2
+Murang'a,49,3,15,3,3
+Murang'a,50,2,18,2,2
+Murang'a,51,2,9,1,2
+Murang'a,52,1,6,1,1
+Murang'a,53,3,17,3,3
+Murang'a,54,3,13,3,3
+Murang'a,55,4,22,4,4
+Murang'a,56,4,32,4,4
+Murang'a,57,2,9,2,2
+Murang'a,58,5,19,5,5
+Murang'a,59,3,17,3,3
+Murang'a,60,3,15,3,3
+Murang'a,61,2,12,2,2
+Murang'a,62,1,5,1,1
+Murang'a,63,3,18,3,3
+Murang'a,64,2,16,2,2
+Murang'a,65,2,10,2,2
+Murang'a,66,6,48,6,6
+Murang'a,67,3,16,3,3
+Murang'a,68,2,12,2,2
+Murang'a,69,6,44,6,6
+Murang'a,70,2,14,2,2
+Murang'a,71,1,8,1,1
+Murang'a,73,4,34,4,4
+Murang'a,74,2,13,2,2
+Murang'a,75,2,15,2,2
+Murang'a,76,2,16,2,2
+Murang'a,77,5,44,5,5
+Murang'a,78,2,17,2,2
+Murang'a,79,5,12,5,5
+Murang'a,80,5,17,5,5
+Murang'a,81,2,11,1,2
+Murang'a,82,2,3,1,1
+Murang'a,83,4,26,4,4
+Murang'a,85,2,8,1,2
+Murang'a,86,2,10,2,2
+Murang'a,87,5,11,5,5
+Murang'a,88,5,20,5,5
+Murang'a,89,2,14,2,2
+Murang'a,90,4,28,4,4
+Murang'a,91,2,15,2,2
+Murang'a,92,6,43,6,6
+Murang'a,93,4,24,2,4
+Murang'a,94,2,10,2,2
+Murang'a,95,2,12,2,2
+Murang'a,97,3,12,3,3
+Murang'a,98,5,30,2,5
+Murang'a,99,4,26,4,4
+Nairobi,1,12,12,2,10
+Nairobi,2,7,38,7,7
+Nairobi,3,11,31,6,10
+Nairobi,4,29,16,16,16
+Nairobi,5,29,33,17,17
+Nairobi,6,12,8,2,10
+Nairobi,7,11,8,7,7
+Nairobi,9,17,28,17,17
+Nairobi,10,7,56,7,7
+Nairobi,11,4,8,2,4
+Nairobi,12,3,10,3,3
+Nairobi,13,12,8,2,10
+Nairobi,14,14,0,0,10
+Nairobi,15,33,0,10,10
+Nairobi,16,9,14,7,7
+Nairobi,17,13,10,5,13
+Nairobi,18,2,0,2,2
+Nairobi,19,10,17,9,9
+Nairobi,20,10,19,9,9
+Nairobi,21,7,35,7,7
+Nairobi,22,2,0,2,2
+Nairobi,23,4,1,1,4
+Nairobi,27,3,15,3,3
+Nairobi,28,3,12,3,3
+Nairobi,29,17,0,17,17
+Nairobi,30,12,34,8,12
+Nairobi,31,2,2,1,2
+Nairobi,32,16,20,9,15
+Nairobi,33,9,3,2,2
+Nairobi,34,3,18,3,3
+Nairobi,36,10,0,0,10
+Nairobi,37,1,0,1,1
+Nairobi,38,11,8,6,6
+Nairobi,39,6,0,0,6
+Nairobi,40,13,15,2,2
+Nairobi,41,12,15,5,5
+Nairobi,42,2,2,1,2
+Nairobi,43,9,14,7,7
+Nairobi,45,28,14,15,15
+Nairobi,46,2,0,0,2
+Nairobi,47,5,0,5,5
+Nairobi,49,13,2,2,2
+Nairobi,51,12,4,2,10
+Nairobi,52,11,0,2,3
+Nairobi,53,11,0,2,3
+Nairobi,54,17,29,17,17
+Nairobi,55,11,34,6,10
+Nairobi,56,12,39,8,12
+Nairobi,57,28,23,15,15
+Nairobi,58,4,6,1,4
+Nairobi,59,12,36,8,12
+Nairobi,60,14,10,0,10
+Nairobi,61,11,3,7,7
+Nairobi,62,12,4,3,3
+Nairobi,63,12,23,8,12
+Nairobi,64,25,0,10,4
+Nairobi,65,11,0,2,3
+Nairobi,66,28,0,15,15
+Nairobi,67,17,38,17,17
+Nairobi,68,33,5,10,10
+Nairobi,69,14,2,0,10
+Nairobi,70,24,33,16,16
+Nairobi,71,11,37,11,11
+Nairobi,72,13,28,10,10
+Nairobi,73,10,4,6,5
+Nairobi,74,6,17,6,6
+Nairobi,75,5,4,0,0
+Nairobi,76,2,0,2,2
+Nairobi,77,4,6,1,4
+Nairobi,78,13,6,2,2
+Nairobi,79,23,41,16,20
+Nairobi,80,3,19,3,3
+Nairobi,81,24,47,18,18
+Nairobi,82,25,4,10,4
+Nairobi,83,3,5,3,3
+Nairobi,84,10,11,9,9
+Nairobi,85,12,2,3,3
+Nairobi,86,29,25,11,11
+Nairobi,87,12,6,5,5
+Nairobi,88,2,0,2,2
+Nairobi,89,14,26,11,11
+Nairobi,90,10,2,0,10
+Nairobi,91,25,0,10,4
+Nairobi,92,33,0,10,10
+Nairobi,93,2,0,2,2
+Nairobi,95,33,0,10,10
+Nairobi,96,24,29,16,16
+Nairobi,98,17,28,17,17
+Nakuru,1,1,4,1,1
+Nakuru,3,3,13,3,3
+Nakuru,4,6,20,6,6
+Nakuru,5,12,30,12,12
+Nakuru,6,4,20,4,4
+Nakuru,7,3,3,3,3
+Nakuru,8,5,7,4,4
+Nakuru,10,4,6,4,4
+Nakuru,11,2,12,2,2
+Nakuru,12,3,5,3,3
+Nakuru,13,3,6,3,3
+Nakuru,14,7,25,7,7
+Nakuru,15,1,2,1,1
+Nakuru,16,12,16,2,12
+Nakuru,17,6,24,6,6
+Nakuru,18,5,6,4,4
+Nakuru,19,4,16,4,4
+Nakuru,20,3,8,3,3
+Nakuru,21,2,8,2,2
+Nakuru,22,4,0,4,4
+Nakuru,25,3,7,3,3
+Nakuru,26,4,10,4,4
+Nakuru,27,3,8,3,3
+Nakuru,30,5,0,4,4
+Nakuru,31,3,12,3,3
+Nakuru,33,1,6,1,1
+Nakuru,34,9,25,9,9
+Nakuru,35,3,12,3,3
+Nakuru,36,9,29,9,9
+Nakuru,37,12,14,2,12
+Nakuru,39,4,6,4,4
+Nakuru,40,7,9,7,7
+Nakuru,41,3,9,3,3
+Nakuru,42,4,7,4,4
+Nakuru,43,4,12,4,4
+Nakuru,44,4,4,4,4
+Nakuru,45,3,2,3,3
+Nakuru,46,18,46,18,18
+Nakuru,47,8,22,8,8
+Nakuru,48,6,12,6,6
+Nakuru,49,12,10,2,12
+Nakuru,51,6,0,6,6
+Nakuru,52,5,4,4,4
+Nakuru,53,9,31,9,9
+Nakuru,54,6,0,6,6
+Nakuru,55,4,6,4,4
+Nakuru,56,18,28,18,18
+Nakuru,57,2,10,2,2
+Nakuru,58,6,0,6,6
+Nakuru,61,4,10,4,4
+Nakuru,62,3,8,3,3
+Nakuru,63,4,10,4,4
+Nakuru,65,7,19,7,7
+Nakuru,66,2,6,2,2
+Nakuru,67,3,7,3,3
+Nakuru,68,5,4,4,4
+Nakuru,69,12,24,12,12
+Nakuru,70,6,6,6,6
+Nakuru,71,4,10,4,4
+Nakuru,72,3,6,3,3
+Nakuru,73,2,6,2,2
+Nakuru,75,4,2,4,4
+Nakuru,76,6,14,6,6
+Nakuru,77,12,12,2,12
+Nakuru,78,3,17,3,3
+Nakuru,79,6,18,6,6
+Nakuru,80,6,18,6,6
+Nakuru,81,12,18,2,12
+Nakuru,82,4,10,4,4
+Nakuru,84,1,4,1,1
+Nakuru,85,4,8,4,4
+Nakuru,87,1,4,1,1
+Nakuru,88,8,14,8,8
+Nakuru,91,4,20,4,4
+Nakuru,92,8,13,8,8
+Nakuru,93,1,6,1,1
+Nakuru,95,1,3,1,1
+Nakuru,96,3,5,3,3
+Nakuru,98,3,13,3,3
+Nakuru,99,12,30,12,12
+Nandi,0,7,40,7,7
+Nandi,1,20,111,20,20
+Nandi,2,8,56,8,8
+Nandi,3,3,12,3,3
+Nandi,4,5,15,5,5
+Nandi,5,5,15,5,5
+Nandi,6,7,62,7,7
+Nandi,7,23,108,18,18
+Nandi,8,8,65,8,8
+Nandi,9,8,70,8,8
+Nandi,10,14,84,14,14
+Nandi,11,6,39,6,6
+Nandi,12,5,44,5,5
+Nandi,13,3,19,3,3
+Nandi,14,10,51,6,6
+Nandi,15,14,66,14,14
+Nandi,16,23,132,18,18
+Nandi,17,6,28,6,6
+Nandi,18,14,61,14,14
+Nandi,19,5,35,5,5
+Nandi,21,14,58,14,14
+Nandi,22,10,64,10,10
+Nandi,23,14,63,14,14
+Nandi,24,5,35,5,5
+Nandi,25,8,75,8,8
+Nandi,26,8,60,8,8
+Nandi,27,8,70,8,8
+Nandi,28,3,20,3,3
+Nandi,29,8,59,8,8
+Nandi,30,7,42,7,7
+Nandi,31,8,75,8,8
+Nandi,32,5,30,5,5
+Nandi,33,7,54,7,7
+Nandi,34,4,28,4,4
+Nandi,35,4,24,4,4
+Nandi,36,5,39,5,5
+Nandi,37,14,68,14,14
+Nandi,38,7,56,7,7
+Nandi,39,8,70,8,8
+Nandi,40,8,72,8,8
+Nandi,41,7,44,7,7
+Nandi,42,8,60,8,8
+Nandi,43,7,40,7,7
+Nandi,44,10,54,6,6
+Nandi,45,8,57,8,8
+Nandi,46,10,67,10,10
+Nandi,47,8,70,8,8
+Nandi,48,7,70,7,7
+Nandi,49,23,106,18,18
+Nandi,50,3,13,3,3
+Nandi,51,4,32,4,4
+Nandi,52,10,75,6,6
+Nandi,53,5,30,5,5
+Nandi,54,10,51,10,10
+Nandi,55,5,20,5,5
+Nandi,56,8,62,8,8
+Nandi,57,4,32,4,4
+Nandi,58,2,4,2,2
+Nandi,59,3,21,3,3
+Nandi,60,5,30,5,5
+Nandi,61,4,40,4,4
+Nandi,63,7,66,7,7
+Nandi,64,5,30,5,5
+Nandi,65,8,70,8,8
+Nandi,66,8,70,8,8
+Nandi,67,16,94,16,16
+Nandi,68,10,84,10,10
+Nandi,69,14,57,14,14
+Nandi,70,14,84,14,14
+Nandi,71,5,43,5,5
+Nandi,72,5,25,5,5
+Nandi,73,2,8,2,2
+Nandi,74,23,146,18,18
+Nandi,75,14,71,14,14
+Nandi,76,5,15,5,5
+Nandi,77,8,75,8,8
+Nandi,78,5,30,5,5
+Nandi,79,4,24,4,4
+Nandi,80,8,70,8,8
+Nandi,81,5,25,5,5
+Nandi,82,6,50,6,6
+Nandi,83,8,62,8,8
+Nandi,84,8,54,8,8
+Nandi,85,10,75,10,10
+Nandi,86,3,16,3,3
+Nandi,87,7,42,7,7
+Nandi,88,20,124,20,20
+Nandi,89,8,57,8,8
+Nandi,90,14,90,14,14
+Nandi,91,8,67,8,8
+Nandi,92,5,20,5,5
+Nandi,93,16,85,16,16
+Nandi,94,10,62,10,10
+Nandi,95,9,84,9,9
+Nandi,96,7,66,7,7
+Nandi,97,10,59,10,10
+Nandi,98,8,80,8,8
+Nandi,99,23,115,18,18
+Narok,0,1,5,1,1
+Narok,1,5,20,5,5
+Narok,2,2,12,2,2
+Narok,3,11,68,11,11
+Narok,4,2,10,2,2
+Narok,5,2,12,2,2
+Narok,6,5,25,5,5
+Narok,7,3,24,3,3
+Narok,8,1,7,1,1
+Narok,9,1,4,1,1
+Narok,10,3,21,3,3
+Narok,12,5,44,5,5
+Narok,13,6,20,6,6
+Narok,15,2,12,2,2
+Narok,16,1,8,1,1
+Narok,17,6,38,6,6
+Narok,18,1,8,1,1
+Narok,19,4,24,4,4
+Narok,21,6,44,6,6
+Narok,22,1,9,1,1
+Narok,23,2,14,2,2
+Narok,24,11,72,11,11
+Narok,25,1,7,1,1
+Narok,26,6,38,6,6
+Narok,27,11,79,11,11
+Narok,28,2,18,2,2
+Narok,29,5,41,5,5
+Narok,31,1,7,1,1
+Narok,32,3,28,3,3
+Narok,33,5,30,5,5
+Narok,34,5,20,5,5
+Narok,37,5,35,5,5
+Narok,38,5,30,5,5
+Narok,39,2,20,2,2
+Narok,40,5,25,5,5
+Narok,41,1,6,1,1
+Narok,42,2,12,2,2
+Narok,43,3,28,3,3
+Narok,44,2,16,2,2
+Narok,45,6,27,6,6
+Narok,46,4,24,4,4
+Narok,47,2,10,2,2
+Narok,48,7,38,7,7
+Narok,49,1,8,1,1
+Narok,51,1,6,1,1
+Narok,52,1,9,1,1
+Narok,53,2,20,2,2
+Narok,54,3,25,3,3
+Narok,55,15,111,14,14
+Narok,56,2,14,2,2
+Narok,57,5,35,5,5
+Narok,59,3,28,3,3
+Narok,60,5,35,5,5
+Narok,61,7,43,7,7
+Narok,62,4,22,4,4
+Narok,63,1,9,1,1
+Narok,65,7,39,7,7
+Narok,67,15,88,14,14
+Narok,68,5,45,5,5
+Narok,69,1,7,1,1
+Narok,70,1,8,1,1
+Narok,71,6,35,6,6
+Narok,72,5,35,5,5
+Narok,73,2,12,2,2
+Narok,74,5,10,5,5
+Narok,75,3,26,3,3
+Narok,76,1,7,1,1
+Narok,79,2,20,2,2
+Narok,80,2,12,2,2
+Narok,81,3,19,3,3
+Narok,82,15,90,14,14
+Narok,83,5,30,5,5
+Narok,85,1,9,1,1
+Narok,87,2,10,2,2
+Narok,88,5,30,5,5
+Narok,89,5,40,5,5
+Narok,91,4,22,4,4
+Narok,93,2,18,2,2
+Narok,94,1,6,1,1
+Narok,95,1,7,1,1
+Narok,96,3,28,3,3
+Narok,97,1,6,1,1
+Nyamira,0,1,10,1,1
+Nyamira,2,1,6,1,1
+Nyamira,3,2,15,2,2
+Nyamira,7,1,7,1,1
+Nyamira,8,1,5,1,1
+Nyamira,9,1,10,1,1
+Nyamira,11,1,9,1,1
+Nyamira,12,1,10,1,1
+Nyamira,13,1,4,1,1
+Nyamira,15,1,10,1,1
+Nyamira,18,1,8,1,1
+Nyamira,19,1,7,1,1
+Nyamira,20,2,15,2,2
+Nyamira,21,1,10,1,1
+Nyamira,22,1,10,1,1
+Nyamira,23,1,10,1,1
+Nyamira,26,1,9,1,1
+Nyamira,27,1,10,1,1
+Nyamira,29,1,10,1,1
+Nyamira,30,1,10,1,1
+Nyamira,31,1,10,1,1
+Nyamira,32,1,5,1,1
+Nyamira,33,1,7,1,1
+Nyamira,35,1,4,1,1
+Nyamira,37,1,10,1,1
+Nyamira,38,2,20,2,2
+Nyamira,39,1,10,1,1
+Nyamira,41,1,10,1,1
+Nyamira,43,1,10,1,1
+Nyamira,44,1,10,1,1
+Nyamira,45,1,6,1,1
+Nyamira,46,1,10,1,1
+Nyamira,48,1,5,1,1
+Nyamira,50,1,7,1,1
+Nyamira,52,1,6,1,1
+Nyamira,53,1,10,1,1
+Nyamira,54,1,10,1,1
+Nyamira,55,1,7,1,1
+Nyamira,56,1,10,1,1
+Nyamira,57,2,15,2,2
+Nyamira,58,1,10,1,1
+Nyamira,59,1,10,1,1
+Nyamira,62,1,7,1,1
+Nyamira,63,1,10,1,1
+Nyamira,64,1,6,1,1
+Nyamira,65,1,10,1,1
+Nyamira,66,2,19,2,2
+Nyamira,67,1,10,1,1
+Nyamira,69,1,10,1,1
+Nyamira,70,1,10,1,1
+Nyamira,73,1,7,1,1
+Nyamira,74,1,10,1,1
+Nyamira,75,1,5,1,1
+Nyamira,76,1,10,1,1
+Nyamira,78,1,10,1,1
+Nyamira,80,1,10,1,1
+Nyamira,81,1,10,1,1
+Nyamira,82,1,8,1,1
+Nyamira,84,1,10,1,1
+Nyamira,86,1,10,1,1
+Nyamira,88,1,8,1,1
+Nyamira,89,1,10,1,1
+Nyamira,90,1,10,1,1
+Nyamira,91,1,10,1,1
+Nyamira,97,1,7,1,1
+Nyamira,98,1,10,1,1
+Nyamira,99,2,15,2,2
+Nyandarua,0,4,16,4,4
+Nyandarua,2,1,9,1,1
+Nyandarua,3,2,16,2,2
+Nyandarua,5,4,12,4,4
+Nyandarua,6,7,28,7,7
+Nyandarua,7,4,12,4,4
+Nyandarua,8,4,8,4,4
+Nyandarua,9,4,16,4,4
+Nyandarua,10,1,10,1,1
+Nyandarua,12,1,10,1,1
+Nyandarua,14,10,90,10,10
+Nyandarua,15,1,9,1,1
+Nyandarua,18,7,42,7,7
+Nyandarua,19,1,10,1,1
+Nyandarua,20,7,63,7,7
+Nyandarua,21,1,9,1,1
+Nyandarua,23,4,8,4,4
+Nyandarua,24,4,24,4,4
+Nyandarua,25,7,56,7,7
+Nyandarua,26,7,28,7,7
+Nyandarua,27,7,35,7,7
+Nyandarua,28,4,20,4,4
+Nyandarua,30,10,60,10,10
+Nyandarua,32,7,14,7,7
+Nyandarua,34,7,28,7,7
+Nyandarua,35,6,8,6,6
+Nyandarua,36,1,10,1,1
+Nyandarua,37,1,9,1,1
+Nyandarua,38,1,9,1,1
+Nyandarua,39,1,8,1,1
+Nyandarua,41,6,26,6,6
+Nyandarua,42,4,20,4,4
+Nyandarua,43,2,16,2,2
+Nyandarua,45,7,42,7,7
+Nyandarua,46,7,49,7,7
+Nyandarua,49,1,8,1,1
+Nyandarua,50,10,70,10,10
+Nyandarua,51,4,20,4,4
+Nyandarua,53,4,16,4,4
+Nyandarua,54,1,8,1,1
+Nyandarua,55,1,9,1,1
+Nyandarua,57,7,42,7,7
+Nyandarua,59,1,1,1,1
+Nyandarua,60,4,14,4,4
+Nyandarua,61,1,9,1,1
+Nyandarua,64,1,5,1,1
+Nyandarua,65,7,56,7,7
+Nyandarua,66,4,16,4,4
+Nyandarua,67,6,24,6,6
+Nyandarua,68,4,16,4,4
+Nyandarua,69,4,8,4,4
+Nyandarua,70,1,9,1,1
+Nyandarua,71,4,8,4,4
+Nyandarua,72,4,16,4,4
+Nyandarua,73,4,20,4,4
+Nyandarua,74,1,9,1,1
+Nyandarua,75,2,12,2,2
+Nyandarua,76,1,10,1,1
+Nyandarua,77,10,70,10,10
+Nyandarua,78,6,16,6,6
+Nyandarua,79,1,8,1,1
+Nyandarua,80,1,10,1,1
+Nyandarua,81,1,8,1,1
+Nyandarua,83,7,49,7,7
+Nyandarua,84,7,28,7,7
+Nyandarua,85,2,14,2,2
+Nyandarua,86,4,24,4,4
+Nyandarua,88,7,14,7,7
+Nyandarua,90,6,24,6,6
+Nyandarua,91,1,4,1,1
+Nyandarua,96,4,20,4,4
+Nyandarua,99,1,8,1,1
+Nyeri,2,2,11,2,2
+Nyeri,3,11,81,11,11
+Nyeri,7,1,6,1,1
+Nyeri,8,1,7,1,1
+Nyeri,10,1,7,1,1
+Nyeri,11,2,20,2,2
+Nyeri,16,2,12,2,2
+Nyeri,21,1,7,1,1
+Nyeri,22,1,9,1,1
+Nyeri,23,1,10,1,1
+Nyeri,27,1,10,1,1
+Nyeri,28,2,18,2,2
+Nyeri,30,1,7,1,1
+Nyeri,33,11,68,11,11
+Nyeri,34,2,16,2,2
+Nyeri,40,2,16,2,2
+Nyeri,41,1,9,1,1
+Nyeri,45,2,16,2,2
+Nyeri,47,1,5,1,1
+Nyeri,48,1,6,1,1
+Nyeri,51,2,18,2,2
+Nyeri,52,1,8,1,1
+Nyeri,53,1,7,1,1
+Nyeri,54,2,20,2,2
+Nyeri,57,1,8,1,1
+Nyeri,58,2,16,2,2
+Nyeri,60,1,6,1,1
+Nyeri,61,2,16,2,2
+Nyeri,62,2,16,2,2
+Nyeri,63,1,10,1,1
+Nyeri,64,2,18,2,2
+Nyeri,65,3,20,3,3
+Nyeri,66,3,22,3,3
+Nyeri,67,2,20,2,2
+Nyeri,68,1,9,1,1
+Nyeri,69,1,10,1,1
+Nyeri,71,1,10,1,1
+Nyeri,73,2,13,2,2
+Nyeri,74,1,5,1,1
+Nyeri,75,2,18,2,2
+Nyeri,76,2,16,2,2
+Nyeri,78,1,7,1,1
+Nyeri,79,1,10,1,1
+Nyeri,83,3,16,3,3
+Nyeri,85,2,15,2,2
+Nyeri,86,1,6,1,1
+Nyeri,89,3,24,3,3
+Nyeri,90,11,101,11,11
+Nyeri,91,2,18,2,2
+Nyeri,93,1,5,1,1
+Nyeri,95,11,61,11,11
+Nyeri,96,1,9,1,1
+Nyeri,97,3,19,3,3
+Nyeri,99,3,18,3,3
+Siaya,0,4,32,4,4
+Siaya,1,1,10,1,1
+Siaya,2,1,9,1,1
+Siaya,3,3,14,3,3
+Siaya,4,2,14,2,2
+Siaya,5,2,14,2,2
+Siaya,6,2,16,2,2
+Siaya,7,1,8,1,1
+Siaya,8,3,20,3,3
+Siaya,9,2,12,2,2
+Siaya,10,2,14,2,2
+Siaya,11,2,10,2,2
+Siaya,12,4,34,4,4
+Siaya,13,4,28,4,4
+Siaya,14,4,8,2,2
+Siaya,15,3,17,3,3
+Siaya,16,2,12,2,2
+Siaya,17,4,32,4,4
+Siaya,18,4,40,4,4
+Siaya,19,2,15,2,2
+Siaya,21,3,17,3,3
+Siaya,22,3,14,3,3
+Siaya,23,2,11,2,2
+Siaya,24,2,16,2,2
+Siaya,25,1,7,1,1
+Siaya,26,4,18,2,2
+Siaya,27,3,22,3,3
+Siaya,29,2,18,2,2
+Siaya,30,1,9,1,1
+Siaya,31,3,9,3,3
+Siaya,32,2,10,2,2
+Siaya,34,4,21,2,2
+Siaya,35,4,24,4,4
+Siaya,36,4,28,4,4
+Siaya,37,4,24,4,4
+Siaya,38,4,11,3,3
+Siaya,39,3,12,3,3
+Siaya,40,3,9,3,3
+Siaya,41,1,2,1,1
+Siaya,42,2,10,2,2
+Siaya,44,2,10,2,2
+Siaya,46,3,22,3,3
+Siaya,47,4,31,4,4
+Siaya,48,4,30,4,4
+Siaya,49,4,34,4,4
+Siaya,50,4,28,4,4
+Siaya,51,1,7,1,1
+Siaya,52,4,24,4,4
+Siaya,53,4,10,2,2
+Siaya,54,1,9,1,1
+Siaya,56,1,5,1,1
+Siaya,57,4,28,4,4
+Siaya,58,4,24,4,4
+Siaya,59,4,28,4,4
+Siaya,60,3,20,3,3
+Siaya,61,2,8,2,2
+Siaya,62,2,16,2,2
+Siaya,63,2,20,2,2
+Siaya,65,2,12,2,2
+Siaya,66,4,25,4,4
+Siaya,67,1,9,1,1
+Siaya,68,4,13,3,3
+Siaya,69,4,13,2,2
+Siaya,70,2,20,2,2
+Siaya,71,3,13,3,3
+Siaya,72,2,8,2,2
+Siaya,73,1,8,1,1
+Siaya,74,4,7,2,2
+Siaya,75,4,28,4,4
+Siaya,76,6,44,6,6
+Siaya,77,3,16,3,3
+Siaya,78,1,8,1,1
+Siaya,79,7,46,7,7
+Siaya,80,4,24,4,4
+Siaya,81,2,16,2,2
+Siaya,82,1,7,1,1
+Siaya,83,2,8,2,2
+Siaya,84,2,14,2,2
+Siaya,85,2,17,2,2
+Siaya,86,2,18,2,2
+Siaya,87,1,8,1,1
+Siaya,88,1,8,1,1
+Siaya,89,2,20,2,2
+Siaya,90,1,8,1,1
+Siaya,91,1,6,1,1
+Siaya,92,1,2,1,1
+Siaya,94,4,13,2,2
+Siaya,95,1,3,1,1
+Siaya,96,1,6,1,1
+Siaya,97,2,8,2,2
+Siaya,98,3,20,3,3
+Siaya,99,3,18,3,3
+Taita Taveta,2,4,40,4,4
+Taita Taveta,3,4,40,4,4
+Taita Taveta,6,2,20,2,2
+Taita Taveta,13,2,20,2,2
+Taita Taveta,17,4,40,4,4
+Taita Taveta,19,4,40,4,4
+Taita Taveta,20,2,20,2,2
+Taita Taveta,21,2,20,2,2
+Taita Taveta,22,2,20,2,2
+Taita Taveta,25,4,40,4,4
+Taita Taveta,28,2,20,2,2
+Taita Taveta,30,2,20,2,2
+Taita Taveta,31,2,20,2,2
+Taita Taveta,33,4,40,4,4
+Taita Taveta,37,4,40,4,4
+Taita Taveta,42,2,20,2,2
+Taita Taveta,45,4,40,4,4
+Taita Taveta,46,2,20,2,2
+Taita Taveta,49,4,40,4,4
+Taita Taveta,51,2,20,2,2
+Taita Taveta,52,2,20,2,2
+Taita Taveta,53,2,20,2,2
+Taita Taveta,54,2,20,2,2
+Taita Taveta,56,2,20,2,2
+Taita Taveta,58,2,20,2,2
+Taita Taveta,63,2,20,2,2
+Taita Taveta,64,2,20,2,2
+Taita Taveta,65,2,20,2,2
+Taita Taveta,67,4,40,4,4
+Taita Taveta,69,2,20,2,2
+Taita Taveta,74,2,20,2,2
+Taita Taveta,75,2,20,2,2
+Taita Taveta,78,2,20,2,2
+Taita Taveta,88,2,20,2,2
+Taita Taveta,90,2,20,2,2
+Taita Taveta,91,2,20,2,2
+Taita Taveta,92,2,20,2,2
+Taita Taveta,95,2,20,2,2
+Tana River,0,2,20,2,2
+Tana River,3,1,10,1,1
+Tana River,6,2,20,2,2
+Tana River,8,1,10,1,1
+Tana River,10,2,20,2,2
+Tana River,12,1,10,1,1
+Tana River,13,2,20,2,2
+Tana River,15,1,10,1,1
+Tana River,16,2,20,2,2
+Tana River,24,2,20,2,2
+Tana River,28,1,10,1,1
+Tana River,29,2,20,2,2
+Tana River,41,1,10,1,1
+Tana River,45,2,20,2,2
+Tana River,54,2,20,2,2
+Tana River,59,2,20,2,2
+Tana River,63,1,10,1,1
+Tana River,64,1,10,1,1
+Tana River,66,1,10,1,1
+Tana River,67,2,20,2,2
+Tana River,72,2,20,2,2
+Tana River,78,1,10,1,1
+Tana River,79,1,10,1,1
+Tana River,83,2,20,2,2
+Tana River,87,2,20,2,2
+Tana River,88,2,20,2,2
+Tana River,89,1,10,1,1
+Tana River,91,1,10,1,1
+Tana River,93,2,20,2,2
+Tana River,96,2,20,2,2
+Tana River,97,1,10,1,1
+Tana River,98,2,20,2,2
+Tharaka-Nithi,23,1,10,1,1
+Tharaka-Nithi,28,1,10,1,1
+Tharaka-Nithi,76,1,10,1,1
+Tharaka-Nithi,78,1,10,1,1
+Tharaka-Nithi,82,1,10,1,1
+Tharaka-Nithi,87,1,10,1,1
+Tharaka-Nithi,88,1,10,1,1
+Tharaka-Nithi,97,1,10,1,1
+Trans Nzoia,0,2,8,2,2
+Trans Nzoia,1,2,16,2,2
+Trans Nzoia,2,3,17,3,3
+Trans Nzoia,3,4,32,4,4
+Trans Nzoia,4,11,83,11,11
+Trans Nzoia,5,11,86,11,11
+Trans Nzoia,6,1,9,1,1
+Trans Nzoia,7,11,78,11,11
+Trans Nzoia,8,7,65,7,7
+Trans Nzoia,9,2,14,2,2
+Trans Nzoia,10,5,38,5,5
+Trans Nzoia,11,3,9,3,3
+Trans Nzoia,12,6,46,6,6
+Trans Nzoia,13,15,116,15,15
+Trans Nzoia,14,11,86,11,11
+Trans Nzoia,15,7,42,7,7
+Trans Nzoia,16,2,14,2,2
+Trans Nzoia,17,7,55,7,7
+Trans Nzoia,18,5,45,5,5
+Trans Nzoia,19,4,34,4,4
+Trans Nzoia,20,7,48,7,7
+Trans Nzoia,21,6,40,6,6
+Trans Nzoia,22,1,9,1,1
+Trans Nzoia,23,2,10,2,2
+Trans Nzoia,24,4,32,4,4
+Trans Nzoia,25,7,51,7,7
+Trans Nzoia,26,5,47,5,5
+Trans Nzoia,27,6,39,6,6
+Trans Nzoia,28,5,34,5,5
+Trans Nzoia,29,3,12,3,3
+Trans Nzoia,30,3,10,3,3
+Trans Nzoia,31,11,83,11,11
+Trans Nzoia,32,7,58,7,7
+Trans Nzoia,33,2,12,2,2
+Trans Nzoia,34,5,47,5,5
+Trans Nzoia,35,11,86,11,11
+Trans Nzoia,36,3,14,3,3
+Trans Nzoia,37,7,52,7,7
+Trans Nzoia,38,3,10,3,3
+Trans Nzoia,39,7,50,7,7
+Trans Nzoia,40,11,91,11,11
+Trans Nzoia,41,6,46,6,6
+Trans Nzoia,42,4,30,4,4
+Trans Nzoia,43,7,50,7,7
+Trans Nzoia,44,11,86,11,11
+Trans Nzoia,45,11,72,11,11
+Trans Nzoia,46,3,3,3,3
+Trans Nzoia,47,3,14,3,3
+Trans Nzoia,48,5,38,5,5
+Trans Nzoia,49,6,40,6,6
+Trans Nzoia,50,7,48,7,7
+Trans Nzoia,51,7,55,7,7
+Trans Nzoia,52,6,24,6,6
+Trans Nzoia,53,3,12,3,3
+Trans Nzoia,54,14,92,14,14
+Trans Nzoia,55,2,8,2,2
+Trans Nzoia,56,9,70,9,9
+Trans Nzoia,57,2,12,2,2
+Trans Nzoia,58,2,4,2,2
+Trans Nzoia,59,7,65,7,7
+Trans Nzoia,60,3,3,3,3
+Trans Nzoia,61,7,50,7,7
+Trans Nzoia,62,5,37,5,5
+Trans Nzoia,63,3,10,3,3
+Trans Nzoia,64,11,87,11,11
+Trans Nzoia,65,11,94,11,11
+Trans Nzoia,66,1,4,1,1
+Trans Nzoia,67,7,58,7,7
+Trans Nzoia,68,5,39,5,5
+Trans Nzoia,69,4,27,4,4
+Trans Nzoia,70,7,31,7,7
+Trans Nzoia,71,5,46,5,5
+Trans Nzoia,72,2,2,2,2
+Trans Nzoia,73,2,8,2,2
+Trans Nzoia,74,2,10,2,2
+Trans Nzoia,75,2,6,2,2
+Trans Nzoia,76,7,43,7,7
+Trans Nzoia,77,5,45,5,5
+Trans Nzoia,78,6,51,6,6
+Trans Nzoia,79,2,8,2,2
+Trans Nzoia,80,6,43,6,6
+Trans Nzoia,81,3,15,3,3
+Trans Nzoia,82,4,34,4,4
+Trans Nzoia,83,11,71,11,11
+Trans Nzoia,84,2,2,2,2
+Trans Nzoia,85,6,34,6,6
+Trans Nzoia,86,3,12,3,3
+Trans Nzoia,87,9,78,9,9
+Trans Nzoia,88,5,46,5,5
+Trans Nzoia,89,3,13,3,3
+Trans Nzoia,90,14,113,14,14
+Trans Nzoia,91,6,32,6,6
+Trans Nzoia,92,9,77,9,9
+Trans Nzoia,93,7,48,7,7
+Trans Nzoia,94,9,71,9,9
+Trans Nzoia,95,7,65,7,7
+Trans Nzoia,96,3,0,3,3
+Trans Nzoia,97,15,121,15,15
+Trans Nzoia,98,7,48,7,7
+Trans Nzoia,99,6,36,6,6
+Turkana,0,9,38,6,6
+Turkana,1,1,6,1,1
+Turkana,3,11,48,11,11
+Turkana,4,1,6,1,1
+Turkana,5,2,12,2,2
+Turkana,6,1,7,1,1
+Turkana,7,10,58,10,10
+Turkana,8,1,9,1,1
+Turkana,9,10,70,10,10
+Turkana,12,1,8,1,1
+Turkana,13,3,21,3,3
+Turkana,14,2,16,2,2
+Turkana,15,14,87,14,14
+Turkana,16,10,66,10,10
+Turkana,17,14,136,14,14
+Turkana,18,9,56,9,9
+Turkana,19,16,110,16,16
+Turkana,20,11,54,11,11
+Turkana,21,13,90,13,13
+Turkana,22,1,9,1,1
+Turkana,23,11,99,11,11
+Turkana,24,9,60,9,9
+Turkana,25,1,6,1,1
+Turkana,26,16,90,16,16
+Turkana,28,11,110,11,11
+Turkana,29,1,8,1,1
+Turkana,30,2,18,2,2
+Turkana,31,9,48,9,9
+Turkana,32,14,106,14,14
+Turkana,33,10,84,10,10
+Turkana,34,2,12,2,2
+Turkana,35,2,8,2,2
+Turkana,36,1,4,1,1
+Turkana,38,11,110,11,11
+Turkana,41,14,62,14,14
+Turkana,42,12,39,12,12
+Turkana,43,11,45,11,11
+Turkana,45,11,110,11,11
+Turkana,46,3,14,3,3
+Turkana,49,1,7,1,1
+Turkana,50,13,89,13,13
+Turkana,51,1,7,1,1
+Turkana,52,1,8,1,1
+Turkana,53,9,38,6,6
+Turkana,54,2,6,2,2
+Turkana,55,10,60,10,10
+Turkana,56,2,12,2,2
+Turkana,57,9,42,9,9
+Turkana,58,6,46,6,6
+Turkana,60,6,44,6,6
+Turkana,61,1,8,1,1
+Turkana,63,11,46,11,11
+Turkana,64,6,34,6,6
+Turkana,65,1,5,1,1
+Turkana,66,16,82,16,16
+Turkana,68,1,9,1,1
+Turkana,69,11,110,11,11
+Turkana,70,11,72,11,11
+Turkana,71,2,12,2,2
+Turkana,73,10,67,10,10
+Turkana,74,10,69,10,10
+Turkana,75,9,27,6,6
+Turkana,76,12,72,12,12
+Turkana,77,12,70,12,12
+Turkana,78,2,12,2,2
+Turkana,79,11,60,11,11
+Turkana,80,2,18,2,2
+Turkana,81,9,25,6,6
+Turkana,82,9,50,9,9
+Turkana,83,9,58,9,9
+Turkana,84,14,121,14,14
+Turkana,86,13,80,13,13
+Turkana,87,16,136,16,16
+Turkana,88,1,7,1,1
+Turkana,89,14,104,14,14
+Turkana,90,14,86,14,14
+Turkana,91,14,89,14,14
+Turkana,92,9,54,9,9
+Turkana,93,11,77,11,11
+Turkana,94,14,112,14,14
+Turkana,95,14,96,14,14
+Turkana,97,6,44,6,6
+Turkana,98,11,99,11,11
+Turkana,99,2,16,2,2
+Uasin Gishu,0,5,40,5,5
+Uasin Gishu,1,5,25,5,5
+Uasin Gishu,2,30,192,30,30
+Uasin Gishu,3,16,40,8,8
+Uasin Gishu,5,20,168,20,20
+Uasin Gishu,6,20,140,20,20
+Uasin Gishu,7,16,40,8,8
+Uasin Gishu,8,22,164,22,22
+Uasin Gishu,9,20,180,20,20
+Uasin Gishu,10,20,180,20,20
+Uasin Gishu,12,22,54,14,14
+Uasin Gishu,13,5,15,5,5
+Uasin Gishu,14,24,202,24,24
+Uasin Gishu,15,5,20,5,5
+Uasin Gishu,16,24,103,24,24
+Uasin Gishu,17,14,56,7,14
+Uasin Gishu,18,20,140,20,20
+Uasin Gishu,19,22,126,22,22
+Uasin Gishu,20,20,200,20,20
+Uasin Gishu,21,5,35,5,5
+Uasin Gishu,24,22,110,14,14
+Uasin Gishu,25,5,20,5,5
+Uasin Gishu,27,22,46,14,22
+Uasin Gishu,28,20,180,20,20
+Uasin Gishu,30,22,96,14,14
+Uasin Gishu,31,16,72,8,8
+Uasin Gishu,32,20,200,20,20
+Uasin Gishu,33,16,64,8,8
+Uasin Gishu,35,20,140,20,20
+Uasin Gishu,36,16,48,8,8
+Uasin Gishu,37,20,140,20,20
+Uasin Gishu,38,5,35,5,5
+Uasin Gishu,39,5,10,5,5
+Uasin Gishu,40,16,64,8,8
+Uasin Gishu,41,20,140,20,20
+Uasin Gishu,42,20,160,20,20
+Uasin Gishu,43,20,200,20,20
+Uasin Gishu,44,14,63,7,14
+Uasin Gishu,46,22,80,14,22
+Uasin Gishu,48,30,300,30,30
+Uasin Gishu,51,20,168,20,20
+Uasin Gishu,52,30,264,30,30
+Uasin Gishu,53,22,80,14,14
+Uasin Gishu,54,31,274,31,31
+Uasin Gishu,55,24,226,24,24
+Uasin Gishu,56,22,118,14,14
+Uasin Gishu,57,5,30,5,5
+Uasin Gishu,58,20,180,20,20
+Uasin Gishu,59,20,160,20,20
+Uasin Gishu,60,5,30,5,5
+Uasin Gishu,61,22,92,14,22
+Uasin Gishu,63,20,200,20,20
+Uasin Gishu,64,20,180,20,20
+Uasin Gishu,65,10,60,10,10
+Uasin Gishu,66,16,72,8,8
+Uasin Gishu,67,22,60,14,14
+Uasin Gishu,68,16,24,8,8
+Uasin Gishu,70,31,310,31,31
+Uasin Gishu,74,22,142,14,14
+Uasin Gishu,75,14,49,7,14
+Uasin Gishu,77,5,30,5,5
+Uasin Gishu,78,22,182,22,22
+Uasin Gishu,79,5,30,5,5
+Uasin Gishu,81,30,252,30,30
+Uasin Gishu,83,14,84,14,14
+Uasin Gishu,86,10,70,10,10
+Uasin Gishu,87,20,120,20,20
+Uasin Gishu,88,22,90,14,22
+Uasin Gishu,89,5,30,5,5
+Uasin Gishu,90,10,80,10,10
+Uasin Gishu,91,16,56,8,8
+Uasin Gishu,92,20,140,20,20
+Uasin Gishu,93,20,132,20,20
+Uasin Gishu,94,22,150,22,22
+Uasin Gishu,95,20,180,20,20
+Uasin Gishu,96,31,262,31,31
+Uasin Gishu,97,16,48,8,8
+Uasin Gishu,98,20,140,20,20
+Uasin Gishu,99,16,48,8,8
+Vihiga,0,4,30,4,4
+Vihiga,3,4,28,4,4
+Vihiga,5,1,10,1,1
+Vihiga,7,1,10,1,1
+Vihiga,10,4,30,4,4
+Vihiga,11,4,30,4,4
+Vihiga,17,4,31,4,4
+Vihiga,18,4,30,4,4
+Vihiga,20,4,31,4,4
+Vihiga,22,1,10,1,1
+Vihiga,23,1,10,1,1
+Vihiga,24,1,10,1,1
+Vihiga,26,4,25,4,4
+Vihiga,27,4,36,4,4
+Vihiga,29,1,10,1,1
+Vihiga,33,4,26,4,4
+Vihiga,34,1,10,1,1
+Vihiga,37,1,10,1,1
+Vihiga,38,1,10,1,1
+Vihiga,40,4,30,4,4
+Vihiga,42,1,6,1,1
+Vihiga,43,4,30,4,4
+Vihiga,44,4,31,4,4
+Vihiga,46,1,10,1,1
+Vihiga,49,4,26,4,4
+Vihiga,50,4,34,4,4
+Vihiga,51,1,10,1,1
+Vihiga,54,1,10,1,1
+Vihiga,56,4,34,4,4
+Vihiga,57,1,10,1,1
+Vihiga,58,4,28,4,4
+Vihiga,60,1,10,1,1
+Vihiga,61,4,32,4,4
+Vihiga,62,1,10,1,1
+Vihiga,63,4,28,4,4
+Vihiga,64,1,10,1,1
+Vihiga,65,4,34,4,4
+Vihiga,66,4,34,4,4
+Vihiga,67,4,30,4,4
+Vihiga,68,2,16,2,2
+Vihiga,70,1,10,1,1
+Vihiga,74,4,30,4,4
+Vihiga,75,1,10,1,1
+Vihiga,76,1,10,1,1
+Vihiga,77,4,24,4,4
+Vihiga,82,1,10,1,1
+Vihiga,83,4,22,4,4
+Vihiga,85,1,10,1,1
+Vihiga,86,1,6,1,1
+Vihiga,88,1,10,1,1
+Vihiga,90,4,30,4,4
+Vihiga,95,1,10,1,1
+Vihiga,98,4,30,4,4
+Vihiga,99,1,10,1,1
+Wajir,0,2,20,2,2
+Wajir,6,2,12,2,2
+Wajir,8,2,10,2,2
+Wajir,26,2,20,2,2
+Wajir,30,2,20,2,2
+Wajir,53,2,6,2,2
+Wajir,69,2,16,2,2
+West Pokot,1,2,20,2,2
+West Pokot,2,4,38,4,4
+West Pokot,3,2,10,2,2
+West Pokot,4,4,34,4,4
+West Pokot,5,4,36,4,4
+West Pokot,7,3,29,3,3
+West Pokot,8,2,20,2,2
+West Pokot,10,2,18,2,2
+West Pokot,11,4,36,4,4
+West Pokot,12,4,30,4,4
+West Pokot,13,2,14,2,2
+West Pokot,14,4,40,4,4
+West Pokot,15,2,20,2,2
+West Pokot,18,1,10,1,1
+West Pokot,21,1,9,1,1
+West Pokot,23,3,27,3,3
+West Pokot,24,4,36,4,4
+West Pokot,28,2,19,2,2
+West Pokot,31,2,17,2,2
+West Pokot,32,3,23,3,3
+West Pokot,34,2,19,2,2
+West Pokot,36,4,38,4,4
+West Pokot,37,4,32,4,4
+West Pokot,38,4,34,4,4
+West Pokot,41,2,20,2,2
+West Pokot,44,4,32,4,4
+West Pokot,45,4,36,4,4
+West Pokot,46,2,20,2,2
+West Pokot,47,6,52,6,6
+West Pokot,49,4,28,4,4
+West Pokot,51,6,52,6,6
+West Pokot,53,3,26,3,3
+West Pokot,54,4,40,4,4
+West Pokot,55,4,34,4,4
+West Pokot,57,2,16,2,2
+West Pokot,58,1,7,1,1
+West Pokot,59,4,36,4,4
+West Pokot,60,4,40,4,4
+West Pokot,61,3,25,3,3
+West Pokot,62,2,14,2,2
+West Pokot,63,2,8,2,2
+West Pokot,64,4,34,4,4
+West Pokot,66,2,20,2,2
+West Pokot,67,4,40,4,4
+West Pokot,68,2,18,2,2
+West Pokot,70,1,9,1,1
+West Pokot,71,1,7,1,1
+West Pokot,72,2,14,2,2
+West Pokot,73,1,7,1,1
+West Pokot,74,4,38,4,4
+West Pokot,75,3,26,3,3
+West Pokot,78,6,60,6,6
+West Pokot,81,6,56,6,6
+West Pokot,82,4,30,4,4
+West Pokot,83,4,36,4,4
+West Pokot,86,4,30,4,4
+West Pokot,87,3,27,3,3
+West Pokot,89,4,40,4,4
+West Pokot,90,1,7,1,1
+West Pokot,91,2,18,2,2
+West Pokot,92,4,34,4,4
+West Pokot,93,2,20,2,2
+West Pokot,94,4,38,4,4
+West Pokot,99,4,38,4,4

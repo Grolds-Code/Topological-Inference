@@ -1,0 +1,758 @@
+county,first_draw,repeats,ambiguous,greedy,pair
+Baringo,1,10,7,7,7
+Baringo,2,2,3,3,3
+Baringo,4,4,7,7,7
+Baringo,5,5,3,3,3
+Baringo,6,7,10,10,10
+Baringo,8,7,5,5,5
+Baringo,13,6,4,4,4
+Baringo,16,4,6,6,6
+Baringo,18,9,1,1,1
+Baringo,19,4,1,1,1
+Baringo,21,3,1,1,1
+Baringo,28,5,11,6,6
+Baringo,36,2,2,2,2
+Baringo,38,2,4,4,4
+Baringo,45,3,7,7,7
+Baringo,51,2,10,10,10
+Baringo,74,1,9,9,9
+Baringo,89,1,6,6,6
+Bomet,2,4,3,3,3
+Bomet,15,5,2,2,2
+Bomet,17,7,1,1,1
+Bomet,21,3,3,3,3
+Bomet,32,7,2,2,2
+Bungoma,0,4,4,4,4
+Bungoma,1,2,4,4,4
+Bungoma,2,4,5,5,5
+Bungoma,3,2,2,1,1
+Bungoma,4,2,6,4,4
+Bungoma,5,3,8,7,7
+Bungoma,6,9,4,3,1
+Bungoma,7,5,2,2,2
+Bungoma,8,4,5,5,5
+Bungoma,9,3,3,3,3
+Bungoma,10,6,6,0,6
+Bungoma,11,2,12,8,8
+Bungoma,12,1,4,2,2
+Bungoma,13,3,5,5,5
+Bungoma,14,1,13,13,13
+Bungoma,17,3,4,4,4
+Bungoma,18,8,2,2,2
+Bungoma,21,3,14,14,14
+Bungoma,26,4,2,2,2
+Bungoma,28,1,2,2,2
+Bungoma,31,2,4,0,4
+Bungoma,33,5,2,2,2
+Bungoma,35,2,4,4,4
+Bungoma,39,2,11,9,9
+Bungoma,45,1,15,15,15
+Bungoma,51,2,4,1,1
+Bungoma,54,2,2,2,2
+Bungoma,57,2,4,4,4
+Bungoma,63,1,4,0,4
+Bungoma,65,1,6,6,6
+Bungoma,66,1,16,16,16
+Bungoma,73,2,4,4,4
+Bungoma,87,1,3,3,3
+Bungoma,98,1,12,10,8
+Busia,1,2,1,1,1
+Busia,3,19,1,1,1
+Busia,8,3,3,3,3
+Busia,9,3,2,2,2
+Busia,12,6,15,15,15
+Busia,15,4,17,17,17
+Busia,16,4,19,19,19
+Busia,24,5,3,3,3
+Busia,27,2,2,1,1
+Busia,30,4,13,13,13
+Busia,31,2,19,19,19
+Busia,36,3,3,3,3
+Busia,38,2,3,3,3
+Busia,41,2,5,5,5
+Busia,42,2,3,3,3
+Busia,55,3,21,21,21
+Busia,56,1,11,11,11
+Busia,58,4,8,8,8
+Busia,61,2,14,14,14
+Busia,71,2,6,6,6
+Elgeyo-Marakwet,0,10,2,2,2
+Elgeyo-Marakwet,1,3,5,5,5
+Elgeyo-Marakwet,2,2,5,5,5
+Elgeyo-Marakwet,4,13,9,9,9
+Elgeyo-Marakwet,5,7,5,5,5
+Elgeyo-Marakwet,6,6,13,13,13
+Elgeyo-Marakwet,7,16,8,8,8
+Elgeyo-Marakwet,11,12,1,1,1
+Elgeyo-Marakwet,13,6,8,8,8
+Elgeyo-Marakwet,17,4,1,1,1
+Elgeyo-Marakwet,19,5,8,8,8
+Elgeyo-Marakwet,30,5,8,8,8
+Elgeyo-Marakwet,31,6,2,2,2
+Embu,2,6,6,6,6
+Embu,3,10,4,4,4
+Embu,6,5,3,3,3
+Embu,11,11,3,3,3
+Embu,16,6,2,2,2
+Embu,19,4,3,3,3
+Embu,29,9,4,4,4
+Embu,38,3,2,2,2
+Embu,44,7,2,2,2
+Embu,67,5,1,1,1
+Garissa,1,5,17,17,17
+Garissa,2,10,8,8,8
+Garissa,4,4,17,17,17
+Garissa,5,6,2,2,2
+Garissa,9,5,13,13,13
+Garissa,13,2,13,13,13
+Garissa,15,5,2,2,2
+Garissa,16,5,6,6,6
+Garissa,20,2,2,2,2
+Garissa,30,3,10,10,10
+Garissa,34,5,4,4,4
+Garissa,41,2,17,17,17
+Garissa,61,2,6,6,6
+Garissa,70,2,8,8,8
+Garissa,76,1,21,21,21
+Garissa,78,1,4,4,4
+Homa Bay,0,3,6,2,2
+Homa Bay,1,3,6,0,6
+Homa Bay,2,4,4,4,4
+Homa Bay,3,3,8,8,8
+Homa Bay,5,5,6,0,0
+Homa Bay,6,2,12,0,0
+Homa Bay,12,7,22,16,16
+Homa Bay,15,11,4,4,4
+Homa Bay,17,4,8,8,8
+Homa Bay,19,3,14,14,14
+Homa Bay,20,2,6,6,6
+Homa Bay,22,4,6,6,6
+Homa Bay,23,2,8,8,8
+Homa Bay,24,3,16,16,16
+Homa Bay,30,1,10,10,10
+Homa Bay,31,2,14,14,14
+Homa Bay,32,2,22,16,2
+Homa Bay,34,2,10,10,10
+Homa Bay,35,4,22,16,22
+Homa Bay,39,3,2,0,2
+Homa Bay,41,3,6,6,6
+Homa Bay,42,3,2,0,2
+Homa Bay,51,1,22,16,22
+Homa Bay,52,3,18,18,18
+Homa Bay,57,1,4,4,4
+Homa Bay,58,2,4,4,4
+Homa Bay,64,2,2,2,2
+Homa Bay,67,2,2,2,2
+Homa Bay,86,1,6,4,4
+Homa Bay,96,1,10,10,10
+Homa Bay,98,1,26,26,26
+Kajiado,0,6,2,2,2
+Kajiado,1,4,5,5,5
+Kajiado,3,7,3,3,3
+Kajiado,6,9,1,1,1
+Kajiado,23,5,1,1,1
+Kajiado,31,12,1,1,1
+Kajiado,37,3,2,2,2
+Kajiado,41,1,2,2,2
+Kajiado,50,5,2,2,2
+Kajiado,52,4,2,2,2
+Kajiado,66,2,2,2,2
+Kakamega,0,2,6,4,4
+Kakamega,1,3,9,8,8
+Kakamega,2,3,9,9,9
+Kakamega,3,3,6,4,4
+Kakamega,4,3,5,2,2
+Kakamega,5,5,5,5,5
+Kakamega,6,3,6,6,6
+Kakamega,7,9,2,2,2
+Kakamega,8,1,3,3,3
+Kakamega,10,8,4,4,4
+Kakamega,11,3,2,2,2
+Kakamega,13,1,7,7,7
+Kakamega,16,1,4,4,4
+Kakamega,17,1,11,9,9
+Kakamega,18,2,4,4,4
+Kakamega,19,1,9,8,8
+Kakamega,22,3,4,3,3
+Kakamega,23,3,2,2,2
+Kakamega,25,1,7,7,7
+Kakamega,26,2,2,2,2
+Kakamega,27,1,13,12,12
+Kakamega,29,3,10,9,9
+Kakamega,30,6,2,2,2
+Kakamega,31,3,10,10,10
+Kakamega,36,3,8,7,8
+Kakamega,37,4,11,10,10
+Kakamega,43,1,6,4,4
+Kakamega,44,2,3,2,2
+Kakamega,46,1,4,4,4
+Kakamega,49,1,6,6,6
+Kakamega,50,2,4,4,4
+Kakamega,51,3,12,10,10
+Kakamega,57,2,12,10,10
+Kakamega,62,1,5,5,5
+Kakamega,64,1,1,1,1
+Kakamega,75,1,5,2,3
+Kakamega,82,2,2,2,2
+Kakamega,91,1,9,8,8
+Kakamega,92,1,2,2,2
+Kakamega,93,1,11,11,11
+Kakamega,95,1,6,6,6
+Kericho,3,4,1,1,1
+Kericho,4,3,5,5,5
+Kericho,7,4,1,1,1
+Kericho,8,6,1,1,1
+Kericho,11,3,5,5,5
+Kericho,12,2,1,1,1
+Kericho,13,4,3,3,3
+Kericho,15,4,5,5,5
+Kericho,18,3,2,2,2
+Kericho,21,4,3,3,3
+Kericho,37,4,5,5,5
+Kericho,44,5,1,1,1
+Kericho,45,1,1,1,1
+Kericho,68,1,6,6,6
+Kiambu,0,5,20,17,17
+Kiambu,1,3,4,4,4
+Kiambu,2,2,15,6,8
+Kiambu,3,4,2,0,1
+Kiambu,4,2,12,4,4
+Kiambu,5,4,14,7,7
+Kiambu,6,1,7,5,5
+Kiambu,7,2,8,6,6
+Kiambu,8,3,11,5,5
+Kiambu,9,3,9,9,9
+Kiambu,10,4,6,6,6
+Kiambu,12,1,10,10,10
+Kiambu,13,3,16,16,16
+Kiambu,14,2,18,8,9
+Kiambu,15,3,11,9,11
+Kiambu,17,5,16,14,14
+Kiambu,20,1,13,9,13
+Kiambu,21,1,10,10,10
+Kiambu,23,3,8,8,8
+Kiambu,25,2,8,5,6
+Kiambu,26,3,16,16,16
+Kiambu,32,1,19,15,19
+Kiambu,38,2,7,0,7
+Kiambu,39,3,22,12,15
+Kiambu,44,2,6,4,6
+Kiambu,47,3,13,13,13
+Kiambu,48,1,1,1,1
+Kiambu,52,1,19,19,19
+Kiambu,54,2,22,12,22
+Kiambu,57,3,19,5,19
+Kiambu,64,3,22,22,22
+Kiambu,65,1,5,4,4
+Kiambu,72,1,13,6,13
+Kiambu,74,1,16,16,16
+Kiambu,78,1,4,4,4
+Kiambu,86,1,1,1,1
+Kiambu,88,1,1,1,1
+Kiambu,91,1,14,14,14
+Kiambu,94,2,19,4,15
+Kiambu,96,1,13,13,13
+Kilifi,0,2,6,6,6
+Kilifi,1,3,5,5,5
+Kilifi,5,5,3,3,3
+Kilifi,6,4,2,2,2
+Kilifi,7,8,4,4,4
+Kilifi,8,5,5,5,5
+Kilifi,9,2,2,2,2
+Kilifi,11,4,2,2,2
+Kilifi,13,3,7,7,7
+Kilifi,15,5,2,2,2
+Kilifi,18,5,5,5,5
+Kilifi,19,3,3,3,3
+Kilifi,22,5,1,1,1
+Kilifi,23,1,3,3,3
+Kilifi,26,5,5,5,5
+Kilifi,30,6,3,3,3
+Kilifi,36,3,1,1,1
+Kirinyaga,0,13,2,2,2
+Kirinyaga,1,5,1,1,1
+Kirinyaga,5,14,1,1,1
+Kirinyaga,22,5,4,4,4
+Kirinyaga,27,3,2,2,2
+Kirinyaga,39,4,3,3,3
+Kirinyaga,42,12,1,1,1
+Kisii,0,5,7,7,7
+Kisii,2,4,2,2,2
+Kisii,3,3,9,9,9
+Kisii,4,7,4,4,4
+Kisii,5,2,2,2,2
+Kisii,7,3,10,10,10
+Kisii,8,3,2,2,2
+Kisii,10,2,10,10,10
+Kisii,11,1,6,6,6
+Kisii,13,5,6,6,6
+Kisii,15,4,3,3,3
+Kisii,20,2,6,6,6
+Kisii,22,3,1,1,1
+Kisii,24,3,6,5,5
+Kisii,27,9,6,6,6
+Kisii,29,4,7,7,7
+Kisii,30,2,6,6,6
+Kisii,32,4,12,12,12
+Kisii,33,5,1,1,1
+Kisii,36,1,7,7,7
+Kisii,44,2,7,7,7
+Kisii,56,1,10,9,9
+Kisii,57,1,5,5,5
+Kisii,58,1,9,9,9
+Kisii,66,1,4,3,3
+Kisii,67,3,2,2,2
+Kisii,69,3,9,9,9
+Kisii,71,2,6,6,6
+Kisii,74,2,8,8,8
+Kisii,82,3,5,5,5
+Kisumu,0,3,8,6,6
+Kisumu,5,5,22,22,22
+Kisumu,9,11,3,3,3
+Kisumu,16,4,4,4,4
+Kisumu,20,8,12,12,12
+Kisumu,28,15,8,7,7
+Kisumu,42,2,9,9,9
+Kisumu,54,2,12,12,12
+Kitui,0,2,12,12,12
+Kitui,1,7,12,11,11
+Kitui,2,4,5,5,5
+Kitui,3,2,1,1,1
+Kitui,4,2,5,5,5
+Kitui,6,3,7,3,6
+Kitui,8,2,4,4,4
+Kitui,9,3,9,8,8
+Kitui,10,4,1,1,1
+Kitui,11,2,6,6,6
+Kitui,12,4,8,6,6
+Kitui,13,6,5,1,4
+Kitui,15,2,4,4,4
+Kitui,16,5,3,0,3
+Kitui,21,6,3,3,3
+Kitui,23,5,6,1,5
+Kitui,25,3,8,8,8
+Kitui,26,1,2,2,2
+Kitui,30,3,5,4,4
+Kitui,33,5,1,1,1
+Kitui,37,2,7,7,7
+Kitui,39,1,5,5,5
+Kitui,41,2,2,2,2
+Kitui,42,2,9,9,9
+Kitui,43,1,3,2,2
+Kitui,48,2,6,6,6
+Kitui,49,3,8,8,8
+Kitui,73,3,8,6,6
+Kitui,94,1,1,1,1
+Kitui,97,1,2,2,2
+Kwale,0,8,1,1,1
+Kwale,3,14,1,1,1
+Kwale,6,10,5,5,5
+Kwale,14,6,1,1,1
+Lamu,4,12,1,1,1
+Machakos,0,11,5,5,5
+Machakos,1,2,13,0,9
+Machakos,2,3,14,11,11
+Machakos,3,7,5,5,5
+Machakos,4,6,5,5,5
+Machakos,5,4,14,11,11
+Machakos,6,4,16,16,16
+Machakos,8,5,13,0,0
+Machakos,10,2,21,21,21
+Machakos,20,4,2,2,2
+Machakos,23,2,5,5,5
+Machakos,24,1,3,3,3
+Machakos,25,1,14,5,5
+Machakos,26,2,9,9,9
+Machakos,27,5,15,10,10
+Machakos,29,2,4,4,4
+Machakos,30,4,15,15,15
+Machakos,31,4,2,2,2
+Machakos,32,3,14,8,8
+Machakos,41,2,17,11,11
+Machakos,43,1,15,15,15
+Machakos,45,3,2,2,2
+Machakos,47,2,12,12,12
+Machakos,49,2,16,16,16
+Machakos,56,2,16,1,8
+Machakos,58,4,4,0,4
+Machakos,84,2,3,3,3
+Machakos,88,1,7,7,7
+Machakos,93,1,17,8,8
+Makueni,0,7,1,1,1
+Makueni,1,3,4,4,4
+Makueni,2,18,2,2,2
+Makueni,3,6,4,4,4
+Makueni,17,6,4,4,4
+Makueni,18,4,3,3,3
+Makueni,19,6,4,4,4
+Makueni,29,5,8,6,8
+Makueni,34,10,2,2,2
+Makueni,35,2,4,4,4
+Makueni,38,6,6,6,6
+Makueni,41,6,4,4,4
+Makueni,65,3,4,4,4
+Mandera,9,8,2,2,2
+Marsabit,12,4,2,2,2
+Marsabit,14,7,1,1,1
+Marsabit,16,16,2,2,2
+Marsabit,21,5,2,2,2
+Marsabit,26,9,1,1,1
+Meru,0,2,12,12,12
+Meru,1,1,3,3,3
+Meru,2,5,14,8,13
+Meru,3,7,11,7,9
+Meru,4,4,7,7,7
+Meru,5,5,6,6,6
+Meru,6,3,6,6,6
+Meru,7,4,20,20,20
+Meru,8,1,7,6,6
+Meru,9,9,5,5,5
+Meru,10,1,6,6,6
+Meru,11,2,15,9,11
+Meru,12,4,6,6,6
+Meru,15,2,2,2,2
+Meru,16,2,17,13,13
+Meru,17,4,7,5,5
+Meru,18,3,22,22,22
+Meru,21,3,13,13,13
+Meru,23,4,7,7,7
+Meru,25,2,3,3,3
+Meru,28,2,9,6,6
+Meru,29,3,9,9,9
+Meru,34,1,17,17,17
+Meru,39,3,3,0,3
+Meru,40,2,8,8,8
+Meru,46,3,20,18,18
+Meru,49,2,8,5,6
+Meru,50,4,3,1,3
+Meru,57,2,12,8,8
+Meru,64,2,5,5,5
+Meru,66,1,3,3,3
+Meru,67,4,20,20,20
+Meru,83,1,1,1,1
+Meru,84,1,11,9,9
+Meru,97,1,9,9,9
+Migori,0,10,3,3,3
+Migori,1,3,6,6,6
+Migori,2,7,1,1,1
+Migori,3,5,3,1,3
+Migori,5,3,2,2,2
+Migori,9,5,1,0,1
+Migori,10,6,3,0,0
+Migori,11,1,14,14,14
+Migori,13,9,6,1,6
+Migori,14,10,5,0,0
+Migori,16,2,2,2,2
+Migori,19,2,5,5,5
+Migori,28,3,10,10,10
+Migori,32,1,2,2,2
+Migori,35,3,4,4,4
+Migori,36,1,13,10,13
+Migori,39,1,11,10,10
+Migori,46,4,4,4,4
+Migori,50,2,12,9,9
+Migori,57,2,1,1,1
+Migori,58,2,4,2,2
+Migori,63,3,14,11,11
+Migori,73,1,1,1,1
+Mombasa,1,8,4,4,4
+Mombasa,2,5,2,2,2
+Mombasa,12,7,2,2,2
+Mombasa,13,5,6,6,6
+Mombasa,14,7,8,8,8
+Mombasa,27,3,2,2,2
+Mombasa,48,4,3,3,3
+Mombasa,61,3,4,4,4
+Mombasa,91,1,3,3,3
+Murang'a,0,4,4,3,4
+Murang'a,1,4,4,4,4
+Murang'a,2,7,2,2,2
+Murang'a,3,2,4,2,4
+Murang'a,4,2,5,5,5
+Murang'a,5,4,6,6,6
+Murang'a,6,3,1,1,1
+Murang'a,7,4,1,1,1
+Murang'a,8,6,2,2,2
+Murang'a,11,3,2,1,1
+Murang'a,12,2,2,2,2
+Murang'a,14,2,3,3,3
+Murang'a,15,2,2,1,2
+Murang'a,16,4,3,3,3
+Murang'a,19,2,2,2,2
+Murang'a,21,5,5,5,5
+Murang'a,26,4,5,5,5
+Murang'a,27,4,3,3,3
+Murang'a,30,2,3,3,3
+Murang'a,35,3,2,2,2
+Murang'a,36,5,3,3,3
+Murang'a,37,1,2,1,1
+Murang'a,39,5,4,4,4
+Murang'a,41,4,2,2,2
+Murang'a,51,3,2,1,2
+Murang'a,55,3,4,4,4
+Murang'a,98,1,5,2,5
+Nairobi,1,4,12,2,10
+Nairobi,2,3,7,7,7
+Nairobi,3,2,11,6,10
+Nairobi,4,1,29,16,16
+Nairobi,5,1,29,17,17
+Nairobi,7,2,11,7,7
+Nairobi,9,5,17,17,17
+Nairobi,11,1,4,2,4
+Nairobi,12,5,3,3,3
+Nairobi,14,3,14,0,10
+Nairobi,15,4,33,10,10
+Nairobi,16,2,9,7,7
+Nairobi,17,1,13,5,13
+Nairobi,18,1,2,2,2
+Nairobi,19,3,10,9,9
+Nairobi,22,4,2,2,2
+Nairobi,23,3,4,1,4
+Nairobi,30,4,12,8,12
+Nairobi,31,2,2,1,2
+Nairobi,32,1,16,9,15
+Nairobi,33,1,9,2,2
+Nairobi,36,2,10,0,10
+Nairobi,37,1,1,1,1
+Nairobi,38,1,11,6,6
+Nairobi,39,1,6,0,6
+Nairobi,40,3,13,2,2
+Nairobi,41,2,12,5,5
+Nairobi,45,2,28,15,15
+Nairobi,46,1,2,0,2
+Nairobi,47,1,5,5,5
+Nairobi,52,3,11,2,3
+Nairobi,62,2,12,3,3
+Nairobi,64,3,25,10,4
+Nairobi,66,1,28,15,15
+Nairobi,70,2,24,16,16
+Nairobi,71,1,11,11,11
+Nairobi,72,1,13,10,10
+Nairobi,73,1,10,6,5
+Nairobi,74,1,6,6,6
+Nairobi,75,1,5,0,0
+Nairobi,79,1,23,16,20
+Nairobi,81,1,24,18,18
+Nairobi,83,1,3,3,3
+Nairobi,86,1,29,11,11
+Nairobi,89,1,14,11,11
+Nakuru,1,6,1,1,1
+Nakuru,3,2,3,3,3
+Nakuru,4,4,6,6,6
+Nakuru,5,3,12,12,12
+Nakuru,6,6,4,4,4
+Nakuru,7,12,3,3,3
+Nakuru,8,3,5,4,4
+Nakuru,10,5,4,4,4
+Nakuru,11,2,2,2,2
+Nakuru,14,3,7,7,7
+Nakuru,16,5,12,2,12
+Nakuru,17,3,6,6,6
+Nakuru,19,1,4,4,4
+Nakuru,21,3,2,2,2
+Nakuru,22,2,4,4,4
+Nakuru,26,1,4,4,4
+Nakuru,30,2,5,4,4
+Nakuru,31,3,3,3,3
+Nakuru,33,1,1,1,1
+Nakuru,34,3,9,9,9
+Nakuru,46,2,18,18,18
+Nakuru,47,1,8,8,8
+Nakuru,54,3,6,6,6
+Nakuru,75,2,4,4,4
+Nakuru,88,2,8,8,8
+Nandi,0,5,7,7,7
+Nandi,1,2,20,20,20
+Nandi,2,4,8,8,8
+Nandi,3,5,3,3,3
+Nandi,4,14,5,5,5
+Nandi,6,6,7,7,7
+Nandi,7,5,23,18,18
+Nandi,8,13,8,8,8
+Nandi,10,4,14,14,14
+Nandi,11,2,6,6,6
+Nandi,12,3,5,5,5
+Nandi,14,3,10,6,6
+Nandi,17,1,6,6,6
+Nandi,18,2,14,14,14
+Nandi,22,7,10,10,10
+Nandi,23,4,14,14,14
+Nandi,26,3,8,8,8
+Nandi,27,3,8,8,8
+Nandi,34,2,4,4,4
+Nandi,35,2,4,4,4
+Nandi,57,2,4,4,4
+Nandi,58,2,2,2,2
+Nandi,59,1,3,3,3
+Nandi,67,2,16,16,16
+Nandi,95,1,9,9,9
+Narok,0,20,1,1,1
+Narok,1,7,5,5,5
+Narok,2,5,2,2,2
+Narok,3,3,11,11,11
+Narok,4,6,2,2,2
+Narok,7,7,3,3,3
+Narok,10,2,3,3,3
+Narok,12,2,5,5,5
+Narok,13,6,6,6,6
+Narok,19,4,4,4,4
+Narok,28,5,2,2,2
+Narok,33,8,5,5,5
+Narok,47,1,2,2,2
+Narok,48,3,7,7,7
+Narok,55,3,15,14,14
+Nyamira,0,14,1,1,1
+Nyamira,2,12,1,1,1
+Nyamira,3,4,2,2,2
+Nyamira,11,8,1,1,1
+Nyamira,12,11,1,1,1
+Nyamira,15,13,1,1,1
+Nyamira,19,3,1,1,1
+Nyamira,57,2,2,2,2
+Nyandarua,0,7,4,4,4
+Nyandarua,2,8,1,1,1
+Nyandarua,3,4,2,2,2
+Nyandarua,5,3,4,4,4
+Nyandarua,6,12,7,7,7
+Nyandarua,7,7,4,4,4
+Nyandarua,10,4,1,1,1
+Nyandarua,12,4,1,1,1
+Nyandarua,14,4,10,10,10
+Nyandarua,18,3,7,7,7
+Nyandarua,19,6,1,1,1
+Nyandarua,35,5,6,6,6
+Nyandarua,42,3,4,4,4
+Nyandarua,59,2,1,1,1
+Nyeri,2,4,2,2,2
+Nyeri,3,4,11,11,11
+Nyeri,7,7,1,1,1
+Nyeri,8,5,1,1,1
+Nyeri,10,3,1,1,1
+Nyeri,11,6,2,2,2
+Nyeri,23,5,1,1,1
+Nyeri,34,3,2,2,2
+Nyeri,47,3,1,1,1
+Nyeri,51,6,2,2,2
+Nyeri,53,2,1,1,1
+Nyeri,65,6,3,3,3
+Siaya,0,7,4,4,4
+Siaya,1,6,1,1,1
+Siaya,2,11,1,1,1
+Siaya,3,6,3,3,3
+Siaya,4,5,2,2,2
+Siaya,5,8,2,2,2
+Siaya,8,5,3,3,3
+Siaya,9,2,2,2,2
+Siaya,12,2,4,4,4
+Siaya,14,7,4,2,2
+Siaya,19,4,2,2,2
+Siaya,27,4,3,3,3
+Siaya,32,3,2,2,2
+Siaya,35,2,4,4,4
+Siaya,36,4,4,4,4
+Siaya,37,4,4,4,4
+Siaya,38,2,4,3,3
+Siaya,41,2,1,1,1
+Siaya,61,3,2,2,2
+Siaya,63,2,2,2,2
+Siaya,76,1,6,6,6
+Siaya,79,1,7,7,7
+Siaya,91,1,1,1,1
+Taita Taveta,2,8,4,4,4
+Taita Taveta,6,6,2,2,2
+Taita Taveta,21,7,2,2,2
+Taita Taveta,25,2,4,4,4
+Taita Taveta,28,6,2,2,2
+Taita Taveta,30,4,2,2,2
+Taita Taveta,31,5,2,2,2
+Tana River,0,12,2,2,2
+Tana River,3,7,1,1,1
+Tana River,8,7,1,1,1
+Tana River,24,6,2,2,2
+Tharaka-Nithi,23,8,1,1,1
+Trans Nzoia,0,7,2,2,2
+Trans Nzoia,1,3,2,2,2
+Trans Nzoia,2,9,3,3,3
+Trans Nzoia,3,3,4,4,4
+Trans Nzoia,4,9,11,11,11
+Trans Nzoia,6,3,1,1,1
+Trans Nzoia,8,5,7,7,7
+Trans Nzoia,10,7,5,5,5
+Trans Nzoia,12,5,6,6,6
+Trans Nzoia,13,2,15,15,15
+Trans Nzoia,15,7,7,7,7
+Trans Nzoia,21,6,6,6,6
+Trans Nzoia,23,3,2,2,2
+Trans Nzoia,24,3,4,4,4
+Trans Nzoia,26,4,5,5,5
+Trans Nzoia,40,3,11,11,11
+Trans Nzoia,46,6,3,3,3
+Trans Nzoia,50,7,7,7,7
+Trans Nzoia,54,2,14,14,14
+Trans Nzoia,56,4,9,9,9
+Trans Nzoia,72,2,2,2,2
+Turkana,0,3,9,6,6
+Turkana,1,6,1,1,1
+Turkana,3,6,11,11,11
+Turkana,5,7,2,2,2
+Turkana,7,5,10,10,10
+Turkana,8,4,1,1,1
+Turkana,12,2,1,1,1
+Turkana,13,2,3,3,3
+Turkana,15,3,14,14,14
+Turkana,16,2,10,10,10
+Turkana,17,3,14,14,14
+Turkana,18,2,9,9,9
+Turkana,19,2,16,16,16
+Turkana,21,3,13,13,13
+Turkana,23,4,11,11,11
+Turkana,25,4,1,1,1
+Turkana,26,2,16,16,16
+Turkana,28,3,11,11,11
+Turkana,31,5,9,9,9
+Turkana,32,4,14,14,14
+Turkana,34,4,2,2,2
+Turkana,42,3,12,12,12
+Turkana,58,4,6,6,6
+Turkana,75,1,9,6,6
+Uasin Gishu,0,5,5,5,5
+Uasin Gishu,1,8,5,5,5
+Uasin Gishu,2,4,30,30,30
+Uasin Gishu,3,8,16,8,8
+Uasin Gishu,5,4,20,20,20
+Uasin Gishu,6,4,20,20,20
+Uasin Gishu,8,4,22,22,22
+Uasin Gishu,9,15,20,20,20
+Uasin Gishu,12,7,22,14,14
+Uasin Gishu,14,3,24,24,24
+Uasin Gishu,17,3,14,7,14
+Uasin Gishu,27,4,22,14,22
+Uasin Gishu,54,3,31,31,31
+Uasin Gishu,65,3,10,10,10
+Uasin Gishu,83,1,14,14,14
+Uasin Gishu,91,3,16,8,8
+Vihiga,0,12,4,4,4
+Vihiga,3,5,4,4,4
+Vihiga,5,3,1,1,1
+Vihiga,7,16,1,1,1
+Vihiga,10,2,4,4,4
+Vihiga,18,6,4,4,4
+Vihiga,37,3,1,1,1
+Vihiga,42,2,1,1,1
+Vihiga,64,1,1,1,1
+Vihiga,66,2,4,4,4
+Vihiga,68,1,2,2,2
+Vihiga,85,1,1,1,1
+Wajir,0,2,2,2,2
+Wajir,6,4,2,2,2
+Wajir,30,1,2,2,2
+West Pokot,1,6,2,2,2
+West Pokot,2,8,4,4,4
+West Pokot,3,7,2,2,2
+West Pokot,4,10,4,4,4
+West Pokot,5,7,4,4,4
+West Pokot,7,7,3,3,3
+West Pokot,18,7,1,1,1
+West Pokot,28,6,2,2,2
+West Pokot,47,4,6,6,6
+West Pokot,67,2,4,4,4
