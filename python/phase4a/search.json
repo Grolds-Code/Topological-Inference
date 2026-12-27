@@ -1,0 +1,231 @@
+[
+  {
+    "query": "Horn closure systems union closed dual Horn nearest solution Hamming distance cardinality repairs Boolean constraint optimization",
+    "id": 1,
+    "links": [
+      "https://repositum.tuwien.at/bitstream/20.500.12708/262/2/Behrisch%20Mike%20-%202018%20-%20Minimal%20Distance%20of%20Propositional%20Models.pdf",
+      "https://link.springer.com/article/10.1007/s00224-018-9896-8",
+      "https://www.cs.cornell.edu/~jnfoster/papers/optimal-repair.pdf",
+      "https://gleissen.github.io/papers/symb-polytopes.pdf"
+    ]
+  },
+  {
+    "query": "network failure inference reachable unreachable nodes root partial observations consistent node failures connectivity hidden nodes reconstruction network damage graph",
+    "id": 2,
+    "links": [
+      "https://www.sciencedirect.com/science/article/pii/S0166531615000516",
+      "https://www.catalyzex.com/paper/mapping-network-states-using-connectivity",
+      "https://epubs.siam.org/doi/abs/10.1137/070697793?journalCode=smjcat",
+      "https://www.researchgate.net/publication/220700869_A_Theory_of_System_Behaviour_in_the_Presence_of_Node_and_Link_Failures",
+      "https://arxiv.org/abs/2012.03413",
+      "https://www.sciencedirect.com/science/article/pii/S0020019023000935",
+      "https://iopscience.iop.org/article/10.1088/1367-2630/ae5f3e"
+    ]
+  },
+  {
+    "query": "reachability queries incomplete graphs certain possible answers graph incomplete information simultaneous possible worlds",
+    "id": 3,
+    "links": [
+      "https://www.cs.uic.edu/~bglavic/dbgroup/assets/pdfpubls/FH19.pdf",
+      "https://ijcai.org/proceedings/2015/609",
+      "https://pure.uva.nl/ws/files/161851144/2308.06585.pdf",
+      "https://web.cs.ucdavis.edu/~green/courses/ecs289f-w10/pods07.pdf"
+    ]
+  },
+  {
+    "query": "computational topology imprecise terrain uncertain data topological features uncertain scalar fields possible guaranteed connected components",
+    "id": 4,
+    "links": [
+      "https://users.cs.duke.edu/~pankaj/publications/papers/prob-ct.pdf",
+      "https://onlinelibrary.wiley.com/doi/10.1111/cgf.12359",
+      "https://www.sciencedirect.com/science/article/pii/S0097849314000247",
+      "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0126383"
+    ]
+  },
+  {
+    "query": "graph torso separation proposition Marx Sullivan Razgon constrained separation graph torso",
+    "id": 5,
+    "links": [
+      "https://www.scienceopen.com/document?vid=41e1f3c7-48c7-4edb-938c-81eeff9370e3",
+      "https://luc.devroye.org/Devroye%2BLugosi%2BZwiernik-GraphicalModelSeparataionNumber-2026.pdf",
+      "https://www.researchgate.net/publication/24014360_Treewidth_reduction_for_constrained_separation_and_bipartization_problems",
+      "https://d-nb.info/1365354016/34"
+    ]
+  },
+  {
+    "query": "stochastic Boolean function evaluation multiple functions shared tests connectivity limited query graph connectivity test optimal adaptive",
+    "id": 6,
+    "links": [
+      "https://borowiecki.dev/pdf/2601.06723",
+      "https://par.nsf.gov/servlets/purl/10435780",
+      "https://www.researchgate.net/publication/364599291_Adaptivity_Gaps_for_the_Stochastic_Boolean_Function_Evaluation_Problem",
+      "https://arxiv.org/abs/2302.13036"
+    ]
+  },
+  {
+    "query": "\"Mapping Network States Using Connectivity Queries\" source network inference observations failures",
+    "id": 7,
+    "links": [
+      "https://faculty.cc.gatech.edu/~badityap/papers/netpath-bigdata20.pdf",
+      "https://arxiv.org/abs/2012.03413",
+      "https://par.nsf.gov/servlets/purl/10204782"
+    ]
+  },
+  {
+    "query": "union closed families dual horn closure intersection Horn formulas McKinsey closure system Horn characteristic models",
+    "id": 8,
+    "links": [
+      "https://wrap.warwick.ac.uk/id/eprint/180696/1/1-s2.0-S0097316523000869-main.pdf",
+      "https://www.cs.cornell.edu/selman/papers/pdf/horn-rel.pdf",
+      "https://www.lab2.kuis.kyoto-u.ac.jp/keisan-genkai/reports/2004/NHC-Report-H16-part3.pdf",
+      "https://www.sciencedirect.com/science/article/pii/S0097316523000869"
+    ]
+  },
+  {
+    "query": "graph antimatroid node search connected sets containing root projection union closed antimatroids",
+    "id": 9,
+    "links": [
+      "https://page.math.tu-berlin.de/~felsner/Lehre/SemMatS/Literatur/BjoernerZiegler%3AGreedoids.pdf",
+      "https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/1114-21.pdf",
+      "https://jeremymartinmath.github.io/seminars/Marshall20201016.pdf",
+      "https://www.sciencedirect.com/science/article/pii/S0166218X02005814"
+    ]
+  },
+  {
+    "query": "rooted maximum weight connected subgraph node negative weights exact algorithm flow formulation connectivity constraints",
+    "id": 10,
+    "links": [
+      "https://ivanaljubic.github.io/docs/publications/rootedMWCS_final.pdf",
+      "https://onlinelibrary.wiley.com/doi/10.1002/net.22101",
+      "https://research.wu.ac.at/en/publications/the-rooted-maximum-node-weight-connected-subgraph-problem/",
+      "https://citeseerx.ist.psu.edu/document?doi=38fb4f8df2e5d3df616e3b290b2f25bd81eee27d&repid=rep1&type=pdf"
+    ]
+  },
+  {
+    "query": "constraints reachability graph variables lower upper graphs connected constraint mandatory nodes graph propagator connected global constraint graph domain graph lower bound upper bound",
+    "id": 11,
+    "links": [
+      "https://www.dcs.gla.ac.uk/~pat/cpM/papers/CP_Handbook-20060315-final.pdf",
+      "https://webperso.info.ucl.ac.be/~yde/Papers/thesis-dooms2006.pdf",
+      "https://webperso.info.ucl.ac.be/~yde/Papers/thesis-dooms2006.pdf"
+    ]
+  },
+  {
+    "query": "\"Determining Source-Destination Connectivity\" uncertain graphs cost Fu tests",
+    "id": 12,
+    "links": [
+      "https://www.cs.sjtu.edu.cn/~fu-ly/paper/TON_uncertain_graph.pdf",
+      "https://www.cs.sjtu.edu.cn/~fu-ly/paper/TON_uncertain_graph.pdf",
+      "https://www.cs.sjtu.edu.cn/~fu-ly/paper/TON_uncertain_graph.pdf"
+    ]
+  },
+  {
+    "query": "bipartite minimum vertex cover matching Konig theorem algorithms binary isotonic regression monotonicity violations distance to monotonicity transitive closure",
+    "id": 13,
+    "links": [
+      "https://www.extremalcombinatorics.com/optimization/notes/sec_matchingBip.html",
+      "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.bipartite.matching.to_vertex_cover.html",
+      "https://paperzz.com/doc/8191582/isotonic-regression-via-partitioning---eecs-%40-michigan",
+      "https://web.eecs.umich.edu/~qstout/abs/LpviaL0.html"
+    ]
+  },
+  {
+    "query": "Hamming distance monotonicity boolean poset violation graph maximum matching distance monotone functions",
+    "id": 14,
+    "links": [
+      "https://cs-people.bu.edu/sofya/sublinear-course/slides/Sublinear25-lec19.pdf",
+      "https://www.cslib.io/cslib-frontier/CslibFrontier/Computability/PropertyTesting/Boolean/MonotonicityAndHypergrid.html",
+      "https://www.cslib.io/cslib-frontier/CslibFrontier/Computability/PropertyTesting/Monotonicity/Basic.html",
+      "https://theoryofcomputing.org/articles/v015a001/v015a001.pdf",
+      "https://www.researchgate.net/publication/400894741_Testing_Monotonicity_of_Real-Valued_Functions_on_DAGs"
+    ]
+  },
+  {
+    "query": "graph sandwich connected induced constraints implications connected subgraph with dependencies graph closure network design precedence rooted",
+    "id": 15,
+    "links": [
+      "https://www.jeffreyheinz.net/classes/20F/materials/readings/KollerFriedman2009-Chap02.pdf",
+      "https://en.wikipedia.org/wiki/Graph_sandwich_problem",
+      "https://www.sciencedirect.com/science/article/pii/S1571066119300866",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5123252/",
+      "https://link.springer.com/article/10.1007/s10626-026-00431-2",
+      "https://onlinelibrary.wiley.com/doi/full/10.1002/net.22101"
+    ]
+  },
+  {
+    "query": "Manski partial identification missing data bounds identification region worst case missing data",
+    "id": 16,
+    "links": [
+      "https://www.sciencedirect.com/science/article/pii/S030440760500062X",
+      "https://www.sciencedirect.com/science/article/pii/S0888613X04001124",
+      "https://citeseerx.ist.psu.edu/document?doi=a8371307d6766bf6f3a0f97db7f67d2ce6437668&repid=rep1&type=pdf",
+      "https://michael-curran.com/teaching/MSc-notes.pdf"
+    ]
+  },
+  {
+    "query": "network induced connected subgraph forced adjacent vertices reachability positive negative terminals connectivity failure observation negative information inference unobserved nodes",
+    "id": 17,
+    "links": [
+      "https://ktfoerster.github.io/paper/2017-dynamic-labelings.pdf",
+      "https://en.wikipedia.org/wiki/Reachability",
+      "https://www.cambridge.org/core/journals/network-science/article/when-can-networks-be-inferred-from-observed-groups/7DC873B0E2D9174DAB80AF25C4B68D51",
+      "https://arxiv.org/abs/1912.08465",
+      "https://borowiecki.dev/pdf/2611.21856"
+    ]
+  },
+  {
+    "query": "\"connectivity queries\" \"unreachable\" inference graph network positive negative observations NETPATH source failures minimum disagreement",
+    "id": 18,
+    "links": [
+      "https://www.researchgate.net/publication/336140129_ARROW_Approximating_Reachability_using_Random_walks_Over_Web-scale_Graphs",
+      "https://cran.r-universe.dev/netmeta/doc/manual.html",
+      "https://networkdoctor.dev/docs/reference/",
+      "https://documentation.solarwinds.com/en/success_center/observability/content/intro/monitor-network-paths.htm",
+      "https://www.solarwinds.com/network-performance-monitor/use-cases/netpath?CMP=ORG-BLG-DNS-X_WW_X_NP_X_X_EN_X_X-NPM-20200429_HowtoRecoverorR_X_X_VidNo_X-X",
+      "https://s3.amazonaws.com/documentation.solarwindsmsp.com/remote-management/preview/netpath.htm"
+    ]
+  },
+  {
+    "query": "constrained separation and applications torso definition 2.5 marx osullivan razgon site:cs.bme.hu",
+    "id": 19,
+    "links": [
+      "https://www.cs.bme.hu/~dmarx/papers/marx-tw-reduction-talg.pdf",
+      "https://www.researchgate.net/publication/24014360_Treewidth_reduction_for_constrained_separation_and_bipartization_problems",
+      "https://dblp.uni-trier.de/pid/o/BarryOSullivan.html"
+    ]
+  },
+  {
+    "query": "set covering NP complete Karp reducibility combinatorial problems set covering 1972",
+    "id": 20,
+    "links": [
+      "https://www.researchgate.net/publication/221580898_Reducibility_Among_Combinatorial_Problems",
+      "https://people.seas.harvard.edu/~madhusudan/courses/Fall2020/Lectures/L19-after.pdf",
+      "https://studylib.net/doc/27985824/karp1972",
+      "https://algorithm.tamnd.com/karps-21-np-complete-problems/",
+      "https://mathworld.wolfram.com/SetCoverProblem.html"
+    ]
+  },
+  {
+    "query": "graph reliability coherent structure function minimal path sets monotone network reliability Rai Soh",
+    "id": 21,
+    "links": [
+      "https://cran.rstudio.com/web/packages/dist.structure/vignettes/coherent-systems.html",
+      "https://journals.sagepub.com/doi/10.1177/1748006X17744381",
+      "https://www.sciencedirect.com/science/article/pii/S0166218X15002929",
+      "https://www.sciencedirect.com/topics/mathematics/minimal-cut-set",
+      "https://www.dept.aueb.gr/sites/default/files/stat/seminars/triantafillou_webinar.pdf"
+    ]
+  },
+  {
+    "query": "\"connectivity\" \"reachability\" node failures \"reachable\" consistent failure set failure localization incident negative observations unreachable graph monitoring network",
+    "id": 22,
+    "links": [
+      "https://www.sciencedirect.com/topics/computer-science/fault-localization",
+      "https://ece.uwaterloo.ca/~wdietl/teaching/2019s/ece653/lectures/03-Coverage.pdf",
+      "https://www.sciencedirect.com/science/article/abs/pii/S0140366404002592",
+      "https://epubs.siam.org/doi/10.1137/070697793",
+      "https://drops.dagstuhl.de/storage/01oasics/oasics-vol139-nines2026/html/OASIcs.NINeS.2026.4/OASIcs.NINeS.2026.4.html",
+      "https://www.manageengine.com/network-monitoring/tech-topics/router-availability-monitoring.html?utmsource=what-is-router-monitoring"
+    ]
+  }
+]

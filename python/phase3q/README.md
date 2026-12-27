@@ -16,7 +16,7 @@ The replay uses 1,388 linked ward points across 47 counties. Within each county,
 
 | Rule | After two | After five | Share after five | Share after five when more than five wards hidden |
 |---|---:|---:|---:|---:|
-| Uniform random | 13,933.3 | 34,758.9 | 52.15% | 49.71% |
+| Uniform random | 13,932.3 | 34,758.9 | 52.15% | 49.71% |
 | Farthest first | 16,176 | 38,952 | 58.44% | 56.32% |
 | Highest degree | 15,770 | 36,304 | 54.47% | 52.14% |
 | Initial gain ranking | 40,292 | 55,190 | 82.80% | 81.93% |
