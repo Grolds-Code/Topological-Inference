@@ -1,5 +1,7 @@
 # TDA Engine | Python research pilot 0.1
 
+[Phase 4B](phase4b/README.md) characterises when pairwise checks suffice. [Candidate theorem](phase4b/THEORY.md) · [Independent geography](phase4b/confirmed.csv) · [Prior art](phase4b/PRIOR_ART.md)
+
 [Phase 4A](phase4a/README.md) compares pairwise checks with full-map feasibility. [Working paper](phase4a/MANUSCRIPT.md) · [Prior art](phase4a/REVIEW.md) · [Conflict witnesses](phase4a/conflicts.csv)
 
 [Phase 3R](phase3r/README.md) tests paired inspection planning, travel budgets, isolated locations, reporting errors and transfer to a second geography. [Methods and replication](phase3r/METHODS.md)

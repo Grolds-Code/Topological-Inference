@@ -1,0 +1,97 @@
+region,area,mask,fields,ambiguous,structural,pair,higher
+Kenya,Baringo,random,400,361,7,4,0
+Kenya,Baringo,cluster,400,214,0,0,0
+Kenya,Bomet,random,396,141,0,1,0
+Kenya,Bomet,cluster,370,52,0,0,0
+Kenya,Bungoma,random,400,388,25,1,0
+Kenya,Bungoma,cluster,400,229,0,0,0
+Kenya,Busia,random,400,288,4,10,0
+Kenya,Busia,cluster,400,183,0,0,0
+Kenya,Elgeyo-Marakwet,random,398,242,0,6,0
+Kenya,Elgeyo-Marakwet,cluster,400,227,0,0,0
+Kenya,Embu,random,399,180,1,0,0
+Kenya,Embu,cluster,400,147,0,0,0
+Kenya,Garissa,random,400,323,4,26,0
+Kenya,Garissa,cluster,400,184,0,8,0
+Kenya,Homa Bay,random,400,344,22,6,0
+Kenya,Homa Bay,cluster,400,262,0,0,0
+Kenya,Isiolo,random,0,0,0,0,0
+Kenya,Isiolo,cluster,0,0,0,0,0
+Kenya,Kajiado,random,400,195,3,6,0
+Kenya,Kajiado,cluster,400,85,0,0,0
+Kenya,Kakamega,random,400,367,35,9,0
+Kenya,Kakamega,cluster,400,242,0,2,0
+Kenya,Kericho,random,400,276,6,6,0
+Kenya,Kericho,cluster,400,97,0,1,0
+Kenya,Kiambu,random,400,381,51,15,0
+Kenya,Kiambu,cluster,400,221,2,0,0
+Kenya,Kilifi,random,400,301,12,0,0
+Kenya,Kilifi,cluster,400,142,0,0,0
+Kenya,Kirinyaga,random,399,108,0,0,0
+Kenya,Kirinyaga,cluster,400,61,0,0,0
+Kenya,Kisii,random,400,359,9,7,0
+Kenya,Kisii,cluster,400,246,0,7,0
+Kenya,Kisumu,random,400,243,14,2,1
+Kenya,Kisumu,cluster,400,181,20,0,0
+Kenya,Kitui,random,400,358,21,2,0
+Kenya,Kitui,cluster,400,202,0,0,0
+Kenya,Kwale,random,384,70,0,0,0
+Kenya,Kwale,cluster,344,68,0,0,0
+Kenya,Laikipia,random,251,25,0,0,0
+Kenya,Laikipia,cluster,253,0,0,0,0
+Kenya,Lamu,random,61,21,0,0,0
+Kenya,Lamu,cluster,49,12,0,0,0
+Kenya,Machakos,random,400,383,56,12,2
+Kenya,Machakos,cluster,400,253,0,0,0
+Kenya,Makueni,random,400,303,0,6,0
+Kenya,Makueni,cluster,400,215,5,6,0
+Kenya,Mandera,random,400,144,0,0,0
+Kenya,Mandera,cluster,400,16,0,0,0
+Kenya,Marsabit,random,379,228,0,0,0
+Kenya,Marsabit,cluster,349,66,0,0,0
+Kenya,Meru,random,400,366,31,14,0
+Kenya,Meru,cluster,400,265,1,4,0
+Kenya,Migori,random,400,355,13,0,0
+Kenya,Migori,cluster,400,184,0,3,0
+Kenya,Mombasa,random,400,134,0,1,0
+Kenya,Mombasa,cluster,400,101,0,0,0
+Kenya,Murang'a,random,400,306,4,1,0
+Kenya,Murang'a,cluster,400,175,1,0,0
+Kenya,Nairobi,random,400,393,86,12,0
+Kenya,Nairobi,cluster,400,237,4,0,0
+Kenya,Nakuru,random,400,375,100,0,0
+Kenya,Nakuru,cluster,400,236,0,0,0
+Kenya,Nandi,random,400,324,15,17,1
+Kenya,Nandi,cluster,400,251,12,0,0
+Kenya,Narok,random,400,351,9,0,0
+Kenya,Narok,cluster,400,173,0,0,0
+Kenya,Nyamira,random,395,154,0,0,0
+Kenya,Nyamira,cluster,397,73,0,0,0
+Kenya,Nyandarua,random,382,193,3,0,0
+Kenya,Nyandarua,cluster,400,107,0,0,0
+Kenya,Nyeri,random,400,288,3,1,0
+Kenya,Nyeri,cluster,400,69,0,0,0
+Kenya,Samburu,random,345,91,0,0,0
+Kenya,Samburu,cluster,341,0,0,0,0
+Kenya,Siaya,random,400,286,0,1,0
+Kenya,Siaya,cluster,400,176,0,0,0
+Kenya,Taita Taveta,random,367,190,0,0,0
+Kenya,Taita Taveta,cluster,340,76,0,0,0
+Kenya,Tana River,random,370,181,0,0,0
+Kenya,Tana River,cluster,300,38,0,0,0
+Kenya,Tharaka-Nithi,random,370,99,0,0,0
+Kenya,Tharaka-Nithi,cluster,400,8,0,0,0
+Kenya,Trans Nzoia,random,399,309,15,1,0
+Kenya,Trans Nzoia,cluster,400,216,0,0,0
+Kenya,Turkana,random,400,311,11,4,0
+Kenya,Turkana,cluster,400,194,0,0,0
+Kenya,Uasin Gishu,random,400,225,2,0,0
+Kenya,Uasin Gishu,cluster,385,195,0,0,0
+Kenya,Vihiga,random,391,149,0,2,0
+Kenya,Vihiga,cluster,375,82,0,0,0
+Kenya,Wajir,random,398,177,0,0,0
+Kenya,Wajir,cluster,400,14,0,0,0
+Kenya,West Pokot,random,332,202,0,0,0
+Kenya,West Pokot,cluster,332,125,0,0,0
+NC,NC,random,200,189,64,22,2
+NC,NC,cluster,200,195,6,1,0

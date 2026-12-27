@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="300" viewBox="0 0 940 300" role="img" aria-labelledby="title desc">
+<title id="title">Three induced obstructions to universal pairwise sufficiency</title>
+<desc id="desc">Path on five vertices, bull and square with leaves on adjacent corners. Each has two optional targets, each next to a leaf required to fail. Reaching either target makes one leaf succeed.</desc>
+<rect width="940" height="300" rx="10" fill="#f5f8fa"/>
+<defs>
+<g id="yes"><circle r="17" fill="#00685f"/><path d="M-7 0H7 M0 -7V7" stroke="white" stroke-width="3"/></g>
+<g id="no"><circle r="17" fill="#273e59"/><path d="M-7 0H7" stroke="white" stroke-width="3"/></g>
+<g id="hidden"><path d="M0 -20L20 0 0 20 -20 0Z" fill="#d8872f"/><text text-anchor="middle" y="6" fill="#13283c" font-weight="bold">?</text></g>
+<g id="open"><circle r="14" stroke="#273e59" stroke-width="3" fill="white"/></g>
+<g id="ends">
+<path d="M-117 0H-60 M60 0H117" stroke="#557287" stroke-width="3"/>
+<use href="#no" x="-117"/><use href="#no" x="117"/>
+<use href="#hidden" x="-60"/><use href="#hidden" x="60"/>
+</g>
+</defs>
+<g font-family="DejaVu Sans,sans-serif" fill="#13283c" font-size="16">
+<g text-anchor="middle" font-weight="bold"><text x="155" y="35">Five-vertex path</text><text x="470" y="35">Bull</text><text x="785" y="35">Square with adjacent leaves</text></g>
+<g fill="none" stroke="#557287" stroke-width="3">
+<path d="M95 135H215 M410 173L470 90 530 173Z M725 173V90H845V173Z"/>
+</g>
+<use href="#ends" x="155" y="135"/><use href="#yes" x="155" y="135"/>
+<use href="#ends" x="470" y="173"/><use href="#yes" x="470" y="90"/>
+<use href="#ends" x="785" y="173"/><use href="#yes" x="725" y="90"/><use href="#open" x="845" y="90"/>
+<path d="M30 218H910" stroke="#c4d1d9"/>
+<use href="#yes" x="50" y="255"/><text x="76" y="261">Required yes</text>
+<use href="#no" x="254" y="255"/><text x="280" y="261">Required no</text>
+<use href="#hidden" x="466" y="255"/><text x="494" y="261">Hidden target</text>
+<use href="#open" x="693" y="255"/><text x="719" y="261">Open, unqueried</text>
+</g></svg>

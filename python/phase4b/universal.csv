@@ -1,0 +1,7 @@
+nodes,classes,safe,first_path,first_bull,first_square
+1,1,1,0,0,0
+2,2,2,0,0,0
+3,4,4,0,0,0
+4,11,11,0,0,0
+5,34,32,1,1,0
+6,156,120,15,20,1

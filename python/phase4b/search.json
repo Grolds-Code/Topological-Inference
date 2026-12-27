@@ -1,0 +1,72 @@
+[
+  {
+    "query": "2 decomposable boolean relation binary projections majority polymorphism bijunctive relations Baker Pixley theorem k-decomposable",
+    "links": [
+      "https://lmcs.episciences.org/1025/pdf",
+      "https://drops.dagstuhl.de/storage/02dagstuhl-follow-ups/dfu-vol007/DFU.Vol7.15301/DFU.Vol7.15301.pdf",
+      "https://www.karlin.mff.cuni.cz/~barto/Articles/Barto_Obervolfach21_UA_tutorial.pdf",
+      "https://esdocs.com/doc/478343/graph-homomorphisms-and-universal-algebra-course-notes",
+      "https://link.springer.com/article/10.1007/s00224-018-9896-8"
+    ]
+  },
+  {
+    "query": "union intersection closed family of sets preorder alexandrov topology finite minimal open neighborhood Birkhoff quasi orders knowledge spaces",
+    "links": [
+      "https://dpt-info.di.unistra.fr/~cronse/abb.html",
+      "https://math.uchicago.edu/~may/REU2024/FiniteSpaces24.pdf",
+      "https://en.wikipedia.org/wiki/Alexandrov_topology",
+      "https://topology.pi-base.org/properties/P000090",
+      "https://modernmath.com/general-topology/topologies-preordered-sets/"
+    ]
+  },
+  {
+    "query": "knowledge spaces quasi ordinal spaces well graded intersection union closed surmise systems base one minimal state per item Doignon Falmagne",
+    "links": [
+      "https://ideas.repec.org/h/spr/sprchp/978-3-642-01039-2_3.html",
+      "https://ideas.repec.org/h/spr/sprchp/978-3-642-01039-2_5.html",
+      "https://nzdr.ru/data/media/biblio/kolxoz/Cs/CsAi/Falmagne%20J.C.%2C%20Doignon%20J.P.%20Learning%20spaces..%20Interdisciplinary%20applied%20mathematics%20%28Springer%2C%202011%29%28ISBN%203642010385%29%28O%29%28434s%29_CsAi_.pdf",
+      "https://dipot.ulb.ac.be/dspace/bitstream/2013/226895/3/2013_Doignon_Falmagne_Cosyn.pdf"
+    ]
+  },
+  {
+    "query": "network reliability graph vertex paths minimum color path subset unavoidable labels forbidden pairs colored vertex cut label reachability dominators",
+    "links": [
+      "https://opendl.ifip-tc6.org/db/conf/networking/networking2006/Stefanakos06.pdf",
+      "https://www-sop.inria.fr/members/Frederic.Havet/Cours/srrg.pdf",
+      "https://studylib.net/doc/29033492/graphs-networks-and-algorithms-compress",
+      "https://www-sop.inria.fr/members/Frederic.Havet/Cours/srrg.pdf",
+      "https://www.researchgate.net/publication/325900811_Sixty_Years_of_Network_Reliability"
+    ]
+  },
+  {
+    "query": "\"P5\" \"bull\" \"pendant\" square adjacent vertices forbidden induced subgraphs graph classes",
+    "links": [
+      "https://mathsci.kaist.ac.kr/~sangil/pdf/2018polychi.pdf",
+      "https://kam.mff.cuni.cz/~spring/media/papers/4/Divisibility_Coloring_P5_free_JS.pdf",
+      "https://www.sciencedirect.com/science/article/pii/S0166218X24000350"
+    ]
+  },
+  {
+    "query": "\"P5\" bull-free \"A\" graph forbidden induced 4-cycle two adjacent leaves graph theory",
+    "links": [
+      "https://www.sciencedirect.com/science/article/pii/S0166218X23000641",
+      "https://www.sciencedirect.com/science/article/abs/pii/S0166218X23000641",
+      "https://web.math.princeton.edu/~pds/papers/P5cover/paper.pdf"
+    ]
+  },
+  {
+    "query": "rooted connectivity reachability union closed neighborhoods vertex labels intersection closed graph forbidden induced subgraphs quasi ordinal systems",
+    "links": [
+      "https://user.it.uu.se/~parosha/tutorials/bsl10.pdf",
+      "https://github.com/Timeroot/Timeroot.github.io/blob/main/graph_substructure.md",
+      "https://drops.dagstuhl.de/storage/00lipics/lipics-vol345-mfcs2025/html/LIPIcs.MFCS.2025.70/LIPIcs.MFCS.2025.70.html"
+    ]
+  },
+  {
+    "query": "\"P5\" \"bull\" \"C4\" \"pendant\" adjacent vertices two pendant edges forbidden induced graphs P5 bull-free square graph characterization hereditary graph classes",
+    "links": [
+      "https://mathsci.kaist.ac.kr/~sangil/pdf/2018polychi.pdf",
+      "https://kam.mff.cuni.cz/~spring/media/papers/4/Divisibility_Coloring_P5_free_JS.pdf"
+    ]
+  }
+]

@@ -75,3 +75,8 @@ The practical finding is the small incremental yield of full consistency over a 
 Repeated masks share locations and flags. Synthetic removal differs from real registry omissions. Results depend on the neighbourhood rule and target definition. The four triple examples support a logical counterexample, not an estimate of population frequency. No theorem priority, speed advantage, health impact or field effectiveness is claimed.
 
 **Data, software and disclosure.** See the [replication guide](README.md) and [reference comparison](REVIEW.md). This AI-assisted draft awaits author verification, independent mathematical review, input permissions review and complete journal-format references before submission.
+
+
+## Subsequent structural analysis
+
+The [Phase 4B supplement](../phase4b/README.md) examines every nonempty field and extends the analysis to a second geographic dataset. Its [candidate forbidden-subgraph theorem](../phase4b/THEORY.md) concerns arbitrary labels and targets, including hidden targets. This exploratory extension awaits independent review. The [prior-art addendum](../phase4b/PRIOR_ART.md) explains the established connection to 2-decomposability and finite topologies.
