@@ -1,0 +1,42 @@
+Missing coordinates Nyandarua kiritta
+register matched total 11761 12394 ward coverage 1388 1450 counties 47
+random hidden > -1 counties 47 queries and ambiguous 150161 49663
+random10 5710.6 11138.3 16327.5 21435.9 26395.9
+geographic 7636.0 13797.0 19320.0 24629.0 30146.0
+degree 6909.0 12829.0 18263.0 22820.0 27374.0
+fixed 22530.0 31459.0 36540.0 40159.0 42700.0
+adaptive 22530.0 33840.0 40256.0 44254.0 46597.0
+adaptive vs random10 wins ties losses 36 11 0
+adaptive vs geographic wins ties losses 35 12 0
+adaptive vs degree wins ties losses 35 12 0
+adaptive vs fixed wins ties losses 33 14 0
+random hidden > 5 counties 36 queries and ambiguous 141146 47501
+random10 5249.0 10194.8 14919.8 19606.4 24233.9
+geographic 7029.0 12681.0 17878.0 22852.0 27984.0
+degree 6341.0 11663.0 16632.0 20878.0 25212.0
+fixed 21247.0 29677.0 34540.0 38030.0 40538.0
+adaptive 21247.0 32013.0 38201.0 42099.0 44435.0
+adaptive vs random10 wins ties losses 36 0 0
+adaptive vs geographic wins ties losses 35 1 0
+adaptive vs degree wins ties losses 35 1 0
+adaptive vs fixed wins ties losses 33 3 0
+cluster hidden > -1 counties 47 queries and ambiguous 149374 16988
+random10 1243.0 2794.0 4521.9 6444.7 8363.0
+geographic 925.0 2379.0 4366.0 6655.0 8806.0
+degree 1448.0 2941.0 4599.0 6970.0 8930.0
+fixed 6356.0 8833.0 10057.0 11346.0 12490.0
+adaptive 6356.0 9764.0 11882.0 13360.0 14787.0
+adaptive vs random10 wins ties losses 36 11 0
+adaptive vs geographic wins ties losses 34 13 0
+adaptive vs degree wins ties losses 31 16 0
+adaptive vs fixed wins ties losses 28 19 0
+cluster hidden > 5 counties 36 queries and ambiguous 140329 15910
+random10 1091.1 2426.8 3920.6 5596.2 7285.0
+geographic 758.0 1945.0 3758.0 5762.0 7728.0
+degree 1209.0 2461.0 3953.0 6056.0 7852.0
+fixed 5938.0 8200.0 9263.0 10354.0 11412.0
+adaptive 5938.0 9125.0 10942.0 12282.0 13709.0
+adaptive vs random10 wins ties losses 36 0 0
+adaptive vs geographic wins ties losses 34 2 0
+adaptive vs degree wins ties losses 31 5 0
+adaptive vs fixed wins ties losses 28 8 0

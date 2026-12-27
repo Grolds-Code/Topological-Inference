@@ -1,5 +1,7 @@
 # TDA Engine | Python research pilot 0.1
 
+[Phase 3Q](phase3q/README.md) compares which missing wards to inspect under a five-observation budget. [Budget curves](phase3q/resolution.svg) · [Exact benchmark](phase3q/benchmark.csv) · [Guarantees and counterexamples](phase3q/THEORY.md)
+
 [Phase 3P](phase3p/README.md) finds the fewest answer changes needed for a coherent map and measures their cost in accuracy. [Recovery limits](phase3p/THEORY.md) · [Affected scenarios](phase3p/affected.csv)
 
 [Phase 3O](phase3o/README.md) tests whether individually possible connections can coexist on one map. [Paper](phase3o/paper.pdf) · [Replication](phase3o/README.md#reproduction) · [Validation plan](phase3o/SHORTLIST.md)

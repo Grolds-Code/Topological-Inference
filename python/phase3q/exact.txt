@@ -1,0 +1,6 @@
+Missing coordinates Nyandarua kiritta
+register matched total 11761 12394 ward coverage 1388 1450 counties 47
+random fields 680 ambiguous fields 357 tree beats fixed in model 10
+ambiguous, model then replay (uniform, greedy, fixed, tree) 1040 683.4014136904761 1033.78125 1031.625 1037.59375 720.1547619047619 1040 1038 1040
+cluster fields 680 ambiguous fields 178 tree beats fixed in model 74
+ambiguous, model then replay (uniform, greedy, fixed, tree) 524 311.0472470238095 506.4375 491.75 511.625 341.2738095238095 508 503 518
