@@ -1,0 +1,28 @@
+Missing coordinates Nyandarua kiritta
+register matched total 11761 12394 ward coverage 1388 1450 counties 47
+random fields 17616 ambiguous_fields 11488 incompatible 177 tied_optima 56
+queries 150161
+ambiguous 49663
+projected_errors 15429
+edits 271
+fixed 145
+introduced 126
+final_errors 15410
+best_errors 15318
+worst_errors 15484
+affected queries, errors before and after 2175 637 618
+improved unchanged worsened 108 0 69
+edits per affected field (array([1, 2, 3, 4, 5]), array([122,  26,  20,   8,   1]))
+cluster fields 17435 ambiguous_fields 6600 incompatible 31 tied_optima 2
+queries 149374
+ambiguous 16988
+projected_errors 5835
+edits 42
+fixed 14
+introduced 28
+final_errors 5849
+best_errors 5849
+worst_errors 5853
+affected queries, errors before and after 328 78 92
+improved unchanged worsened 14 0 17
+edits per affected field (array([1, 2]), array([20, 11]))
