@@ -1,0 +1,8 @@
+n classes partitions_with_targets fail_pairs fail_triples
+1 1 0 0 0
+2 2 0 0 0
+3 4 0 0 0
+4 11 0 0 0
+5 34 228 2 0
+6 156 6528 36 0
+7 1044 178952 557 4

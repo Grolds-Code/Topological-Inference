@@ -1,0 +1,2 @@
+tree classes through order seven 25
+bridge trees 12 vertex deletions 162
