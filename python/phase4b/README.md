@@ -1,6 +1,6 @@
 # When can we trust pairwise checks?
 
-[Proofs and graph diagrams](THEORY.md) · [Prior art](PRIOR_ART.md) · [Locked plan](PROTOCOL.md) · [Classifier](boundary.py) · [Field witnesses](witnesses.csv)
+[Proofs and graph diagrams](THEORY.md) · [Proof audit and sharp size bounds](AUDIT.md) · [Prior art](PRIOR_ART.md) · [Locked plan](PROTOCOL.md) · [Classifier](boundary.py) · [Field witnesses](witnesses.csv)
 
 **In 607 of 35,051 Kenyan fields, some individually and pairwise plausible answer vector was impossible. The actual reconstruction produced such a vector four times.** A new geographic comparison found two more examples in North Carolina. This is a mathematical property of a constructed network, not evidence of an error in a facility register.
 

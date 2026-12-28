@@ -1,0 +1,8 @@
+n labelled classes tested unsafe one_target retained_only one_retained
+1 1 1 0 0 0 0 0
+2 2 2 0 0 0 0 0
+3 8 4 0 0 0 0 0
+4 64 11 0 0 0 0 0
+5 1024 34 228 2 0 0 0
+6 32768 156 6528 36 2 2 2
+7 2097152 1044 178952 557 64 66 64

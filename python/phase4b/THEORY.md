@@ -201,6 +201,10 @@ This proves necessity and completes the argument. $`\square`$
 
  The universal statement allows other vertices to be closed and hidden vertices to be targets. A graph containing a forbidden shape may be perfectly safe under the actual labels. A tree with a single fixed target, for instance, has unique paths to that target. For any individually possible start, opening only the hidden vertices on its unique path yields its least attainable yes set by monotonicity. Pair checks then suffice by Theorem 1. This single-target example does not apply to the two-target path in the figure.
 
+## Follow-up proof audit
+
+The [audit](AUDIT.md) gives a second necessity argument, derives sharp vertex counts for minimal conflicts, and shows why one known target can still permit a failure on a graph with a cycle. A separate enumeration extends the check through seven vertices. These are exploratory additions after the original protocol.
+
 ## Falsification checks
 
 [universal.py](universal.py) enumerates one representative per isomorphism class through six vertices, generating relabelling orbits and checking coverage of all labelled graphs. It compares induced-shape detection with existence of a failure of intersection closure found by direct transitive closure over hidden worlds. It tests $`Q = P`$, which suffices because projection preserves intersection closure. Closed targets can be ignored. Fewer than two hidden vertices give a chain, and fewer than three open components leave at most two independent answer coordinates. These cases cannot fail. The search stops at the first counterexample per graph. All 208 classes agreed, including the six-vertex square configuration missed by a path-and-bull-only rule. These are graph classes, unrelated to the coincidental count of 208 Kenya conflicts.
