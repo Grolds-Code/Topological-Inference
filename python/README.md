@@ -1,5 +1,7 @@
 # TDA Engine | Python research pilot 0.1
 
+[Phase 4D](phase4d/README.md) computes the minimum verification budget for reliable checks and exact answers. [Derivations](phase4d/THEORY.md) · [Python solver](phase4d/design.py) · [Policy replay](phase4d/replay.txt)
+
 [Phase 4C](phase4c/README.md) studies how many answers must be checked together. [General criterion](phase4c/THEORY.md) · [Graph enumeration](phase4c/results.txt) · [Python solver](phase4c/hierarchy.py)
 
 [Phase 4B](phase4b/README.md) characterises when pairwise checks suffice. [Candidate theorem](phase4b/THEORY.md) · [Independent geography](phase4b/confirmed.csv) · [Prior art](phase4b/PRIOR_ART.md)

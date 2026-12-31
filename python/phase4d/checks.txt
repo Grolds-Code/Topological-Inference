@@ -1,0 +1,4 @@
+group cases insufficient_at_start insufficient_after_possible_update
+exhaustive 47240 0 0
+seeded 1000 2 3
+structured 12 6 9

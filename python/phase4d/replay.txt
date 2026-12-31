@@ -1,0 +1,4 @@
+worlds 512 partial_observations 19683
+now fixed (1, 2, 3) adaptive_depth 3 first 1
+durable fixed (1, 2, 3, 5, 6, 7) adaptive_depth 4 first 0
+truth fixed (0, 1, 2, 3, 4, 5, 6, 7, 8) adaptive_depth 9 first 0
