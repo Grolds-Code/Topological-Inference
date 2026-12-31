@@ -1,0 +1,1 @@
+trial 5 rows [50, 65, 96, 64, 1, 69, 46] p=q 112 d 15 t 7 open_hidden 3 initial 112 nominal (2, '0-1') local (0, '2-0')

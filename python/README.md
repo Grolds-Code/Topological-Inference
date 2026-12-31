@@ -1,5 +1,7 @@
 # TDA Engine | Python research pilot 0.1
 
+[Phase 4F](phase4f/README.md) tests what five readings can certify under report and network errors. [Proofs](phase4f/THEORY.md) · [Results](phase4f/coverage.csv) · [Python solver](phase4f/robust.py)
+
 [Phase 4E](phase4e/README.md) replays adaptive verification on Kenyan and North Carolina graphs, including travel prices, erroneous observations and later updates. [Paired counts](phase4e/paired.csv) · [Durability](phase4e/durability.csv)
 
 [Phase 4D](phase4d/README.md) computes the minimum verification budget for reliable checks and exact answers. [Derivations](phase4d/THEORY.md) · [Python solver](phase4d/design.py) · [Policy replay](phase4d/replay.txt)

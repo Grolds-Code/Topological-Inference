@@ -1,0 +1,7 @@
+region,model,better,equal,worse,mean_difference
+Kenya,labels,532,43,0,0.57456044
+Kenya,local,116,459,0,0.0578417
+Kenya,any,104,471,0,0.04644046
+NC,labels,46,22,0,0.33266859
+NC,local,6,62,0,0.00396275
+NC,any,0,68,0,0.0

@@ -1,0 +1,13 @@
+region,model,strategy,fields,mean_minimum,mean_clean,some_in_all,all_in_all
+Kenya,labels,breadth,575,0.00146998,0.06305549,3,0
+Kenya,labels,confirm,575,0.57603042,0.57603042,532,57
+Kenya,local,breadth,575,0.0,0.00175983,0,0
+Kenya,local,confirm,575,0.0578417,0.0578417,116,6
+Kenya,any,breadth,575,0.0,0.00175983,0,0
+Kenya,any,confirm,575,0.04644046,0.04644046,104,4
+NC,labels,breadth,68,0.0,0.04928978,0,0
+NC,labels,confirm,68,0.33266859,0.33266859,46,8
+NC,local,breadth,68,0.0,0.0,0,0
+NC,local,confirm,68,0.00396275,0.00396275,6,0
+NC,any,breadth,68,0.0,0.0,0,0
+NC,any,confirm,68,0.0,0.0,0,0
